@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { Container } from '@/src/components/common/Container';
 import { EditorialBanner } from '@/src/components/common/EditorialBanner';
 import { useLanguage } from '@/src/contexts/LanguageContext';
-import { FEMALE_ASTROLOGER_PORTRAIT } from '@/src/data/sanatanPoojaData';
 import { useDocumentTitle } from '@/src/hooks/useDocumentTitle';
 import { ROUTES } from '@/src/lib/routes';
 import {
@@ -120,11 +119,11 @@ export function PrivacyPolicyPage() {
             ? 'प्रभावी तिथि: दिसंबर 2026 · महिलाओं एवं युवतियों के व्यक्तिगत डेटा, जन्म विवरण और निजी संवाद की सुरक्षा के लिए हमारी स्पष्ट नीति।'
             : 'Effective Date: December 2026 · Clear, transparent standards explaining how DIVINE UNIVERSE protects your contact details, birth data, and private questions.'
         }
-        imageSrc={FEMALE_ASTROLOGER_PORTRAIT}
+        imageSrc="/src/assets/images/personal_spiritual_growth_1797848992144.webp"
         imageAlt={
           language === 'hi'
-            ? 'एस्ट्रो बुलबुल जोशी — सुरक्षित महिला-से-महिला ज्योतिष परामर्श'
-            : 'Astro Bulbul Joshi woman-to-woman confidential Vedic astrology consultation desk'
+            ? 'शांत और सुरक्षित महिला परामर्श वातावरण'
+            : 'Serene journaling desk symbolizing calm privacy and trust'
         }
         imageAspect="fourThree"
         imageCaption={

@@ -20,7 +20,6 @@ import { FaqAccordionSection } from '@/src/components/common/FaqAccordionSection
 import { StructuredData } from '@/src/components/common/StructuredData';
 import { WomenSafeSpaceSection } from '@/src/components/common/WomenSafeSpaceSection';
 import { useLanguage } from '@/src/contexts/LanguageContext';
-import { FEMALE_ASTROLOGER_PORTRAIT } from '@/src/data/sanatanPoojaData';
 import {
   MAIN_SERVICE_CATEGORIES,
   TOTAL_SUB_SERVICES,
@@ -180,11 +179,11 @@ export function ServicesPage() {
             ? 'प्रेम और रिश्ते, विवाह ज्योतिष, पति व वैवाहिक जीवन, करियर और वित्त, परिवार व संतान, व्यक्तिगत विकास तथा विशेष टैरो-वैदिक परामर्श—एक शांत व गोपनीय स्थान पर।'
             : 'Explore seven thoughtfully organized categories covering love, marriage astrology, married life, career and finance, family and children, personal growth, and special Tarot or Vedic readings.'
         }
-        imageSrc={FEMALE_ASTROLOGER_PORTRAIT}
+        imageSrc="/src/assets/images/astrology_kundli_reading_1797829809676.webp"
         imageAlt={
           isHi
-            ? 'ज्योतिषाचार्य एस्ट्रो बुलबुल जोशी अपनी डेस्क पर कुंडली विश्लेषण करती हुई'
-            : 'Vedic astrologer Astro Bulbul Joshi smiling at her desk with birth chart and brass lamp'
+            ? 'वैदिक जन्म कुंडली चार्ट, पीतल कंपास और रुद्राक्ष'
+            : 'Vedic Kundli birth chart flat-lay with brass compass and Rudraksha mala'
         }
         imageAspect="fourThree"
         imageCaption={
@@ -210,7 +209,7 @@ export function ServicesPage() {
               className="inline-flex items-center justify-center gap-2 max-w-full min-h-[48px] px-4 sm:px-6 py-3 rounded-full bg-[#1B6B46] text-[#FCF7ED] hover:bg-[#155739] text-sm font-semibold text-center transition-colors whitespace-normal sm:whitespace-nowrap shrink"
             >
               <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
-              <span>{isHi ? 'WhatsApp चैट' : 'WhatsApp Bulbul Joshi'}</span>
+              <span>{isHi ? 'WhatsApp चैट' : 'Chat on WhatsApp'}</span>
             </a>
           </div>
         }

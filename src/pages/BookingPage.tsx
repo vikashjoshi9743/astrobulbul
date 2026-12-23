@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import {
   Calendar,
   CheckCircle2,
@@ -15,7 +15,7 @@ import { Container } from '@/src/components/common/Container';
 import { EditorialBanner } from '@/src/components/common/EditorialBanner';
 import { EmotionalMessageBanner } from '@/src/components/common/EmotionalMessageBanner';
 import { useLanguage } from '@/src/contexts/LanguageContext';
-import { ASTROLOGY_BANNER_IMAGE, FEMALE_ASTROLOGER_PORTRAIT } from '@/src/data/sanatanPoojaData';
+import { ASTROLOGY_BANNER_IMAGE } from '@/src/data/sanatanPoojaData';
 import {
   findSubServiceById,
   MAIN_SERVICE_CATEGORIES,
@@ -125,6 +125,52 @@ export function BookingPage() {
 
   return (
     <div className="bg-[#FCF7ED]">
+      {/* 0. Compact Top Brand Banner (matches About & Contact page sizing & seamless blend) */}
+      <section
+        aria-label={
+          isHi
+            ? 'एस्ट्रो बुलबुल जोशी — दैनिक ज्योतिष मार्गदर्शन बैनर'
+            : 'Astro Bulbul Joshi — Start Each Day With Your Sky Banner'
+        }
+        className="relative w-full overflow-hidden border-b border-[#C89535]/25 bg-gradient-to-r from-[#FBF4E4] via-[#F2E9F7] to-[#EDE0C9]"
+      >
+        <Link
+          to={ROUTES.panchang}
+          aria-label={
+            isHi
+              ? 'आज का मार्गदर्शन व पंचांग देखें'
+              : "See Today's Guidance — Open Daily Panchang"
+          }
+          className="group block relative w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#C89535]"
+        >
+          <div className="relative flex w-full items-center justify-center max-h-[160px] sm:max-h-[220px] md:max-h-[260px] lg:max-h-[300px] overflow-hidden">
+            <img
+              src="/assets/aistudio/Cosmic_Astrology_Sunrise_Guidance_a73db808.png"
+              alt=""
+              aria-hidden="true"
+              width={2048}
+              height={768}
+              decoding="async"
+              className="hidden sm:block pointer-events-none absolute inset-0 w-full h-full object-cover object-center scale-110 blur-2xl opacity-60 select-none"
+            />
+            <img
+              src="/assets/aistudio/Cosmic_Astrology_Sunrise_Guidance_a73db808.png"
+              alt={
+                isHi
+                  ? 'एस्ट्रो बुलबुल जोशी — अपने दिन की शुरुआत अपने सितारों के मार्गदर्शन के साथ करें'
+                  : 'Astro Bulbul Joshi — Start Each Day With Your Sky'
+              }
+              width={2048}
+              height={768}
+              decoding="async"
+              fetchPriority="high"
+              referrerPolicy="no-referrer"
+              className="relative z-10 w-auto max-w-full h-auto max-h-[160px] sm:h-[220px] sm:max-h-[220px] md:h-[260px] md:max-h-[260px] lg:h-[300px] lg:max-h-[300px] object-contain object-center select-none transition-transform duration-500 ease-out group-hover:scale-[1.01] sm:[mask-image:linear-gradient(90deg,transparent_0%,black_9%,black_91%,transparent_100%)] sm:[-webkit-mask-image:linear-gradient(90deg,transparent_0%,black_9%,black_91%,transparent_100%)]"
+            />
+          </div>
+        </Link>
+      </section>
+
       <EditorialBanner
         breadcrumbs={[
           { label: isHi ? 'मुख्य पृष्ठ' : 'Home', to: ROUTES.home },
@@ -537,11 +583,11 @@ export function BookingPage() {
               <div className="editorial-card rounded-2xl p-6 bg-[#F7EFE1] space-y-4">
                 <div className="aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#F5ECDA]">
                   <img
-                    src={FEMALE_ASTROLOGER_PORTRAIT}
+                    src="/src/assets/images/astrology_vastu_harmony_1797829810535.webp"
                     alt={
                       isHi
-                        ? 'ज्योतिषाचार्य एस्ट्रो बुलबुल जोशी बुकिंग सहायता डेस्क'
-                        : 'Astro Bulbul Joshi consultation and booking desk'
+                        ? 'शांत और सकारात्मक परामर्श कक्ष का वातावरण'
+                        : 'Calm sunlit sanctuary desk prepared for private consultation'
                     }
                     width={1200}
                     height={896}

@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { Calendar, CheckCircle2, Clock, Lock, MessageCircle, PhoneCall, Send } from 'lucide-react';
 import { Button } from '@/src/components/common/Button';
 import { Container } from '@/src/components/common/Container';
@@ -7,7 +7,6 @@ import { EditorialBanner } from '@/src/components/common/EditorialBanner';
 import { EmotionalMessageBanner } from '@/src/components/common/EmotionalMessageBanner';
 import { useLanguage } from '@/src/contexts/LanguageContext';
 import { ASTROLOGER_SERVICES } from '@/src/data/panchangServicesData';
-import { FEMALE_ASTROLOGER_PORTRAIT } from '@/src/data/sanatanPoojaData';
 import { useDocumentTitle } from '@/src/hooks/useDocumentTitle';
 import { ROUTES } from '@/src/lib/routes';
 import {
@@ -71,6 +70,52 @@ export function ContactPage() {
 
   return (
     <div className="bg-[#FCF7ED]">
+      {/* 0. Compact Top Brand Banner (matches About page sizing & seamless blend) */}
+      <section
+        aria-label={
+          language === 'hi'
+            ? 'एस्ट्रो बुलबुल जोशी — वैदिक मार्गदर्शन बैनर'
+            : 'Astro Bulbul Joshi — Vedic Guidance Banner'
+        }
+        className="relative w-full overflow-hidden border-b border-[#C89535]/25 bg-gradient-to-r from-[#FBF4E4] via-[#F2E9F7] to-[#EDE0C9]"
+      >
+        <Link
+          to={ROUTES.booking}
+          aria-label={
+            language === 'hi'
+              ? 'अपना परामर्श शुरू करें — बुकिंग पृष्ठ खोलें'
+              : 'Begin Your Journey — Open Booking Page'
+          }
+          className="group block relative w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#C89535]"
+        >
+          <div className="relative flex w-full items-center justify-center max-h-[160px] sm:max-h-[220px] md:max-h-[260px] lg:max-h-[300px] overflow-hidden">
+            <img
+              src="/assets/aistudio/Vedic_Guidance_Across_Languages_b4b2c063.png"
+              alt=""
+              aria-hidden="true"
+              width={2048}
+              height={768}
+              decoding="async"
+              className="hidden sm:block pointer-events-none absolute inset-0 w-full h-full object-cover object-center scale-110 blur-2xl opacity-60 select-none"
+            />
+            <img
+              src="/assets/aistudio/Vedic_Guidance_Across_Languages_b4b2c063.png"
+              alt={
+                language === 'hi'
+                  ? 'एस्ट्रो बुलबुल जोशी — वैदिक ज्योतिष एवं संबंध मार्गदर्शन'
+                  : 'Astro Bulbul Joshi — Vedic Astrology and Relationship Guidance'
+              }
+              width={2048}
+              height={768}
+              decoding="async"
+              fetchPriority="high"
+              referrerPolicy="no-referrer"
+              className="relative z-10 w-auto max-w-full h-auto max-h-[160px] sm:h-[220px] sm:max-h-[220px] md:h-[260px] md:max-h-[260px] lg:h-[300px] lg:max-h-[300px] object-contain object-center select-none transition-transform duration-500 ease-out group-hover:scale-[1.01] sm:[mask-image:linear-gradient(90deg,transparent_0%,black_9%,black_91%,transparent_100%)] sm:[-webkit-mask-image:linear-gradient(90deg,transparent_0%,black_9%,black_91%,transparent_100%)]"
+            />
+          </div>
+        </Link>
+      </section>
+
       <EditorialBanner
         breadcrumbs={[
           { label: language === 'hi' ? 'मुख्य पृष्ठ' : 'Home', to: ROUTES.home },
@@ -88,11 +133,11 @@ export function ContactPage() {
             ? 'जन्म कुंडली विश्लेषण, प्रेम विवाह, टैरो-अंकज्योतिष या सरल गृह वास्तु मार्गदर्शन के लिए अपना विवरण साझा करें अथवा सीधे WhatsApp करें।'
             : 'Share your birth details or question below, or message Astro Bulbul Joshi directly via WhatsApp for a confidential consultation.'
         }
-        imageSrc={FEMALE_ASTROLOGER_PORTRAIT}
+        imageSrc="/src/assets/images/astrology_tarot_numerology_1797829811116.webp"
         imageAlt={
           language === 'hi'
-            ? 'परामर्श के लिए ज्योतिषाचार्य एस्ट्रो बुलबुल जोशी की डेस्क'
-            : 'Vedic astrologer Astro Bulbul Joshi seated at her consultation desk'
+            ? 'टैरो कार्ड, नोटबुक और शांत पीतल दीपक'
+            : 'Editorial tarot cards, journal and brass candle on warm cream linen'
         }
         imageAspect="fourThree"
         imageCaption={

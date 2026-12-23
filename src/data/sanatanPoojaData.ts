@@ -45,7 +45,7 @@ export const ASTROLOGY_SPECIALTIES_LIST: readonly AstrologySpecialtyItem[] = [
     id: 'love-marriage',
     name: { en: 'Love & Marriage Guidance', hi: 'प्रेम विवाह व दांपत्य मिलान' },
     sanskritTitle: 'शुक्र · सप्तम भाव · अष्टकूट',
-    imagePath: '/src/assets/images/relationship_coach_portrait_1797591113503.webp',
+    imagePath: '/src/assets/images/love_marriage_emotional_1797834508760.webp',
     summary: {
       en: 'Compassionate guidance for love marriage approval, 36-Guna Ashtakoota matching, Manglik balance, and relationship harmony.',
       hi: 'प्रेम विवाह सहमति, ३६ गुण अष्टकूट मिलान, मांगलिक संतुलन और पारिवारिक सामंजस्य हेतु संवेदनशील मार्गदर्शन।',

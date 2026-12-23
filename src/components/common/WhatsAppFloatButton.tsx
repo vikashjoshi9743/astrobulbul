@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Calendar, ChevronDown, ChevronUp, Heart, MessageCircle, ShieldCheck, Sparkles } from 'lucide-react';
 import { useLanguage } from '@/src/contexts/LanguageContext';
-import { FEMALE_ASTROLOGER_PORTRAIT } from '@/src/lib/brandAssets';
 import { ROUTES } from '@/src/lib/routes';
 import { buildWhatsAppUrl } from '@/src/lib/whatsapp';
 
@@ -26,21 +25,20 @@ export function WhatsAppFloatButton() {
         >
           <div className="flex items-center gap-3 pb-3 border-b border-[#C89535]/20">
             <img
-              src={FEMALE_ASTROLOGER_PORTRAIT}
+              src="/images/astro-bulbul-logo.webp"
               alt="Astro Bulbul Joshi"
-              width={1200}
-              height={896}
+              width={64}
+              height={64}
               loading="lazy"
               decoding="async"
-              referrerPolicy="no-referrer"
-              className="w-10 h-10 rounded-full object-cover object-top ring-2 ring-[#C89535]/40 shrink-0"
+              className="w-10 h-10 rounded-full object-cover bg-[#FCF7ED] p-0.5 ring-2 ring-[#C89535]/40 shrink-0"
             />
             <div className="min-w-0">
               <p className="text-sm font-semibold text-[#231936] truncate">
-                {language === 'hi' ? 'एस्ट्रो बुलबुल जोशी' : 'Astro Bulbul Joshi'}
+                {language === 'hi' ? 'गोपनीय परामर्श सहायता' : 'Private Consultation Desk'}
               </p>
               <p className="text-[11px] text-[#1B6B46] font-medium">
-                {language === 'hi' ? 'व्यक्तिगत व गोपनीय परामर्श' : 'Private · India & Global'}
+                {language === 'hi' ? 'व्यक्तिगत व गोपनीय · भारत व विदेश' : 'Private · India & Global'}
               </p>
             </div>
           </div>
@@ -100,22 +98,21 @@ export function WhatsAppFloatButton() {
         type="button"
         onClick={() => setOpen((prev) => !prev)}
         aria-expanded={open}
-        aria-label={language === 'hi' ? 'बुलबुल जोशी से बात करने के विकल्प खोलें' : 'Open Talk to Bulbul Joshi menu'}
+        aria-label={language === 'hi' ? 'WhatsApp सहायता विकल्प खोलें' : 'Open private consultation quick menu'}
         className="inline-flex items-center gap-2 min-h-[44px] sm:min-h-[46px] pl-1.5 pr-3 sm:pr-3.5 py-1.5 rounded-full bg-[#241937]/95 backdrop-blur-sm text-[#FCF7ED] hover:bg-[#352650] border border-[#C89535]/55 shadow-[0_10px_24px_-8px_rgba(36,25,55,0.45)] transition-colors whitespace-nowrap cursor-pointer"
       >
         <img
-          src={FEMALE_ASTROLOGER_PORTRAIT}
-          alt={language === 'hi' ? 'एस्ट्रो बुलबुल जोशी' : 'Astro Bulbul Joshi'}
-          width={1200}
-          height={896}
+          src="/images/astro-bulbul-logo.webp"
+          alt={language === 'hi' ? 'एस्ट्रो बुलबुल जोशी लोगो' : 'Astro Bulbul Joshi crest'}
+          width={48}
+          height={48}
           loading="lazy"
           decoding="async"
-          referrerPolicy="no-referrer"
-          className="w-7 h-7 sm:w-8 sm:h-8 rounded-full object-cover object-top ring-1 ring-[#E8C988]"
+          className="w-7 h-7 sm:w-8 sm:h-8 rounded-full object-cover bg-[#FCF7ED] p-0.5 ring-1 ring-[#E8C988]"
         />
         <span className="text-left leading-tight">
           <span className="block text-[11px] sm:text-xs font-semibold text-[#FCF7ED]">
-            {language === 'hi' ? 'बुलबुल जोशी' : 'Ask Bulbul Joshi'}
+            {language === 'hi' ? 'सीधा परामर्श' : 'Private Chat'}
           </span>
           <span className="hidden sm:block text-[10px] text-[#E8C988]">
             {language === 'hi' ? 'WhatsApp · कॉल' : 'WhatsApp · Call'}

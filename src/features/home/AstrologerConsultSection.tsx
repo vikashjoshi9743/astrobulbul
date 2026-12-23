@@ -10,7 +10,6 @@ import {
   ASTROLOGER_SERVICES,
   type AstrologerServiceItem,
 } from '@/src/data/panchangServicesData';
-import { FEMALE_ASTROLOGER_PORTRAIT } from '@/src/lib/brandAssets';
 import { ROUTES } from '@/src/lib/routes';
 
 export function AstrologerConsultSection() {
@@ -75,11 +74,11 @@ export function AstrologerConsultSection() {
             <div className="lg:col-span-5">
               <div className="aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#F5ECDA]">
                 <img
-                  src={FEMALE_ASTROLOGER_PORTRAIT}
+                  src="/src/assets/images/astrology_kundli_reading_1797829809676.webp"
                   alt={
                     language === 'hi'
-                      ? 'ज्योतिषाचार्य एस्ट्रो बुलबुल जोशी कुंडली विश्लेषण करते हुए'
-                      : 'Vedic astrologer Astro Bulbul Joshi reviewing a birth chart at her oak desk'
+                      ? 'वैदिक जन्म कुंडली चार्ट, पीतल कंपास और रुद्राक्ष'
+                      : 'Vedic Kundli birth chart flat-lay with brass compass and Rudraksha mala'
                   }
                   width={1200}
                   height={896}

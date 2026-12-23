@@ -39,24 +39,39 @@ function GoldenLotusIcon({ className = 'w-4 h-4' }: { className?: string }) {
   );
 }
 
-const HERO_HEADLINES = {
+interface HeroHeadlinePair {
+  lead: string;
+  accent: string;
+}
+
+const HERO_ROTATION_MS = 4600;
+
+const HERO_HEADLINES: Record<'en' | 'hi', readonly HeroHeadlinePair[]> = {
   en: [
-    'Discover the Universe Within.',
-    'Your Heart Deserves Clarity.',
-    'Find Your Path to Love & Happiness.',
-    'When Life Feels Uncertain, Find Your Direction.',
-    'Understand Your Stars. Understand Yourself.',
-    'A Safe Space for Your Heart & Soul.',
+    { lead: 'Discover the', accent: 'Universe Within.' },
+    { lead: 'Your Heart', accent: 'Deserves Clarity.' },
+    { lead: 'Find Your Path to', accent: 'Love & Happiness.' },
+    { lead: 'When Life Feels Uncertain,', accent: 'Find Your Direction.' },
+    { lead: 'Understand Your Stars.', accent: 'Understand Yourself.' },
+    { lead: 'A Safe Space for', accent: 'Your Heart & Soul.' },
   ],
   hi: [
-    'अपने भीतर छिपे ब्रह्मांड को पहचानें।',
-    'आपके दिल को भी सही दिशा और स्पष्टता मिलनी चाहिए।',
-    'प्यार और खुशियों की ओर अपना रास्ता खोजें।',
-    'जब जीवन में उलझन हो, तब सही दिशा खोजें।',
-    'अपने सितारों को समझें, खुद को पहचानें।',
-    'आपके दिल और आत्मा के लिए एक सुरक्षित जगह।',
+    { lead: 'अपने भीतर छिपे', accent: 'ब्रह्मांड को पहचानें।' },
+    { lead: 'आपके दिल को भी', accent: 'सही दिशा व स्पष्टता मिले।' },
+    { lead: 'प्यार और खुशियों की ओर', accent: 'अपना रास्ता खोजें।' },
+    { lead: 'जब जीवन में उलझन हो,', accent: 'तब सही दिशा खोजें।' },
+    { lead: 'अपने सितारों को समझें,', accent: 'खुद को पहचानें।' },
+    { lead: 'आपके दिल और आत्मा की', accent: 'एक सुरक्षित जगह।' },
   ],
-} as const;
+};
+
+function CelestialStarMark({ className = 'w-3 h-3' }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className={className}>
+      <path d="M12 1.5C12.9 7.1 16.9 11.1 22.5 12C16.9 12.9 12.9 16.9 12 22.5C11.1 16.9 7.1 12.9 1.5 12C7.1 11.1 11.1 7.1 12 1.5Z" />
+    </svg>
+  );
+}
 
 export function RelationshipHeroSection() {
   const { language } = useLanguage();
@@ -64,20 +79,23 @@ export function RelationshipHeroSection() {
   const [bannerError, setBannerError] = useState(false);
   const [avatarErrors, setAvatarErrors] = useState<Record<number, boolean>>({});
   const [headlineIndex, setHeadlineIndex] = useState(0);
+  const [isPaused, setIsPaused] = useState(false);
+
+  const headlines = HERO_HEADLINES[language];
 
   useEffect(() => {
     setHeadlineIndex(0);
   }, [language]);
 
   useEffect(() => {
-    if (prefersReduced) return;
+    if (prefersReduced || isPaused) return;
     const timer = window.setInterval(() => {
-      setHeadlineIndex((prev) => (prev + 1) % HERO_HEADLINES[language].length);
-    }, 4200);
+      setHeadlineIndex((prev) => (prev + 1) % headlines.length);
+    }, HERO_ROTATION_MS);
     return () => window.clearInterval(timer);
-  }, [language, prefersReduced]);
+  }, [headlines.length, isPaused, prefersReduced]);
 
-  const currentHeadline = HERO_HEADLINES[language][headlineIndex];
+  const currentHeadline = headlines[headlineIndex];
 
   const scrollToProfile = () => {
     const target = document.getElementById('life-solutions');
@@ -109,38 +127,112 @@ export function RelationshipHeroSection() {
         />
       )}
 
-      {/* Main Content Foreground — Balanced Compact Height so next section peeks above fold */}
-      <Container className="relative z-10 py-8 sm:py-10 lg:py-0 px-6 sm:px-10 lg:h-[385px] xl:h-[420px] flex items-center">
-        <div className="w-full lg:w-[48%] xl:w-[46%]">
+      {/* Main Content Foreground — Balanced Editorial Height so next section peeks above fold */}
+      <Container className="relative z-10 py-8 sm:py-10 lg:py-8 px-6 sm:px-10 lg:min-h-[430px] xl:min-h-[460px] flex items-center">
+        <div className="w-full lg:w-[49%] xl:w-[47%]">
           <div className="flex flex-col items-start">
-            <div className="flex items-center gap-2.5 w-full max-w-md">
-              <span aria-hidden="true" className="h-px w-7 sm:w-9 bg-[#C89535]/70 shrink-0" />
-              <p className="text-[11px] sm:text-xs font-semibold tracking-[0.1em] text-[#9A6E1C] whitespace-nowrap">
+            <div className="flex items-center gap-2 sm:gap-2.5 w-full max-w-md">
+              <CelestialStarMark className="w-3 h-3 text-[#C89535] shrink-0" />
+              <p className="text-[10.5px] sm:text-xs font-semibold tracking-[0.06em] sm:tracking-[0.12em] uppercase text-[#9A6E1C] leading-snug">
                 {language === 'hi'
                   ? 'केवल महिलाओं हेतु · एस्ट्रो बुलबुल जोशी'
                   : 'Women-Only Sanctuary · Astro Bulbul Joshi'}
               </p>
-              <span aria-hidden="true" className="h-px flex-1 max-w-[36px] bg-[#C89535]/70" />
+              <span aria-hidden="true" className="hidden sm:block h-px flex-1 max-w-[44px] bg-gradient-to-r from-[#C89535]/75 to-transparent" />
             </div>
 
-            <div className="mt-2.5 min-h-[76px] sm:min-h-[92px] lg:min-h-[104px] flex items-center">
-              <AnimatePresence mode="wait">
-                <motion.h1
-                  key={`${language}-${headlineIndex}`}
-                  id="discover-universe-banner-heading"
-                  initial={prefersReduced ? false : { opacity: 0, y: 8 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={prefersReduced ? undefined : { opacity: 0, y: -8 }}
-                  transition={{ duration: 0.42, ease: [0.22, 1, 0.36, 1] }}
-                  className={`font-editorial font-semibold text-[#231936] tracking-[-0.02em] ${
-                    language === 'hi'
-                      ? 'text-[clamp(1.55rem,2.9vw,2.55rem)] leading-[1.2]'
-                      : 'text-[clamp(1.65rem,2.9vw,2.65rem)] leading-[1.12]'
-                  }`}
+            {/* Signature Editorial Two-Line Rotating Headline */}
+            <div
+              className="mt-3 w-full max-w-xl"
+              onMouseEnter={() => setIsPaused(true)}
+              onMouseLeave={() => setIsPaused(false)}
+              onFocus={() => setIsPaused(true)}
+              onBlur={() => setIsPaused(false)}
+            >
+              <div className="min-h-[82px] sm:min-h-[98px] lg:min-h-[112px] flex items-center">
+                <AnimatePresence mode="wait">
+                  <motion.h1
+                    key={`${language}-${headlineIndex}`}
+                    id="discover-universe-banner-heading"
+                    initial={prefersReduced ? false : { opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    exit={prefersReduced ? undefined : { opacity: 0, y: -6 }}
+                    transition={{ duration: 0.34, ease: [0.22, 1, 0.36, 1] }}
+                    className={`w-full tracking-[-0.02em] text-balance ${
+                      language === 'hi'
+                        ? 'font-sanskrit text-[clamp(1.65rem,2.95vw,2.6rem)] leading-[1.24]'
+                        : 'font-editorial text-[clamp(1.85rem,3.1vw,2.95rem)] leading-[1.08]'
+                    }`}
+                  >
+                    <motion.span
+                      initial={prefersReduced ? false : { opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.42, ease: [0.16, 1, 0.3, 1] }}
+                      className="block font-semibold text-[#231936]"
+                    >
+                      {currentHeadline.lead}
+                    </motion.span>
+                    <motion.span
+                      initial={prefersReduced ? false : { opacity: 0, y: 12 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.46, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
+                      className={`block bg-gradient-to-r from-[#8D6114] via-[#B85A14] to-[#C89535] bg-clip-text text-transparent pb-0.5 ${
+                        language === 'hi'
+                          ? 'font-semibold mt-0.5'
+                          : 'italic font-medium'
+                      }`}
+                    >
+                      {currentHeadline.accent}
+                    </motion.span>
+                  </motion.h1>
+                </AnimatePresence>
+              </div>
+
+              {/* Delicate Celestial Hairline & Interactive Progress Controls */}
+              <div className="mt-2.5 flex items-center gap-3 max-w-sm">
+                <span className="text-[11px] font-semibold tabular-nums tracking-[0.08em] text-[#9A6E1C] shrink-0">
+                  {String(headlineIndex + 1).padStart(2, '0')}
+                  <span className="text-[#C89535]/60"> / {String(headlines.length).padStart(2, '0')}</span>
+                </span>
+                <div
+                  className="flex items-center gap-1.5 flex-1"
+                  role="tablist"
+                  aria-label={language === 'hi' ? 'मुख्य संदेश चुनें' : 'Choose hero message'}
                 >
-                  {currentHeadline}
-                </motion.h1>
-              </AnimatePresence>
+                  {headlines.map((item, idx) => {
+                    const isActive = idx === headlineIndex;
+                    return (
+                      <button
+                        key={`${language}-dot-${item.lead}`}
+                        type="button"
+                        role="tab"
+                        aria-selected={isActive}
+                        aria-label={`${item.lead} ${item.accent}`}
+                        onClick={() => setHeadlineIndex(idx)}
+                        className="group relative flex-1 h-5 flex items-center cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#C89535] rounded"
+                      >
+                        <span className="relative block w-full h-[2px] rounded-full bg-[#C89535]/25 overflow-hidden transition-colors group-hover:bg-[#C89535]/45">
+                          {isActive && (
+                            <motion.span
+                              key={`${language}-bar-${headlineIndex}-${isPaused ? 'p' : 'r'}`}
+                              initial={{ scaleX: prefersReduced || isPaused ? 1 : 0 }}
+                              animate={{ scaleX: 1 }}
+                              transition={
+                                prefersReduced || isPaused
+                                  ? { duration: 0 }
+                                  : { duration: HERO_ROTATION_MS / 1000, ease: 'linear' }
+                              }
+                              style={{ transformOrigin: 'left center' }}
+                              className="absolute inset-0 bg-gradient-to-r from-[#9A6E1C] to-[#C89535]"
+                            />
+                          )}
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+                <CelestialStarMark className="w-2.5 h-2.5 text-[#C89535]/80 shrink-0" />
+              </div>
             </div>
 
             <div

@@ -10,7 +10,6 @@ import {
   GLOBAL_TIMEZONE_GUIDE,
   SAFETY_CHARTER,
 } from '@/src/data/womenSanctuaryData';
-import { FEMALE_ASTROLOGER_PORTRAIT } from '@/src/data/sanatanPoojaData';
 import { StructuredData } from '@/src/components/common/StructuredData';
 import { useDocumentTitle } from '@/src/hooks/useDocumentTitle';
 import { ROUTES } from '@/src/lib/routes';
@@ -77,11 +76,11 @@ export function PrivacyFaqPage() {
             ? 'बुकिंग से पहले हर उस प्रश्न का स्पष्ट उत्तर जानें जो महिलाओं और युवतियों के मन में होता है—गोपनीयता, परिवार सुरक्षा, विदेश समय और सरल उपाय।'
             : 'Read exactly how we protect every woman’s chat, phone number, and love-life story across India and worldwide—zero spam, zero fear, zero leaks.'
         }
-        imageSrc={FEMALE_ASTROLOGER_PORTRAIT}
+        imageSrc="/src/assets/images/personal_spiritual_growth_1797848992144.webp"
         imageAlt={
           language === 'hi'
-            ? 'एस्ट्रो बुलबुल जोशी अपनी शांत डेस्क पर'
-            : 'Astro Bulbul Joshi smiling warmly at her private consultation desk'
+            ? 'शांत वातावरण में दीपक और डायरी के साथ महिला'
+            : 'Serene woman writing in a journal beside a brass diya and jasmine flowers'
         }
         imageAspect="fourThree"
         imageCaption={

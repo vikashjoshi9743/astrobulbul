@@ -7,7 +7,6 @@ import { EditorialBanner } from '@/src/components/common/EditorialBanner';
 import { SectionHeading } from '@/src/components/common/SectionHeading';
 import { useLanguage } from '@/src/contexts/LanguageContext';
 import { COSMIC_PILLARS } from '@/src/data/cosmicPillars';
-import { FEMALE_ASTROLOGER_PORTRAIT } from '@/src/data/sanatanPoojaData';
 import { useDocumentTitle } from '@/src/hooks/useDocumentTitle';
 import { ROUTES } from '@/src/lib/routes';
 
@@ -89,7 +88,7 @@ const HERITAGE_CHAPTERS = [
   },
   {
     id: 'services',
-    image: FEMALE_ASTROLOGER_PORTRAIT,
+    image: '/src/assets/images/astrology_kundli_reading_1797829809676.webp',
     route: ROUTES.services,
     sanskrit: 'व्यक्तिगत परामर्श',
     title: {
