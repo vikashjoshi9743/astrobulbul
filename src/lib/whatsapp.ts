@@ -13,8 +13,8 @@ export const WHATSAPP_RAW_NUMBER = '917986877465';
 // Business email not available yet — add verified business email here when ready
 export const CONTACT_EMAIL = '';
 export const SERVICE_REGION = {
-  en: 'Jaipur, India · Online Worldwide (UK, USA, Canada, UAE, Australia)',
-  hi: 'जयपुर, भारत · विश्वव्यापी ऑनलाइन सेवा (UK, USA, Canada, UAE, Australia)',
+  en: 'Haridwar, Uttarakhand, India · Online Worldwide (UK, USA, Canada, UAE, Australia)',
+  hi: 'हरिद्वार, उत्तराखंड, भारत · विश्वव्यापी ऑनलाइन सेवा (UK, USA, Canada, UAE, Australia)',
 };
 
 export function buildWhatsAppUrl(customMessage?: string): string {

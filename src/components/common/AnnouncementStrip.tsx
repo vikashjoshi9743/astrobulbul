@@ -44,8 +44,8 @@ export function AnnouncementStrip() {
         <Clock className="w-3 h-3 shrink-0" aria-hidden="true" />
         <span>
           {isHi
-            ? `समय शेष ${countdown.hours}:${countdown.minutes}:${countdown.seconds}`
-            : `${countdown.isTomorrowWindow ? 'Next batch' : 'Closes in'} ${countdown.hours}:${countdown.minutes}:${countdown.seconds}`}
+            ? `समय शेष ${countdown.hours}:${countdown.minutes}:${countdown.seconds} IST`
+            : `${countdown.isTomorrowWindow ? 'Next batch' : 'Closes in'} ${countdown.hours}:${countdown.minutes}:${countdown.seconds} IST`}
         </span>
       </span>
 

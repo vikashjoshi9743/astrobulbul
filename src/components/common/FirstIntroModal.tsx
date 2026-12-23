@@ -82,7 +82,7 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
     return () => window.removeEventListener(OPEN_FIRST_INTRO_EVENT, handleOpen);
   }, []);
 
-  // Gently auto-open once per session after 5s (skip if already opened on lazy mount)
+  // Gently auto-open once per session after 25s so visitors can read calmly first
   useEffect(() => {
     if (initialOpen) return;
     try {
@@ -97,7 +97,7 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
         // Ignore storage errors
       }
       setOpen(true);
-    }, 5000);
+    }, 25000);
     return () => window.clearTimeout(timer);
   }, [initialOpen]);
 

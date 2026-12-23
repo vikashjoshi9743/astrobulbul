@@ -46,7 +46,7 @@ export function MainLayout({ children }: MainLayoutProps) {
             // Ignore storage errors
           }
           setMountIntroModal(true);
-        }, 5000);
+        }, 25000);
       }
     } catch {
       // Ignore storage errors

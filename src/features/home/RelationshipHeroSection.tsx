@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react';
-import { AnimatePresence, motion } from 'framer-motion';
+import { useState } from 'react';
+import { motion } from 'framer-motion';
 import { ArrowRight, Star } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Container } from '@/src/components/common/Container';
@@ -39,48 +39,19 @@ function GoldenLotusIcon({ className = 'w-4 h-4' }: { className?: string }) {
   );
 }
 
-const HERO_HEADLINES = {
-  en: [
-    'Discover the Universe Within.',
-    'Your Heart Deserves Clarity.',
-    'Find Your Path to Love & Happiness.',
-    'When Life Feels Uncertain, Find Your Direction.',
-    'Understand Your Stars. Understand Yourself.',
-    'A Safe Space for Your Heart & Soul.',
-  ],
-  hi: [
-    'अपने भीतर छिपे ब्रह्मांड को पहचानें।',
-    'आपके दिल को भी सही दिशा और स्पष्टता मिलनी चाहिए।',
-    'प्यार और खुशियों की ओर अपना रास्ता खोजें।',
-    'जब जीवन में उलझन हो, तब सही दिशा खोजें।',
-    'अपने सितारों को समझें, खुद को पहचानें।',
-    'आपके दिल और आत्मा के लिए एक सुरक्षित जगह।',
-  ],
-} as const;
-
 export function RelationshipHeroSection() {
   const { language } = useLanguage();
   const prefersReduced = usePrefersReducedMotion();
   const [bannerError, setBannerError] = useState(false);
   const [avatarErrors, setAvatarErrors] = useState<Record<number, boolean>>({});
-  const [headlineIndex, setHeadlineIndex] = useState(0);
 
-  useEffect(() => {
-    setHeadlineIndex(0);
-  }, [language]);
-
-  useEffect(() => {
-    if (prefersReduced) return;
-    const timer = window.setInterval(() => {
-      setHeadlineIndex((prev) => (prev + 1) % HERO_HEADLINES[language].length);
-    }, 5000);
-    return () => window.clearInterval(timer);
-  }, [language, prefersReduced]);
-
-  const currentHeadline = HERO_HEADLINES[language][headlineIndex];
+  const currentHeadline =
+    language === 'hi'
+      ? 'अपने भीतर छिपे ब्रह्मांड को पहचानें।'
+      : 'Discover the Universe Within.';
 
   const scrollToProfile = () => {
-    const target = document.getElementById('astrology-specialties');
+    const target = document.getElementById('life-solutions');
     if (target) {
       target.scrollIntoView({ behavior: 'smooth' });
     }
@@ -123,24 +94,17 @@ export function RelationshipHeroSection() {
               <span aria-hidden="true" className="h-px flex-1 max-w-[36px] bg-[#C89535]/70" />
             </div>
 
-            <div className="mt-2.5 min-h-[76px] sm:min-h-[92px] lg:min-h-[104px] flex items-center">
-              <AnimatePresence mode="wait">
-                <motion.h1
-                  key={`${language}-${headlineIndex}`}
-                  id="discover-universe-banner-heading"
-                  initial={prefersReduced ? false : { opacity: 0, y: 8 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={prefersReduced ? undefined : { opacity: 0, y: -8 }}
-                  transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-                  className={`font-editorial font-semibold text-[#231936] tracking-[-0.02em] ${
-                    language === 'hi'
-                      ? 'text-[clamp(1.55rem,2.9vw,2.55rem)] leading-[1.2]'
-                      : 'text-[clamp(1.65rem,2.9vw,2.65rem)] leading-[1.12]'
-                  }`}
-                >
-                  {currentHeadline}
-                </motion.h1>
-              </AnimatePresence>
+            <div className="mt-2.5 min-h-[60px] sm:min-h-[72px] lg:min-h-[84px] flex items-center">
+              <h1
+                id="discover-universe-banner-heading"
+                className={`font-editorial font-semibold text-[#231936] tracking-[-0.02em] ${
+                  language === 'hi'
+                    ? 'text-[clamp(1.55rem,2.9vw,2.55rem)] leading-[1.2]'
+                    : 'text-[clamp(1.65rem,2.9vw,2.65rem)] leading-[1.12]'
+                }`}
+              >
+                {currentHeadline}
+              </h1>
             </div>
 
             <div
