@@ -1,0 +1,123 @@
+import { MapPin, MessageCircle } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { BrandMark } from '@/src/components/common/BrandMark';
+import { Container } from '@/src/components/common/Container';
+import { useLanguage } from '@/src/contexts/LanguageContext';
+import { NAVIGATION_ITEMS, TRUST_LINKS } from '@/src/data/navigation';
+import { SITE_COPY } from '@/src/data/translations';
+import { ROUTES } from '@/src/lib/routes';
+import {
+  buildWhatsAppUrl,
+  WHATSAPP_DISPLAY_PHONE,
+} from '@/src/lib/whatsapp';
+
+export function Footer() {
+  const { language, t } = useLanguage();
+  const whatsappHref = buildWhatsAppUrl();
+
+  return (
+    <footer className="relative z-10 overflow-hidden border-t border-[#C89535]/40 bg-[#0B132B]">
+      <Container className="relative z-10 py-8 sm:py-10 text-[#FCF7ED]">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
+          {/* Brand, Contact & Haridwar Address Column */}
+          <div className="md:col-span-6 space-y-3">
+            <Link
+              to={ROUTES.home}
+              className="inline-flex flex-col sm:flex-row sm:items-center max-w-full rounded-xl bg-[#FCF7ED]/95 px-3 py-1.5 shadow-sm focus-visible:outline-2 focus-visible:outline-[#E6C272]"
+            >
+              <span className="inline-flex sm:hidden">
+                <BrandMark compact />
+              </span>
+              <span className="sm:hidden mt-1 pl-10 text-[9.5px] font-semibold uppercase tracking-[0.08em] text-[#9A6E1C] leading-[1.3]">
+                Vedic Astrology &amp; Relationship Guidance
+              </span>
+              <span className="hidden sm:inline-flex">
+                <BrandMark />
+              </span>
+            </Link>
+            <p className="text-xs font-semibold text-[#E6C272]">
+              {language === 'hi'
+                ? 'महिलाओं के लिए निजी परामर्श · १००% गोपनीय'
+                : 'Private Consultations for Women · 100% Confidential'}
+            </p>
+            <div className="flex flex-wrap items-center gap-3 pt-1">
+              <a
+                href={whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 min-h-[38px] px-4 py-1.5 rounded-full bg-[#1B6B46] text-[#FCF7ED] hover:bg-[#155739] text-xs font-semibold transition-colors shadow-sm"
+              >
+                <MessageCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                <span>WhatsApp · {WHATSAPP_DISPLAY_PHONE}</span>
+              </a>
+            </div>
+            <a
+              href="https://maps.google.com/?q=Haridwar,Uttarakhand,India"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-xs text-[#FCF7ED]/85 hover:text-[#E6C272] transition-colors pt-1"
+            >
+              <MapPin className="w-3.5 h-3.5 text-[#E6C272] shrink-0" aria-hidden="true" />
+              <span>
+                {language === 'hi'
+                  ? 'हरिद्वार, उत्तराखंड, भारत · Google Maps पर देखें →'
+                  : 'Haridwar, Uttarakhand, India · View on Google Maps →'}
+              </span>
+            </a>
+          </div>
+
+          {/* Primary Pages Column */}
+          <div className="md:col-span-6">
+            <h3 className="font-editorial text-sm font-semibold tracking-[0.06em] text-[#E6C272] mb-3">
+              {language === 'hi' ? 'मुख्य पृष्ठ' : 'Explore Site'}
+            </h3>
+            <ul className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-1.5 text-sm">
+              {[...NAVIGATION_ITEMS, ...TRUST_LINKS].map((item) => (
+                <li key={item.key}>
+                  <Link
+                    to={item.path}
+                    className="inline-flex items-center min-h-[28px] text-[#FCF7ED]/90 hover:text-[#E6C272] transition-colors whitespace-nowrap"
+                  >
+                    {t(item.label)}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        {/* Bottom Copyright & Legal Bar */}
+        <div className="mt-7 pt-4 border-t border-[#E6C272]/25 space-y-2 text-xs text-[#FCF7ED]/80">
+          <p className="leading-relaxed">
+            {language === 'hi'
+              ? 'अस्वीकरण: ज्योतिष व टैरो परामर्श केवल व्यक्तिगत मार्गदर्शन व आत्म-चिंतन हेतु हैं; ये किसी मेडिकल, कानूनी या वित्तीय सलाह का विकल्प नहीं हैं।'
+              : 'Disclaimer: Vedic astrology and Tarot consultations are provided for spiritual reflection and personal guidance only—not medical, legal, or financial advice.'}
+          </p>
+          <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+            <p>{t(SITE_COPY.footer.copyright)}</p>
+            <div className="flex flex-wrap items-center gap-4">
+              <Link
+                to={ROUTES.privacyPolicy}
+                className="hover:text-[#E6C272] underline underline-offset-4 transition-colors"
+              >
+                {language === 'hi' ? 'गोपनीयता नीति' : 'Privacy Policy'}
+              </Link>
+              <Link
+                to={ROUTES.terms}
+                className="hover:text-[#E6C272] underline underline-offset-4 transition-colors"
+              >
+                {language === 'hi' ? 'नियम व शर्तें' : 'Terms & Disclaimer'}
+              </Link>
+              <Link
+                to={ROUTES.privacyFaq}
+                className="hover:text-[#E6C272] underline underline-offset-4 transition-colors"
+              >
+                {language === 'hi' ? 'गोपनीयता प्रश्न' : 'Privacy & FAQ'}
+              </Link>
+            </div>
+          </div>
+        </div>
+      </Container>
+    </footer>
+  );
+}

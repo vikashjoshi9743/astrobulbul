@@ -1,0 +1,28 @@
+import type { RouteKey } from '@/src/types/i18n';
+
+export const ROUTES: Record<RouteKey, string> = {
+  home: '/',
+  about: '/about',
+  services: '/services',
+  loveMatch: '/love-compatibility',
+  stories: '/stories',
+  guides: '/guides',
+  privacyFaq: '/privacy-faq',
+  privacyPolicy: '/privacy-policy',
+  terms: '/terms',
+  booking: '/booking',
+  contact: '/contact',
+  india: '/india',
+  uk: '/uk',
+  canada: '/canada',
+  australia: '/australia',
+  usa: '/usa',
+  uae: '/uae',
+  locations: '/locations',
+  universe: '/universe',
+  navagraha: '/navagraha',
+  rashis: '/rashis',
+  nakshatra: '/nakshatra',
+  sanatan: '/sanatan',
+  panchang: '/panchang',
+};

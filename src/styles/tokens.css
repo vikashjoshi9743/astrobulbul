@@ -1,0 +1,28 @@
+:root {
+  /* Color Palette — DIVINE UNIVERSE (Warm Ivory & Sacred Gold Editorial) */
+  --color-cream-canvas: #FCF7ED;
+  --color-cream-soft: #F5ECDA;
+  --color-paper-white: #FFFDF9;
+  --color-plum-ink: #231936;
+  --color-plum-cta: #241937;
+  --color-body-ink: #433A4B;
+  --color-muted-ink: #6E6178;
+  --color-divine-gold: #C89535;
+  --color-divine-gold-deep: #9A6E1C;
+  --color-saffron-ink: #B85A14;
+
+  /* Surfaces & Hairlines */
+  --surface-card: #FFFDF9;
+  --surface-tint: #F7EFE1;
+  --border-gold-subtle: rgba(200, 149, 53, 0.28);
+  --border-gold-glow: rgba(200, 149, 53, 0.55);
+
+  /* Typography */
+  --font-display: 'Playfair Display', 'Cinzel', 'Noto Serif Devanagari', Georgia, serif;
+  --font-sans: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  --font-hindi: 'Noto Sans Devanagari', 'Inter', sans-serif;
+  --font-sanskrit: 'Noto Serif Devanagari', 'Cinzel', serif;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "DIVINE UNIVERSE",
+  "description": "A Living Universe of Vedic Astrology & Sanatan Spirituality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,122 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+
+@theme {
+  --color-cosmic-navy: #241937;
+  --color-deep-space: #F5ECDA;
+  --color-divine-gold: #C89535;
+  --color-saffron: #B85A14;
+  --color-celestial-blue: #5A4B75;
+  --color-ivory: #FCF7ED;
+
+  --font-display: 'Playfair Display', 'Cinzel', 'Noto Serif Devanagari', Georgia, serif;
+  --font-sans: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  --font-hindi: 'Noto Sans Devanagari', 'Inter', sans-serif;
+  --font-sanskrit: 'Noto Serif Devanagari', 'Cinzel', serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-cream-canvas);
+    color: var(--color-plum-ink);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: var(--color-cream-canvas);
+    color: var(--color-plum-ink);
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html[lang="hi"] body {
+    font-family: var(--font-hindi);
+    line-height: 1.7;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-divine-gold-deep);
+    outline-offset: 3px;
+  }
+}
+
+/* Reusable Design System Utilities */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-hindi {
+  font-family: var(--font-hindi);
+}
+
+.font-sanskrit {
+  font-family: var(--font-sanskrit);
+}
+
+.font-editorial {
+  font-family: 'Playfair Display', 'Cinzel', 'Noto Serif Devanagari', Georgia, serif;
+}
+
+.editorial-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-gold-subtle);
+  box-shadow: 0 12px 32px -18px rgba(35, 25, 54, 0.14);
+}
+
+.editorial-surface {
+  background-color: var(--surface-tint);
+  border: 1px solid var(--border-gold-subtle);
+}
+
+.gold-glow-hover {
+  transition: transform 160ms var(--ease-editorial), box-shadow 180ms var(--ease-editorial), border-color 160ms var(--ease-editorial), background-color 160ms var(--ease-editorial);
+}
+
+.gold-glow-hover:hover {
+  box-shadow: 0 12px 28px -12px rgba(36, 25, 55, 0.25);
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 48s linear infinite;
+}
+
+.marquee-track[data-paused="true"] {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .marquee-track {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
