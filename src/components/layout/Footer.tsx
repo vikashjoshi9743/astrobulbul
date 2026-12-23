@@ -1,6 +1,5 @@
 import { MapPin, MessageCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { BrandMark } from '@/src/components/common/BrandMark';
 import { Container } from '@/src/components/common/Container';
 import { useLanguage } from '@/src/contexts/LanguageContext';
 import { NAVIGATION_ITEMS, TRUST_LINKS } from '@/src/data/navigation';
@@ -23,16 +22,23 @@ export function Footer() {
           <div className="md:col-span-6 space-y-3">
             <Link
               to={ROUTES.home}
-              className="inline-flex flex-col sm:flex-row sm:items-center max-w-full rounded-xl bg-[#FCF7ED]/95 px-3 py-1.5 shadow-sm focus-visible:outline-2 focus-visible:outline-[#E6C272]"
+              className="group inline-flex items-center gap-2.5 sm:gap-3 max-w-full rounded-lg focus-visible:outline-2 focus-visible:outline-[#E6C272]"
             >
-              <span className="inline-flex sm:hidden">
-                <BrandMark compact />
-              </span>
-              <span className="sm:hidden mt-1 pl-10 text-[9.5px] font-semibold uppercase tracking-[0.08em] text-[#9A6E1C] leading-[1.3]">
-                Vedic Astrology &amp; Relationship Guidance
-              </span>
-              <span className="hidden sm:inline-flex">
-                <BrandMark />
+              <img
+                src="/images/astro-bulbul-logo.webp"
+                alt="Astro Bulbul Joshi Logo"
+                width={256}
+                height={256}
+                decoding="async"
+                className="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-full bg-[#FCF7ED] p-0.5 object-contain ring-1 ring-[#E6C272]/50 shadow-sm"
+              />
+              <span className="flex flex-col min-w-0 leading-tight">
+                <span className="font-editorial font-bold text-[#FCF7ED] group-hover:text-[#E6C272] transition-colors text-[14px] max-[339px]:text-[13px] sm:text-[17px] tracking-[0.06em] sm:tracking-[0.08em]">
+                  ASTRO BULBUL JOSHI
+                </span>
+                <span className="mt-1 text-[10px] sm:text-[10.5px] font-medium uppercase tracking-[0.08em] sm:tracking-[0.11em] text-[#E6C272]/90 leading-[1.3]">
+                  Vedic Astrology &amp; Relationship Guidance
+                </span>
               </span>
             </Link>
             <p className="text-xs font-semibold text-[#E6C272]">
