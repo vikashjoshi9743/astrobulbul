@@ -73,22 +73,87 @@ export function Footer() {
           </div>
 
           {/* Primary Pages Column */}
-          <div className="md:col-span-6">
-            <h3 className="font-editorial text-sm font-semibold tracking-[0.06em] text-[#E6C272] mb-3">
-              {language === 'hi' ? 'मुख्य पृष्ठ' : 'Explore Site'}
-            </h3>
-            <ul className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-1.5 text-sm">
-              {[...NAVIGATION_ITEMS, ...TRUST_LINKS].map((item) => (
-                <li key={item.key}>
+          <div className="md:col-span-6 space-y-5">
+            <div>
+              <h3 className="font-editorial text-sm font-semibold tracking-[0.06em] text-[#E6C272] mb-3">
+                {language === 'hi' ? 'मुख्य पृष्ठ' : 'Explore Site'}
+              </h3>
+              <ul className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-1.5 text-sm">
+                {[...NAVIGATION_ITEMS, ...TRUST_LINKS].map((item) => (
+                  <li key={item.key}>
+                    <Link
+                      to={item.path}
+                      className="inline-flex items-center min-h-[28px] text-[#FCF7ED]/90 hover:text-[#E6C272] transition-colors whitespace-nowrap"
+                    >
+                      {t(item.label)}
+                    </Link>
+                  </li>
+                ))}
+                <li>
                   <Link
-                    to={item.path}
+                    to={ROUTES.guides}
                     className="inline-flex items-center min-h-[28px] text-[#FCF7ED]/90 hover:text-[#E6C272] transition-colors whitespace-nowrap"
                   >
-                    {t(item.label)}
+                    {language === 'hi' ? 'ज्योतिष गाइड्स' : 'Guides'}
                   </Link>
                 </li>
-              ))}
-            </ul>
+                <li>
+                  <Link
+                    to={ROUTES.locations}
+                    className="inline-flex items-center min-h-[28px] text-[#FCF7ED]/90 hover:text-[#E6C272] transition-colors whitespace-nowrap"
+                  >
+                    {language === 'hi' ? 'सभी 28 देश' : 'Global Locations'}
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            <div className="pt-3 border-t border-[#E6C272]/20 space-y-2.5 text-xs">
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                <span className="font-semibold text-[#E6C272] tracking-[0.04em]">
+                  {language === 'hi' ? 'देश:' : 'Countries:'}
+                </span>
+                {[
+                  { path: ROUTES.india, en: 'India', hi: 'भारत' },
+                  { path: ROUTES.uk, en: 'UK', hi: 'UK' },
+                  { path: ROUTES.canada, en: 'Canada', hi: 'कनाडा' },
+                  { path: ROUTES.usa, en: 'USA', hi: 'USA' },
+                  { path: ROUTES.australia, en: 'Australia', hi: 'ऑस्ट्रेलिया' },
+                  { path: ROUTES.uae, en: 'UAE', hi: 'UAE' },
+                ].map((c) => (
+                  <Link
+                    key={c.path}
+                    to={c.path}
+                    className="text-[#FCF7ED]/80 hover:text-[#E6C272] transition-colors whitespace-nowrap"
+                  >
+                    {language === 'hi' ? c.hi : c.en}
+                  </Link>
+                ))}
+              </div>
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                <span className="font-semibold text-[#E6C272] tracking-[0.04em]">
+                  {language === 'hi' ? 'प्रमुख शहर:' : 'Cities:'}
+                </span>
+                {[
+                  { path: '/astrologer-in-haridwar', en: 'Haridwar', hi: 'हरिद्वार' },
+                  { path: '/astrologer-in-delhi', en: 'Delhi NCR', hi: 'दिल्ली NCR' },
+                  { path: '/astrologer-in-mumbai', en: 'Mumbai', hi: 'मुंबई' },
+                  { path: '/astrologer-in-london', en: 'London', hi: 'लंदन' },
+                  { path: '/astrologer-in-dubai', en: 'Dubai', hi: 'दुबई' },
+                  { path: '/astrologer-in-toronto', en: 'Toronto', hi: 'टोरंटो' },
+                  { path: '/astrologer-in-sydney', en: 'Sydney', hi: 'सिडनी' },
+                  { path: '/astrologer-in-new-york', en: 'New York', hi: 'न्यूयॉर्क' },
+                ].map((city) => (
+                  <Link
+                    key={city.path}
+                    to={city.path}
+                    className="text-[#FCF7ED]/80 hover:text-[#E6C272] transition-colors whitespace-nowrap"
+                  >
+                    {language === 'hi' ? city.hi : city.en}
+                  </Link>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
 

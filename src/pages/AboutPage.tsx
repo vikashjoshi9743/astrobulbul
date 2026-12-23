@@ -150,32 +150,19 @@ export function AboutPage() {
           }
           className="group block relative w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#C89535]"
         >
-          <div className="relative flex w-full items-center justify-center max-h-[160px] sm:max-h-[220px] md:max-h-[260px] lg:max-h-[300px] overflow-hidden">
-            {/* Ambient edge-to-edge color extension behind compact banner on wide screens */}
-            <img
-              src="/assets/aistudio/Astro_Bulbul_Joshi_Cosmic_Guidance_Banner_6e161fec.png"
-              alt=""
-              aria-hidden="true"
-              width={2048}
-              height={768}
-              decoding="async"
-              className="hidden sm:block pointer-events-none absolute inset-0 w-full h-full object-cover object-center scale-110 blur-2xl opacity-60 select-none"
-            />
-            <img
-              src="/assets/aistudio/Astro_Bulbul_Joshi_Cosmic_Guidance_Banner_6e161fec.png"
-              alt={
-                language === 'hi'
-                  ? 'एस्ट्रो बुलबुल जोशी — वैदिक ज्योतिष एवं संबंध मार्गदर्शन'
-                  : 'Astro Bulbul Joshi — Vedic Astrology and Relationship Guidance cosmic banner'
-              }
-              width={2048}
-              height={768}
-              decoding="async"
-              fetchPriority="high"
-              referrerPolicy="no-referrer"
-              className="relative z-10 w-auto max-w-full h-auto max-h-[160px] sm:h-[220px] sm:max-h-[220px] md:h-[260px] md:max-h-[260px] lg:h-[300px] lg:max-h-[300px] object-contain object-center select-none transition-transform duration-500 ease-out group-hover:scale-[1.01] sm:[mask-image:linear-gradient(90deg,transparent_0%,black_9%,black_91%,transparent_100%)] sm:[-webkit-mask-image:linear-gradient(90deg,transparent_0%,black_9%,black_91%,transparent_100%)]"
-            />
-          </div>
+          <img
+            src="/images/banner-about.webp"
+            alt={
+              language === 'hi'
+                ? 'एस्ट्रो बुलबुल जोशी — वैदिक ज्योतिष एवं संबंध मार्गदर्शन'
+                : 'Astro Bulbul Joshi — Vedic Astrology and Relationship Guidance cosmic banner'
+            }
+            width={1600}
+            height={600}
+            decoding="async"
+            fetchPriority="high"
+            className="block w-full h-auto aspect-[8/3] max-h-[540px] object-cover object-center select-none transition-transform duration-500 ease-out group-hover:scale-[1.01]"
+          />
         </Link>
       </section>
 

@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect } from 'react';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { MainLayout } from '@/src/components/layout/MainLayout';
+import { CITY_ROUTES } from '@/src/data/cityRoutes';
 import { COUNTRY_ROUTES } from '@/src/data/countryRoutes';
 import { initGlobalTracking } from '@/src/lib/analytics';
 import { ROUTES } from '@/src/lib/routes';
@@ -9,6 +10,9 @@ import { HomePage } from '@/src/pages/HomePage';
 // Lazy-load secondary routes for faster initial Core Web Vitals (LCP / TBT)
 const AboutPage = lazy(() => import('@/src/pages/AboutPage').then((m) => ({ default: m.AboutPage })));
 const BookingPage = lazy(() => import('@/src/pages/BookingPage').then((m) => ({ default: m.BookingPage })));
+const CityLandingPage = lazy(() =>
+  import('@/src/pages/CityLandingPage').then((m) => ({ default: m.CityLandingPage }))
+);
 const ContactPage = lazy(() => import('@/src/pages/ContactPage').then((m) => ({ default: m.ContactPage })));
 const CountryLandingPage = lazy(() =>
   import('@/src/pages/CountryLandingPage').then((m) => ({ default: m.CountryLandingPage }))
@@ -99,6 +103,15 @@ export function AppRouter() {
                 key={market.slug}
                 path={market.path}
                 element={<CountryLandingPage countrySlug={market.slug} />}
+              />
+            ))}
+
+            {/* Dedicated City-Wise Local SEO Landing Pages */}
+            {CITY_ROUTES.map((city) => (
+              <Route
+                key={city.slug}
+                path={city.path}
+                element={<CityLandingPage citySlug={city.slug} />}
               />
             ))}
 
