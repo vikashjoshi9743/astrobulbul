@@ -106,8 +106,8 @@ export function BookingPage() {
   const whatsappSummaryUrl = buildWhatsAppUrl(
     [
       isHi
-        ? 'नमस्ते बुलबुल जोशी जी, मैं Divine Universe पर महिला-विशेष गोपनीय परामर्श बुक करना चाहती हूँ:'
-        : 'Namaste Bulbul Joshi Ji, I would like to book a private women-only appointment on Divine Universe:',
+        ? 'नमस्ते बुलबुल जोशी जी, मैं एस्ट्रो बुलबुल जोशी वेबसाइट पर महिला-विशेष गोपनीय परामर्श बुक करना चाहती हूँ:'
+        : 'Namaste Bulbul Joshi Ji, I would like to book a private women-only appointment with Astro Bulbul Joshi:',
       bookedRef ? (isHi ? `बुकिंग संदर्भ: ${bookedRef}` : `Booking Ref: ${bookedRef}`) : null,
       `${isHi ? 'नाम' : 'Name'}: ${fullName || (isHi ? 'परामर्शार्थी' : 'Seeker')}`,
       `${isHi ? 'फ़ोन' : 'Phone'}: ${phone || (isHi ? 'नहीं दिया गया' : 'Not provided')}`,
@@ -384,8 +384,8 @@ export function BookingPage() {
                         onChange={(e) => setCity(e.target.value)}
                         placeholder={
                           isHi
-                            ? 'जैसे: जयपुर, भारत या लंदन, UK'
-                            : 'e.g., Jaipur, India or London, UK'
+                            ? 'जैसे: हरिद्वार, भारत या लंदन, UK'
+                            : 'e.g., Haridwar, India or London, UK'
                         }
                         className="w-full min-h-[44px] rounded-xl border border-[#C89535]/40 bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
                       />
@@ -471,8 +471,8 @@ export function BookingPage() {
                       onChange={(e) => setBirthDetails(e.target.value)}
                       placeholder={
                         isHi
-                          ? 'उदा. 18 जून 1996, सुबह 07:10, जयपुर'
-                          : 'e.g., 18 June 1996, 07:10 AM, Jaipur'
+                          ? 'उदा. 18 जून 1996, सुबह 07:10, हरिद्वार'
+                          : 'e.g., 18 June 1996, 07:10 AM, Haridwar'
                       }
                       className="w-full min-h-[44px] rounded-xl border border-[#C89535]/40 bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
                     />

@@ -206,8 +206,8 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
                 className="block text-xs font-semibold text-[#9A6E1C] mb-1.5"
               >
                 {language === 'hi'
-                  ? 'जन्म तिथि, समय एवं स्थान (या दुकान का विवरण)'
-                  : 'Birth Date, Time & Place (or Shop Details)'}
+                  ? 'जन्म तिथि, समय एवं स्थान (वैकल्पिक)'
+                  : 'Birth Date, Time & Place (Optional)'}
               </label>
               <input
                 id="modal-birth"
@@ -216,8 +216,8 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
                 onChange={(e) => setBirthInfo(e.target.value)}
                 placeholder={
                   language === 'hi'
-                    ? 'जैसे: 12 अगस्त 1997, 07:15 AM, जयपुर'
-                    : 'e.g., 12 Aug 1997, 07:15 AM, Jaipur'
+                    ? 'जैसे: 12 अगस्त 1997, 07:15 AM, हरिद्वार'
+                    : 'e.g., 12 Aug 1997, 07:15 AM, Haridwar'
                 }
                 className="w-full min-h-[44px] rounded-lg border border-[#C89535]/40 bg-[#FFFDF9] px-3.5 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178]/65 focus:border-[#9A6E1C] focus:outline-none"
               />
@@ -238,8 +238,8 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
                 onChange={(e) => setQuestion(e.target.value)}
                 placeholder={
                   language === 'hi'
-                    ? 'प्रेम विवाह, व्यापार मंदी, नज़र दोष या कुंडली से जुड़ा प्रश्न...'
-                    : 'Love marriage guidance, shop Nazar protection, or Kundli question...'
+                    ? 'प्रेम विवाह, रिश्ते, करियर या कुंडली से जुड़ा प्रश्न...'
+                    : 'Love marriage guidance, relationship clarity, career, or Kundli question...'
                 }
                 className="w-full rounded-lg border border-[#C89535]/40 bg-[#FFFDF9] p-3.5 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178]/65 focus:border-[#9A6E1C] focus:outline-none"
               />

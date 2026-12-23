@@ -58,7 +58,7 @@ export function ContactPage() {
 
   const whatsappInquiryUrl = buildWhatsAppUrl(
     [
-      `Namaste Bulbul Joshi Ji, Inquiry from Divine Universe Contact Page:`,
+      `Namaste Bulbul Joshi Ji, Inquiry from Astro Bulbul Joshi Contact Page:`,
       name ? `Name: ${name}` : null,
       contact ? `Phone/Email: ${contact}` : null,
       `Topic: ${selectedService.title.en}`,
@@ -85,7 +85,7 @@ export function ContactPage() {
         }
         description={
           language === 'hi'
-            ? 'जन्म कुंडली विश्लेषण, प्रेम विवाह, टैरो-अंकज्योतिष या वास्तु व नज़र दोष उपायों के लिए अपना विवरण साझा करें अथवा सीधे WhatsApp करें।'
+            ? 'जन्म कुंडली विश्लेषण, प्रेम विवाह, टैरो-अंकज्योतिष या सरल गृह वास्तु मार्गदर्शन के लिए अपना विवरण साझा करें अथवा सीधे WhatsApp करें।'
             : 'Share your birth details or question below, or message Astro Bulbul Joshi directly via WhatsApp for a confidential consultation.'
         }
         imageSrc={FEMALE_ASTROLOGER_PORTRAIT}
@@ -259,8 +259,8 @@ export function ContactPage() {
                         onChange={(e) => setBirthDetails(e.target.value)}
                         placeholder={
                           language === 'hi'
-                            ? 'उदा. 14 मई 1995, 06:30 AM, वाराणसी'
-                            : 'e.g., 14 May 1995, 06:30 AM, Varanasi'
+                            ? 'उदा. 14 मई 1995, 06:30 AM, हरिद्वार'
+                            : 'e.g., 14 May 1995, 06:30 AM, Haridwar'
                         }
                         className="w-full min-h-[44px] rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
                       />
@@ -272,7 +272,7 @@ export function ContactPage() {
                       htmlFor="contact-message"
                       className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-2"
                     >
-                      {language === 'hi' ? 'आपका प्रश्न या पूजा विवरण *' : 'Your Question or Pooja Details *'}
+                      {language === 'hi' ? 'आपका प्रश्न या परामर्श विवरण *' : 'Your Question or Consultation Details *'}
                     </label>
                     <textarea
                       id="contact-message"
@@ -282,8 +282,8 @@ export function ContactPage() {
                       onChange={(e) => setMessage(e.target.value)}
                       placeholder={
                         language === 'hi'
-                          ? 'कृपया अपनी जिज्ञासा या पूजा-पाठ की आवश्यकता लिखें...'
-                          : 'Share your astrological question or Vedic ritual requirements...'
+                          ? 'प्रेम, विवाह, करियर, परिवार या कुंडली से जुड़ा अपना प्रश्न लिखें...'
+                          : 'Share your love, marriage, career, family, or astrology question...'
                       }
                       className="w-full rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] p-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
                     />

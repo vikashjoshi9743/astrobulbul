@@ -97,8 +97,8 @@ const HERITAGE_CHAPTERS = [
       hi: 'प्रेम विवाह एवं कुंडली परामर्श',
     },
     description: {
-      en: 'Connect with Astro Bulbul Joshi for Kundli matching, relationship clarity, Tarot, Vastu, and shop Nazar protection.',
-      hi: 'प्रेम विवाह समाधान, अष्टकूट मिलान, टैरो, वास्तु और दुकान रक्षा उपाय हेतु एस्ट्रो बुलबुल जोशी से जुड़ें।',
+      en: 'Connect with Astro Bulbul Joshi for Kundli matching, relationship clarity, Tarot, and practical home Vastu harmony.',
+      hi: 'प्रेम विवाह समाधान, अष्टकूट मिलान, टैरो और सरल गृह वास्तु संतुलन हेतु एस्ट्रो बुलबुल जोशी से जुड़ें।',
     },
     cta: { en: 'Talk to Bulbul Joshi', hi: 'बुलबुल जोशी से बात करें' },
   },

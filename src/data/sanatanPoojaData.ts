@@ -86,7 +86,7 @@ export const ASTROLOGY_SPECIALTIES_LIST: readonly AstrologySpecialtyItem[] = [
     sessionMeta: { en: '45 min · Floor Plan', hi: '४५ मिनट · नक्शा समीक्षा' },
     highlights: [
       { en: 'Entrance, kitchen & bedroom alignment', hi: 'मुख्य द्वार, रसोई व शयनकक्ष दिशा जांच' },
-      { en: 'Non-structural balance & Nazar remedies', hi: 'सरल सजावट व सकारात्मक ऊर्जा उपाय' },
+      { en: 'Non-structural balance & energy harmony', hi: 'सरल सजावट व सकारात्मक ऊर्जा उपाय' },
     ],
   },
   {

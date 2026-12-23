@@ -9,6 +9,7 @@ import { CosmicPillarsSection } from '@/src/features/home/CosmicPillarsSection';
 import { KeepsakeRoadmapPreview } from '@/src/features/home/KeepsakeRoadmapPreview';
 import { LifeSolutionsSection } from '@/src/features/home/LifeSolutionsSection';
 import { QuickBirthDetailsSection } from '@/src/features/home/QuickBirthDetailsSection';
+import { QuickProblemsMarquee } from '@/src/features/home/QuickProblemsMarquee';
 import { RelationshipHeroSection } from '@/src/features/home/RelationshipHeroSection';
 import { useLanguage } from '@/src/contexts/LanguageContext';
 import { useDocumentTitle } from '@/src/hooks/useDocumentTitle';
@@ -30,6 +31,7 @@ export function HomePage() {
     <>
       <AnnouncementStrip />
       <RelationshipHeroSection />
+      <QuickProblemsMarquee />
       <LifeSolutionsSection />
       <CompatibilityPreviewSection />
       <AstrologerConsultSection />

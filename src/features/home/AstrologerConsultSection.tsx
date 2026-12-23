@@ -1,15 +1,13 @@
 import { useState } from 'react';
-import { Heart, MessageCircle, ShieldCheck, Sparkles, Store } from 'lucide-react';
+import { Heart, MessageCircle, Sparkles, Store } from 'lucide-react';
 import { Button } from '@/src/components/common/Button';
 import { Container } from '@/src/components/common/Container';
 import { MotionReveal, StaggerGrid, StaggerItem } from '@/src/components/common/MotionPrimitives';
 import { QuickConsultModal } from '@/src/components/common/QuickConsultModal';
 import { SectionHeading } from '@/src/components/common/SectionHeading';
-import { NazarBattuCharm } from '@/src/components/effects/NazarBattuCharm';
 import { useLanguage } from '@/src/contexts/LanguageContext';
 import {
   ASTROLOGER_SERVICES,
-  NAZAR_TOTKE_LIST,
   type AstrologerServiceItem,
 } from '@/src/data/panchangServicesData';
 import { FEMALE_ASTROLOGER_PORTRAIT } from '@/src/lib/brandAssets';
@@ -165,79 +163,6 @@ export function AstrologerConsultSection() {
               </StaggerItem>
             ))}
           </StaggerGrid>
-        </div>
-
-        {/* Part 2: Shop & Home Nazar Totke (Nimbu, Hari Mirchi & Kala Koyala) */}
-        <div className="editorial-card rounded-2xl p-6 sm:p-8 lg:p-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-4 flex flex-col items-center justify-center rounded-xl border border-[#C89535]/30 bg-[#FCF7ED] py-6 px-4">
-              <div className="inline-flex items-center gap-2 text-xs text-[#B85A14] font-medium mb-2">
-                <ShieldCheck className="w-4 h-4" aria-hidden="true" />
-                <span className={language === 'hi' ? 'font-sanskrit' : 'uppercase tracking-[0.06em]'}>
-                  {language === 'hi' ? 'दृष्टि दोष निवारण · दुकान रक्षा' : 'Energy Protection · Home & Shop'}
-                </span>
-              </div>
-              <NazarBattuCharm />
-            </div>
-
-            <div className="lg:col-span-8 space-y-6">
-              <div>
-                <p
-                  className={`text-sm text-[#B85A14] font-medium ${
-                    language === 'hi' ? 'font-sanskrit' : 'uppercase tracking-[0.08em] text-xs'
-                  }`}
-                >
-                  {language === 'hi'
-                    ? 'नींबू · ७ हरी मिर्च · काला कोयला टोटका'
-                    : 'Traditional Lemon · Chilli · Charcoal Remedy'}
-                </p>
-                <h3
-                  className={`mt-1.5 text-2xl sm:text-3xl font-semibold text-[#231936] ${
-                    language === 'hi' ? 'font-hindi' : 'font-editorial'
-                  }`}
-                >
-                  {language === 'hi'
-                    ? 'दुकान, व्यापार व घर के लिए नज़र दोष सुरक्षा उपाय'
-                    : 'Traditional Shop & Home Nazar Protection (Nimbu-Mirchi-Koyala)'}
-                </h3>
-                <p className="mt-2.5 text-sm sm:text-base text-[#433A4B] leading-[1.7]">
-                  {language === 'hi'
-                    ? 'भारतीय परंपरा में दुकान या प्रतिष्ठान को बुरी नज़र से बचाने हेतु ताज़ा नींबू, सात हरी मिर्च और काला कोयला बांधने का प्राचीन लोक-शास्त्र प्रचलित है।'
-                    : 'Across India, shopkeepers and households hang fresh lemon, seven green chillies, and black charcoal on a sacred thread to ward off Drishti Dosha and keep trade harmonious.'}
-                </p>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                {NAZAR_TOTKE_LIST.map((totka) => (
-                  <div
-                    key={totka.id}
-                    className="rounded-xl border border-[#C89535]/25 bg-[#FCF7ED] p-4 flex flex-col justify-between gap-2.5"
-                  >
-                    <div>
-                      {language === 'hi' && (
-                        <p className="font-sanskrit text-[11px] text-[#B85A14] font-medium">
-                          {totka.sanskrit}
-                        </p>
-                      )}
-                      <h4
-                        className={`mt-1 text-sm font-semibold text-[#231936] ${
-                          language === 'hi' ? 'font-hindi' : 'font-editorial'
-                        }`}
-                      >
-                        {t(totka.title)}
-                      </h4>
-                      <p className="mt-2 text-xs text-[#433A4B] leading-[1.65]">
-                        {t(totka.method)}
-                      </p>
-                    </div>
-                    <p className="pt-2 border-t border-[#C89535]/15 text-[11px] text-[#9A6E1C] font-medium">
-                      {t(totka.timing)}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
         </div>
       </Container>
 

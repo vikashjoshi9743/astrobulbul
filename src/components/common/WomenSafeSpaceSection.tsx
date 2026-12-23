@@ -92,7 +92,7 @@ export function WomenSafeSpaceSection() {
                 subtitle={
                   language === 'hi'
                     ? 'भारत और विदेश की ४,८००+ महिलाओं व लड़कियों ने अपने सबसे निजी निर्णयों के लिए एस्ट्रो बुलबुल जोशी पर भरोसा किया है।'
-                    : 'Over 4,800 women and girls across India and 18+ countries trust Astro Bulbul Joshi with their most personal love, marriage, family, and career questions.'
+                    : 'Over 4,800 women and girls across India and 28 countries trust Astro Bulbul Joshi with their most personal love, marriage, family, and career questions.'
                 }
               />
             </div>

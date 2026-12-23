@@ -130,7 +130,7 @@ export const LOVE_SCENARIOS: readonly LoveScenarioItem[] = [
       hi: '“क्या रिश्ते अंतिम समय पर किसी ग्रह दोष के कारण टूट रहे हैं?”',
     },
     insight: {
-      en: 'Over 60% of scary Manglik labels soften once Navamsha (D9) cancellation rules are checked properly.',
+      en: 'Many Manglik labels soften once Navamsha (D9) cancellation rules are checked properly.',
       hi: 'सही नवांश (D9) जांच के बाद अधिकतर डरावने मांगलिक दोष वास्तव में शांत पाए जाते हैं।',
     },
     ctaLabel: { en: 'Check Real Kundli Match', hi: 'सही मिलान जाँचें' },

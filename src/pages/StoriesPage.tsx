@@ -1,5 +1,4 @@
-import { useState } from 'react';
-import { ArrowRight, Globe2, MessageCircle, ShieldCheck, Star } from 'lucide-react';
+import { ArrowRight, HeartHandshake, MessageCircle, ShieldCheck, Sparkles } from 'lucide-react';
 import { Button } from '@/src/components/common/Button';
 import { ClientReviewsSection } from '@/src/components/common/ClientReviewsSection';
 import { Container } from '@/src/components/common/Container';
@@ -9,94 +8,162 @@ import { SectionHeading } from '@/src/components/common/SectionHeading';
 import { WomenSafeSpaceSection } from '@/src/components/common/WomenSafeSpaceSection';
 import { useLanguage } from '@/src/contexts/LanguageContext';
 import { IMPACT_STATS } from '@/src/data/astrologerShowcaseData';
-import { TRANSFORMATION_STORIES } from '@/src/data/womenSanctuaryData';
+import {
+  TOTAL_GLOBAL_CITIES,
+  TOTAL_GLOBAL_COUNTRIES,
+} from '@/src/data/globalLocationsData';
 import { useDocumentTitle } from '@/src/hooks/useDocumentTitle';
 import { ROUTES } from '@/src/lib/routes';
 import { buildWhatsAppUrl } from '@/src/lib/whatsapp';
 
-const TOPIC_FILTERS = [
-  { id: 'all', en: 'All Stories', hi: 'सभी अनुभव' },
-  { id: 'love', en: 'Love Marriage', hi: 'प्रेम विवाह' },
-  { id: 'breakup', en: 'Breakup & Healing', hi: 'ब्रेकअप शांति' },
-  { id: 'family', en: 'Family & In-Laws', hi: 'परिवार व दांपत्य' },
-  { id: 'career', en: 'Career & Boutique', hi: 'करियर व व्यापार' },
-] as const;
-
-const REGION_FILTERS = [
-  { id: 'all', en: 'All Countries', hi: 'सभी देश' },
-  { id: 'india', en: 'India', hi: 'भारत' },
-  { id: 'global', en: 'UK · USA · UAE · Canada', hi: 'विदेश (NRI)' },
-] as const;
-
-const RATING_BARS = [
-  { stars: 5, pct: 92 },
-  { stars: 4, pct: 7 },
-  { stars: 3, pct: 1 },
+const GUIDANCE_TOPICS = [
+  {
+    id: 'love-marriage',
+    tag: { en: 'Love Marriage', hi: 'प्रेम विवाह' },
+    title: {
+      en: 'Calm Clarity Around Love Marriage & Family Talks',
+      hi: 'प्रेम विवाह और पारिवारिक संवाद में शांत स्पष्टता',
+    },
+    concern: {
+      en: 'Feeling worried about partner commitment, delays, caste/cultural hesitation, or when to speak with parents.',
+      hi: 'साथी की प्रतिबद्धता, देरी, या माता-पिता से प्रेम विवाह की बात करने के सही समय की चिंता।',
+    },
+    approach: {
+      en: 'We review Venus, Jupiter, the 5th/7th houses, and D9 Navamsha calmly—without scary Dosha labels—so you choose the right timing with confidence.',
+      hi: 'शुक्र, गुरु, पंचम-सप्तम भाव व नवांश का शांत विश्लेषण—ताकि बिना डर के सही समय पर परिवार से बात हो सके।',
+    },
+    outcome: {
+      en: 'Clear timeline + gentle communication guidance + zero pressure for expensive rituals.',
+      hi: 'स्पष्ट समय सीमा + सरल संवाद मार्गदर्शन + महंगे अनुष्ठानों का कोई दबाव नहीं।',
+    },
+  },
+  {
+    id: 'breakup-healing',
+    tag: { en: 'Breakup & Healing', hi: 'ब्रेकअप शांति' },
+    title: {
+      en: 'Honest Answers After Silence, Distance, or Heartbreak',
+      hi: 'दूरी, चुप्पी या ब्रेकअप के बाद सच्ची स्पष्टता',
+    },
+    concern: {
+      en: 'Overthinking late at night about whether to wait, reconnect, or gently close a painful chapter and protect your peace.',
+      hi: 'रातों को यह सोचते रहना कि इंतज़ार करें, दोबारा बात करें या आत्म-सम्मान के साथ आगे बढ़ें।',
+    },
+    approach: {
+      en: 'We read Moon–Venus transits alongside intuitive Tarot cards for honest emotional grounding—never false promises.',
+      hi: 'चंद्र-शुक्र गोचर और टैरो मार्गदर्शन से ईमानदार भावनात्मक स्पष्टता—कोई झूठे वादे नहीं।',
+    },
+    outcome: {
+      en: 'A lighter mind, steady self-worth, and gentle daily habits to rebuild peace.',
+      hi: 'हल्का मन, बढ़ा आत्मविश्वास और मानसिक शांति के लिए सरल दैनिक आदतें।',
+    },
+  },
+  {
+    id: 'married-life',
+    tag: { en: 'Family & In-Laws', hi: 'परिवार व दांपत्य' },
+    title: {
+      en: 'Supportive Space for Married Women & Joint Families',
+      hi: 'विवाहित महिलाओं व पारिवारिक तालमेल हेतु सुरक्षित संवाद',
+    },
+    concern: {
+      en: 'Emotional distance, trust worries, recurring misunderstandings with your husband, or quiet tension inside a joint family.',
+      hi: 'पति से भावनात्मक दूरी, विश्वास की चिंता, गलतफहमियाँ या ससुराल में मानसिक तनाव।',
+    },
+    approach: {
+      en: '100% private woman-to-woman listening paired with practical planetary timing and soft home Vastu harmony tips.',
+      hi: 'पूर्णतः गोपनीय महिला-से-महिला संवाद, ग्रह समय विश्लेषण और सरल गृह वास्तु सुझाव।',
+    },
+    outcome: {
+      en: 'Practical perspective to calm tension without judgment or family interference.',
+      hi: 'बिना किसी जजमेंट के तनाव कम करने की व्यावहारिक व शांत दिशा।',
+    },
+  },
+  {
+    id: 'career-abroad',
+    tag: { en: 'Career & Abroad', hi: 'करियर व विदेश' },
+    title: {
+      en: 'Career Growth, Study Abroad & Financial Independence',
+      hi: 'करियर उन्नति, विदेश पढ़ाई व आर्थिक आत्मनिर्भरता',
+    },
+    concern: {
+      en: 'Planning a job switch, higher studies, visa/PR move, or independent work while balancing family expectations.',
+      hi: 'नौकरी बदलाव, उच्च शिक्षा, वीज़ा/पीआर या स्वतंत्र कार्य की योजना और पारिवारिक अपेक्षाएँ।',
+    },
+    approach: {
+      en: 'We study your 10th house, Dashamsha (D10), and 9th/12th house abroad yogas to highlight strong application windows.',
+      hi: 'दशम भाव, दशमांश (D10) व नवम-द्वादश भाव के विदेश योगों से शुभ समय की पहचान।',
+    },
+    outcome: {
+      en: 'A practical roadmap covering favorable months and calm focus habits.',
+      hi: 'अनुकूल महीनों और आत्मविश्वास के साथ आगे बढ़ने की स्पष्ट योजना।',
+    },
+  },
 ] as const;
 
 export function StoriesPage() {
   const { language, t } = useLanguage();
-  const [topic, setTopic] = useState<string>('all');
-  const [region, setRegion] = useState<string>('all');
-  const [imgErrors, setImgErrors] = useState<Record<string, boolean>>({});
+  const isHi = language === 'hi';
 
   useDocumentTitle(
-    language === 'hi'
-      ? 'महिलाओं के अनुभव व समीक्षाएँ | भारत व विदेश — एस्ट्रो बुलबुल जोशी'
-      : 'Women’s Stories & NRI Client Reviews | Astro Bulbul Joshi',
-    language === 'hi'
-      ? 'भारत, UK, USA, दुबई व कनाडा की महिलाओं ने प्रेम विवाह, ब्रेकअप व करियर पर एस्ट्रो बुलबुल जोशी से परामर्श लेकर कैसा महसूस किया, पढ़ें।'
-      : 'Read heartfelt reflections from women across India, UK, USA, Canada, UAE & Australia on love marriage, healing, married life & career guidance.',
+    isHi
+      ? 'महिलाओं का विश्वास व अनुभव | भारत व विदेश — एस्ट्रो बुलबुल जोशी'
+      : 'Women’s Trust & Consultation Experience | Astro Bulbul Joshi',
+    isHi
+      ? `भारत व ${TOTAL_GLOBAL_COUNTRIES} देशों के ${TOTAL_GLOBAL_CITIES} शहरों की ४,८००+ महिलाएँ एस्ट्रो बुलबुल जोशी के शांत व गोपनीय वैदिक मार्गदर्शन पर भरोसा करती हैं।`
+      : `Trusted by 4,800+ women & girls across India and ${TOTAL_GLOBAL_COUNTRIES} countries (${TOTAL_GLOBAL_CITIES} cities) for private, fear-free Vedic astrology guidance.`,
     { lang: language }
   );
 
-  const filteredStories = TRANSFORMATION_STORIES.filter((item) => {
-    const matchTopic = topic === 'all' || item.topic === topic;
-    const matchRegion = region === 'all' || item.region === region;
-    return matchTopic && matchRegion;
-  });
+  const shareExperienceUrl = buildWhatsAppUrl(
+    isHi
+      ? 'नमस्ते बुलबुल जोशी जी, मैं अपना वास्तविक परामर्श अनुभव साझा करना चाहती हूँ।'
+      : 'Namaste Bulbul Joshi Ji, I would like to share my genuine consultation experience with you.'
+  );
 
   return (
     <div className="bg-[#FCF7ED]">
       <EditorialBanner
         breadcrumbs={[
-          { label: language === 'hi' ? 'मुख्य पृष्ठ' : 'Home', to: ROUTES.home },
-          { label: language === 'hi' ? 'अनुभव व समीक्षाएँ' : 'Stories' },
+          { label: isHi ? 'मुख्य पृष्ठ' : 'Home', to: ROUTES.home },
+          { label: isHi ? 'विश्वास व अनुभव' : 'Stories' },
         ]}
-        kicker={language === 'hi' ? 'विश्वास एवं अनुभव · भारत व १८+ देश' : 'WOMEN’S STORIES · INDIA & GLOBAL'}
+        kicker={
+          isHi
+            ? `विश्वास एवं संवाद · ${TOTAL_GLOBAL_COUNTRIES} देश व ${TOTAL_GLOBAL_CITIES} शहर`
+            : `WOMEN’S TRUST · ${TOTAL_GLOBAL_COUNTRIES} COUNTRIES & ${TOTAL_GLOBAL_CITIES} CITIES`
+        }
         sanskrit="अनुभव एवं विश्वास · नारी संवाद"
         title={
-          language === 'hi'
+          isHi
             ? 'क्यों ४,८००+ महिलाएँ एस्ट्रो बुलबुल जोशी पर भरोसा करती हैं'
-            : 'Real Transformations From Women Across India & Worldwide'
+            : 'Why 4,800+ Women Trust Astro Bulbul Joshi Privately'
         }
         description={
-          language === 'hi'
-            ? 'मुंबई व पुणे से लेकर लंदन, दुबई और टोरंटो तक—पढ़िए कैसे शांत, ईमानदार ज्योतिष मार्गदर्शन ने उलझन को स्पष्टता में बदला (डेमो प्रदर्शन कहानियाँ)।'
-            : 'From Mumbai and Pune to London, Dubai, and Toronto—explore how calm, fear-free readings helped women reclaim clarity and peace (showcase demo stories).'
+          isHi
+            ? 'कोई डरावने दावे नहीं, कोई बनावटी रिव्यू नहीं। देखिए कि भारत व विदेश की महिलाओं के लिए एक शांत, गोपनीय महिला-से-महिला परामर्श कैसे मदद करता है।'
+            : 'No fear tactics and no fabricated reviews—only real, private woman-to-woman guidance for love marriage, healing, married life, and career clarity across the world.'
         }
         imageSrc="/src/assets/images/astrology_tarot_numerology_1797829811116.webp"
         imageAlt={
-          language === 'hi'
-            ? 'टैरो कार्ड, अंकज्योतिष और क्रिस्टल'
+          isHi
+            ? 'टैरो कार्ड, अंकज्योतिष और शांत मोमबत्ती'
             : 'Editorial tarot cards, journal and brass candle on warm cream linen'
         }
         imageAspect="fourThree"
         imageCaption={
-          language === 'hi'
-            ? '४.९ / ५ औसत रेटिंग · नाम गोपनीयता सहित'
-            : '4.9 / 5 Average Rating · Names Shortened for Privacy'
+          isHi
+            ? `१००% गोपनीय · ${TOTAL_GLOBAL_COUNTRIES} देश · ${TOTAL_GLOBAL_CITIES} शहर`
+            : `100% Private · ${TOTAL_GLOBAL_COUNTRIES} Countries · ${TOTAL_GLOBAL_CITIES} Cities`
         }
-        isHindi={language === 'hi'}
+        isHindi={isHi}
         actions={
           <div className="flex flex-wrap items-center gap-3">
             <Button to={ROUTES.booking} variant="primary" size="lg">
-              <span>{language === 'hi' ? 'अपना स्लॉट बुक करें' : 'Book Your Private Call'}</span>
+              <span>{isHi ? 'अपना स्लॉट बुक करें' : 'Book Your Private Call'}</span>
               <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
             </Button>
             <Button to={ROUTES.privacyFaq} variant="secondary" size="lg">
               <ShieldCheck className="w-4 h-4 shrink-0" aria-hidden="true" />
-              <span>{language === 'hi' ? 'गोपनीयता वादा पढ़ें' : 'Read Privacy Promise'}</span>
+              <span>{isHi ? 'गोपनीयता वादा पढ़ें' : 'Read Privacy Promise'}</span>
             </Button>
           </div>
         }
@@ -104,227 +171,137 @@ export function StoriesPage() {
 
       <EmotionalMessageBanner variant="stories" />
 
-      {/* Rating Breakdown + Trust Metrics */}
+      {/* Honest Metrics Strip (100% Private, 4,800+ Women Guided, 28 Countries, 113 Cities) */}
       <section className="py-10 sm:py-14 bg-[#F7EFE1] border-b border-[#C89535]/25">
         <Container>
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-            <div className="lg:col-span-5 editorial-card rounded-2xl p-6 flex flex-col justify-center gap-4">
-              <div className="flex items-end justify-between gap-4">
-                <div>
-                  <p className="text-xs font-semibold uppercase tracking-[0.1em] text-[#9A6E1C]">
-                    {language === 'hi' ? 'समग्र विश्वास स्कोर' : 'OVERALL TRUST RATING'}
-                  </p>
-                  <p className="mt-1 font-editorial text-4xl sm:text-5xl font-semibold text-[#231936] tabular-nums leading-none">
-                    4.9<span className="text-xl text-[#9A6E1C]"> / 5</span>
-                  </p>
-                </div>
-                <div className="flex items-center gap-0.5 pb-1" aria-label="4.9 out of 5 stars">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-[#D39321] text-[#D39321]" aria-hidden="true" />
-                  ))}
-                </div>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+            {IMPACT_STATS.map((stat) => (
+              <div
+                key={stat.id}
+                className="editorial-card rounded-2xl p-5 sm:p-6 flex flex-col justify-center text-center space-y-1"
+              >
+                <p className="font-editorial text-3xl sm:text-4xl font-semibold text-[#231936] tabular-nums">
+                  {stat.value}
+                </p>
+                <p className="text-sm font-semibold text-[#9A6E1C]">{t(stat.label)}</p>
+                <p className="text-xs text-[#6E6178]">{t(stat.sublabel)}</p>
               </div>
-
-              <div className="space-y-2 pt-2 border-t border-[#C89535]/20">
-                {RATING_BARS.map((bar) => (
-                  <div key={bar.stars} className="flex items-center gap-3 text-xs font-medium text-[#433A4B]">
-                    <span className="w-10 tabular-nums shrink-0">{bar.stars} ★</span>
-                    <div className="flex-1 h-2 rounded-full bg-[#E8DCC5] overflow-hidden">
-                      <div className="h-full rounded-full bg-[#C89535]" style={{ width: `${bar.pct}%` }} />
-                    </div>
-                    <span className="w-9 text-right tabular-nums text-[#9A6E1C]">{bar.pct}%</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div className="lg:col-span-7 grid grid-cols-2 gap-4">
-              {IMPACT_STATS.map((stat) => (
-                <div
-                  key={stat.id}
-                  className="editorial-card rounded-2xl p-5 flex flex-col justify-center text-center space-y-1"
-                >
-                  <p className="font-editorial text-3xl sm:text-4xl font-semibold text-[#231936] tabular-nums">
-                    {stat.value}
-                  </p>
-                  <p className="text-sm font-semibold text-[#9A6E1C]">{t(stat.label)}</p>
-                  <p className="text-xs text-[#6E6178]">{t(stat.sublabel)}</p>
-                </div>
-              ))}
-            </div>
+            ))}
           </div>
-          <p className="mt-4 text-center text-[11px] text-[#6E6178]">
-            {language === 'hi'
-              ? 'नोट: सभी कहानियाँ व आँकड़े इस डेमो पोर्टफोलियो के प्रदर्शन हेतु हैं और नाम गोपनीयता के लिए संक्षिप्त रखे गए हैं।'
-              : 'Demo preview: Stories, initials, and ratings are illustrative showcase data presented with shortened names.'}
-          </p>
         </Container>
       </section>
 
-      {/* Before -> Guidance -> Outcome Transformation Stories */}
+      {/* How Guidance Helps Across 4 Core Concerns */}
       <section className="py-9 sm:py-12 lg:py-20 bg-[#FCF7ED] border-b border-[#C89535]/25">
         <Container className="space-y-10">
-          <div className="space-y-5">
-            <SectionHeading
-              sanskritLabel="समस्या से शांति तक की यात्रा"
-              kicker={language === 'hi' ? 'विस्तृत अनुभव' : 'BEFORE & AFTER JOURNEYS'}
-              title={
-                language === 'hi'
-                  ? 'उलझन, स्पष्ट मार्गदर्शन और शांतिपूर्ण परिणाम'
-                  : 'How Honest Guidance Changes Heavy Moments'
-              }
-            />
+          <SectionHeading
+            sanskritLabel="समस्या से स्पष्टता तक"
+            kicker={isHi ? 'वास्तविक परामर्श अनुभव' : 'HOW A PRIVATE READING HELPS'}
+            title={
+              isHi
+                ? 'उलझन भरे पलों में शांत, व्यावहारिक और गोपनीय साथ'
+                : 'Calm Guidance for the Questions Women Carry Quietly'
+            }
+            subtitle={
+              isHi
+                ? 'हर महिला की गोपनीयता हमारे लिए सर्वोपरि है, इसलिए हम किसी की निजी कहानी बिना अनुमति प्रकाशित नहीं करते।'
+                : 'Because privacy comes first, we never publish personal chats or fabricate testimonials—only real ways our sessions support you.'
+            }
+          />
 
-            {/* Topic + Region Filter Bar */}
-            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-[#C89535]/25">
-              <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter stories by topic">
-                {TOPIC_FILTERS.map((item) => {
-                  const active = topic === item.id;
-                  return (
-                    <button
-                      key={item.id}
-                      type="button"
-                      role="tab"
-                      aria-selected={active}
-                      onClick={() => setTopic(item.id)}
-                      className={`min-h-[38px] px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap cursor-pointer transition-colors ${
-                        active
-                          ? 'bg-[#241937] text-[#FCF7ED]'
-                          : 'bg-[#FFFDF9] text-[#433A4B] border border-[#C89535]/35 hover:text-[#231936]'
-                      }`}
-                    >
-                      {t(item)}
-                    </button>
-                  );
-                })}
-              </div>
-
-              <div className="inline-flex items-center gap-1 rounded-full border border-[#C89535]/40 bg-[#F5ECDA] p-0.5 self-start lg:self-auto">
-                <Globe2 className="w-3.5 h-3.5 text-[#9A6E1C] ml-2.5 shrink-0" aria-hidden="true" />
-                {REGION_FILTERS.map((reg) => {
-                  const active = region === reg.id;
-                  return (
-                    <button
-                      key={reg.id}
-                      type="button"
-                      onClick={() => setRegion(reg.id)}
-                      aria-pressed={active}
-                      className={`min-h-[34px] px-3 rounded-full text-xs font-medium whitespace-nowrap cursor-pointer transition-colors ${
-                        active ? 'bg-[#241937] text-[#FCF7ED]' : 'text-[#433A4B] hover:text-[#231936]'
-                      }`}
-                    >
-                      {t(reg)}
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-          </div>
-
-          {filteredStories.length === 0 ? (
-            <div className="editorial-card rounded-2xl p-8 text-center space-y-3">
-              <p className="text-sm text-[#433A4B]">
-                {language === 'hi'
-                  ? 'इस फ़िल्टर के लिए अभी कोई कहानी नहीं है—सभी कहानियाँ देखें।'
-                  : 'No stories match that exact filter yet—reset to view all stories.'}
-              </p>
-              <Button
-                variant="secondary"
-                size="md"
-                onClick={() => {
-                  setTopic('all');
-                  setRegion('all');
-                }}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6">
+            {GUIDANCE_TOPICS.map((item) => (
+              <article
+                key={item.id}
+                className="editorial-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between gap-6"
               >
-                {language === 'hi' ? 'सभी दिखाएँ' : 'Show All Stories'}
-              </Button>
-            </div>
-          ) : (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-              {filteredStories.map((story) => (
-                <article
-                  key={story.id}
-                  className="editorial-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between gap-6"
-                >
-                  <div className="space-y-4">
-                    <div className="flex items-center justify-between gap-3">
-                      <div className="flex items-center gap-3 min-w-0">
-                        {story.avatar && !imgErrors[story.id] ? (
-                          <img
-                            src={story.avatar}
-                            alt={story.name}
-                            width={384}
-                            height={384}
-                            referrerPolicy="no-referrer"
-                            loading="lazy"
-                            decoding="async"
-                            onError={() =>
-                              setImgErrors((prev) => ({ ...prev, [story.id]: true }))
-                            }
-                            className="w-11 h-11 rounded-full object-cover ring-2 ring-[#C89535]/35 shrink-0"
-                          />
-                        ) : (
-                          <div className="w-11 h-11 rounded-full bg-[#F5ECDA] border border-[#C89535]/35 flex items-center justify-center text-xs font-semibold text-[#231936] shrink-0">
-                            {story.name.slice(0, 2).toUpperCase()}
-                          </div>
-                        )}
-                        <div className="min-w-0">
-                          <p className="text-sm font-semibold text-[#231936] truncate">{story.name}</p>
-                          <p className="text-xs text-[#6E6178] truncate">{t(story.city)}</p>
-                        </div>
-                      </div>
-                      <span className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#B85A14] shrink-0">
-                        {t(story.topicLabel)}
-                      </span>
-                    </div>
-
-                    <h3
-                      className={`text-xl font-semibold text-[#231936] leading-snug ${
-                        language === 'hi' ? 'font-hindi' : 'font-editorial'
-                      }`}
-                    >
-                      {t(story.headline)}
-                    </h3>
-
-                    <div className="space-y-3 pt-2 text-xs sm:text-sm leading-[1.68]">
-                      <div className="rounded-xl bg-[#F7EFE1] p-3.5">
-                        <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#9A6E1C] mb-1">
-                          {language === 'hi' ? 'पहले की स्थिति' : 'The Struggle'}
-                        </p>
-                        <p className="text-[#433A4B]">{t(story.before)}</p>
-                      </div>
-                      <div className="rounded-xl bg-[#FCF7ED] border border-[#C89535]/20 p-3.5">
-                        <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#B85A14] mb-1">
-                          {language === 'hi' ? 'बुलबुल जोशी का मार्गदर्शन' : 'Bulbul Joshi’s Reading'}
-                        </p>
-                        <p className="text-[#352C40]">{t(story.guidance)}</p>
-                      </div>
-                      <div className="rounded-xl bg-[#F3F8F5] border border-[#1B6B46]/20 p-3.5">
-                        <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#1B6B46] mb-1">
-                          {language === 'hi' ? 'परिणाम' : 'Peaceful Outcome'}
-                        </p>
-                        <p className="text-[#231936] font-medium">{t(story.outcome)}</p>
-                      </div>
-                    </div>
+                <div className="space-y-4">
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-[#B85A14]">
+                      <HeartHandshake className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                      <span>{t(item.tag)}</span>
+                    </span>
+                    <Sparkles className="w-4 h-4 text-[#C89535] shrink-0" aria-hidden="true" />
                   </div>
 
-                  <a
-                    href={buildWhatsAppUrl(
-                      `Namaste Bulbul Joshi Ji, I read ${story.name}'s story (${story.topicLabel.en}) and would like private guidance too.`
-                    )}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 min-h-[42px] px-4 py-2 rounded-full bg-[#1B6B46] text-[#FCF7ED] hover:bg-[#155739] text-xs sm:text-sm font-semibold transition-colors self-start"
+                  <h3
+                    className={`text-xl sm:text-2xl font-semibold text-[#231936] leading-snug ${
+                      isHi ? 'font-hindi' : 'font-editorial'
+                    }`}
                   >
-                    <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
-                    <span>
-                      {language === 'hi' ? 'ऐसा ही मार्गदर्शन पाएँ' : 'Ask for Similar Guidance'}
-                    </span>
-                  </a>
-                </article>
-              ))}
+                    {t(item.title)}
+                  </h3>
+
+                  <div className="space-y-3 pt-1 text-xs sm:text-sm leading-[1.68]">
+                    <div className="rounded-xl bg-[#F7EFE1] p-3.5">
+                      <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#9A6E1C] mb-1">
+                        {isHi ? 'सामान्य चिंता' : 'What Brings Women In'}
+                      </p>
+                      <p className="text-[#433A4B]">{t(item.concern)}</p>
+                    </div>
+                    <div className="rounded-xl bg-[#FCF7ED] border border-[#C89535]/20 p-3.5">
+                      <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#B85A14] mb-1">
+                        {isHi ? 'बुलबुल जोशी का तरीका' : 'Bulbul Joshi’s Approach'}
+                      </p>
+                      <p className="text-[#352C40]">{t(item.approach)}</p>
+                    </div>
+                    <div className="rounded-xl bg-[#F3F8F5] border border-[#1B6B46]/20 p-3.5">
+                      <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#1B6B46] mb-1">
+                        {isHi ? 'आप क्या लेकर लौटती हैं' : 'What You Walk Away With'}
+                      </p>
+                      <p className="text-[#231936] font-medium">{t(item.outcome)}</p>
+                    </div>
+                  </div>
+                </div>
+
+                <a
+                  href={buildWhatsAppUrl(
+                    isHi
+                      ? `नमस्ते बुलबुल जोशी जी, मुझे ${item.tag.hi} विषय पर गोपनीय मार्गदर्शन चाहिए।`
+                      : `Namaste Bulbul Joshi Ji, I would like private guidance on ${item.tag.en}.`
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 min-h-[42px] px-4 py-2 rounded-full bg-[#1B6B46] text-[#FCF7ED] hover:bg-[#155739] text-xs sm:text-sm font-semibold transition-colors self-start"
+                >
+                  <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+                  <span>{isHi ? 'इस विषय पर बात करें' : 'Discuss This Privately'}</span>
+                </a>
+              </article>
+            ))}
+          </div>
+
+          {/* Share Verified Experience Callout */}
+          <div className="editorial-card rounded-2xl p-6 sm:p-8 bg-[#F7EFE1]/90 flex flex-col md:flex-row md:items-center justify-between gap-5">
+            <div className="space-y-1.5 max-w-2xl">
+              <p className="text-xs font-semibold uppercase tracking-[0.1em] text-[#9A6E1C]">
+                {isHi ? 'केवल वास्तविक अनुभव' : 'REAL EXPERIENCES ONLY'}
+              </p>
+              <h3
+                className={`text-xl sm:text-2xl font-semibold text-[#231936] ${
+                  isHi ? 'font-hindi' : 'font-editorial'
+                }`}
+              >
+                {isHi
+                  ? 'क्या आप पहले बुलबुल जोशी से परामर्श ले चुकी हैं?'
+                  : 'Have You Already Spoken With Astro Bulbul Joshi?'}
+              </h3>
+              <p className="text-sm text-[#433A4B] leading-[1.65]">
+                {isHi
+                  ? 'आपका सच्चा अनुभव अन्य महिलाओं को सही और सुरक्षित मार्गदर्शन चुनने में मदद करता है। आप अपनी पहचान गोपनीय रखकर भी WhatsApp पर साझा कर सकती हैं।'
+                  : 'Verified feedback is published only with your explicit permission—and always with your privacy respected.'}
+              </p>
             </div>
-          )}
+            <a
+              href={shareExperienceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 min-h-[46px] px-5 py-2.5 rounded-full bg-[#1B6B46] text-[#FCF7ED] hover:bg-[#155739] text-sm font-semibold transition-colors whitespace-nowrap shrink-0 self-start md:self-auto"
+            >
+              <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span>{isHi ? 'अपना अनुभव भेजें' : 'Share Your Experience'}</span>
+            </a>
+          </div>
         </Container>
       </section>
 

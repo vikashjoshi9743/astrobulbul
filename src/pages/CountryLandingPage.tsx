@@ -236,7 +236,7 @@ export function CountryLandingPage({
               to={ROUTES.locations}
               className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#231936] hover:text-[#9A6E1C] underline underline-offset-4 decoration-[#C89535]/60 transition-colors whitespace-nowrap"
             >
-              <span>{isHi ? 'सभी १८ देश व शहर देखें' : 'View All 18 Countries & Cities'}</span>
+              <span>{isHi ? 'सभी २८ देश व ११३ शहर देखें' : 'View All 28 Countries & 113 Cities'}</span>
               <ArrowRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
             </Link>
           </div>

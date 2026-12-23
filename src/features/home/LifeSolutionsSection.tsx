@@ -73,72 +73,167 @@ export function LifeSolutionsSection() {
           </div>
         </MotionReveal>
 
-        {/* 3-Column Rounded Card Showcase Matching Reference Design (Middle Highlighted) */}
+        {/* Balanced 3x3 Editorial Grid (7 Main Categories + 2 Dedicated Astrology Offerings) */}
         <StaggerGrid className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7 items-stretch">
-          {MAIN_SERVICE_CATEGORIES.map((category, idx) => {
-            const isMiddleFeatured = idx % 3 === 1 || idx === MAIN_SERVICE_CATEGORIES.length - 1;
-            const isLastCentered = idx === MAIN_SERVICE_CATEGORIES.length - 1;
-            const bullets = category.services.slice(0, 4).map((sub) => t(sub.title));
-            const remainingCount = category.services.length - 4;
-
-            const waUrl = buildWhatsAppUrl(
-              isHi
+          {[
+            ...MAIN_SERVICE_CATEGORIES.map((category) => ({
+              id: category.id,
+              title: t(category.title),
+              imageSrc: category.photo,
+              imageAlt: t(category.photoAlt),
+              tagline: t(category.tagline),
+              description: t(category.description),
+              idealFor: t(category.idealFor),
+              countBadge: isHi
+                ? `${category.services.length} परामर्श`
+                : `${category.services.length} Readings`,
+              listLabel: isHi ? 'मुख्य शामिल परामर्श' : 'Popular readings inside',
+              bulletItems: category.services.slice(0, 4).map((sub) => ({
+                label: t(sub.title),
+                meta: t(sub.chartFocus),
+              })),
+              footerNote:
+                category.services.length > 4
+                  ? isHi
+                    ? `+ ${category.services.length - 4} और विशेष परामर्श शामिल`
+                    : `+ ${category.services.length - 4} more readings inside`
+                  : isHi
+                    ? 'विवरण कॉल पर निजी रूप से तय'
+                    : 'Session details shared privately on call',
+              exploreTo: `${ROUTES.services}?category=${category.id}`,
+              exploreLabel: isHi ? 'सभी देखें' : 'Explore All',
+              waMessage: isHi
                 ? `नमस्ते बुलबुल जोशी जी, मुझे "${t(category.title)}" से जुड़ा गोपनीय परामर्श लेना है।`
-                : `Namaste Bulbul Joshi Ji, I would like private guidance on ${category.title.en}.`
-            );
+                : `Namaste Bulbul Joshi Ji, I would like private guidance on ${category.title.en}.`,
+            })),
+            {
+              id: 'vastu-home-energy',
+              title: isHi ? 'वास्तु और गृह ऊर्जा' : 'Vastu & Home Energy',
+              imageSrc: '/src/assets/images/astrology_vastu_harmony_1797829810535.webp',
+              imageAlt: isHi
+                ? 'शांत और सकारात्मक घर की ऊर्जा को दर्शाती वास्तु तस्वीर'
+                : 'Calm sunlit interior symbolizing practical Vastu and home harmony guidance',
+              tagline: isHi
+                ? 'बिना तोड़-फोड़ के घर व कार्यस्थल में शांति और सकारात्मक ऊर्जा'
+                : 'Practical, non-demolition Vastu for peaceful homes & workspaces',
+              description: isHi
+                ? 'अपने घर, बेडरूम, किराए के फ्लैट या दुकान की ऊर्जा संतुलित करने हेतु सरल और आधुनिक वास्तु उपाय—बिना किसी महंगे बदलाव के।'
+                : 'Gentle, everyday Vastu adjustments designed for modern homes, rented apartments, bedrooms, and shops—no demolition or costly rituals.',
+              idealFor: isHi
+                ? 'परिवार, गृहणियाँ और विदेश में किराए के घर में रहने वाली महिलाएँ'
+                : 'Families, homemakers & women living in rented flats in India or abroad',
+              countBadge: isHi ? '4 विशेष विषय' : '4 Key Areas',
+              listLabel: isHi ? 'मुख्य शामिल मार्गदर्शन' : 'Popular areas covered',
+              bulletItems: isHi
+                ? [
+                    { label: 'गृह व बेडरूम शांति वास्तु', meta: 'सकारात्मक नींद व दांपत्य सामंजस्य' },
+                    { label: 'किराए के फ्लैट हेतु सरल वास्तु', meta: 'बिना तोड़-फोड़ के दिशा संतुलन' },
+                    { label: 'करियर, डेस्क व दुकान वास्तु', meta: 'फ़ोकस और आर्थिक स्थिरता' },
+                    { label: 'नजर दोष व ऊर्जा शुद्धि', meta: 'सरल सात्विक घरेलू उपाय' },
+                  ]
+                : [
+                    { label: 'Home & Bedroom Harmony', meta: 'Calm sleep & couple warmth' },
+                    { label: 'Rented Apartment Vastu', meta: 'Zero-demolition easy shifts' },
+                    { label: 'Desk, Career & Shop Vastu', meta: 'Focus & steady growth flow' },
+                    { label: 'Energy Clearing & Protection', meta: 'Gentle everyday remedies' },
+                  ],
+              footerNote: isHi
+                ? 'फ़्लोर-प्लान या दिशाएँ WhatsApp पर भेजकर समझें'
+                : 'Share simple directions or layout privately on call',
+              exploreTo: ROUTES.booking,
+              exploreLabel: isHi ? 'बुक करें' : 'Book Session',
+              waMessage: isHi
+                ? 'नमस्ते बुलबुल जोशी जी, मुझे घर/फ़्लैट के लिए सरल वास्तु मार्गदर्शन चाहिए।'
+                : 'Namaste Bulbul Joshi Ji, I would like practical Vastu guidance for my home/flat.',
+            },
+            {
+              id: 'muhurta-panchang',
+              title: isHi ? 'शुभ मुहूर्त व पंचांग' : 'Shubh Muhurta & Panchang',
+              imageSrc: '/src/assets/images/banner_panchang_muhurta_1797595531095.webp',
+              imageAlt: isHi
+                ? 'वैदिक पंचांग और शुभ मुहूर्त तिथि गणना'
+                : 'Traditional Vedic Panchang and auspicious Muhurta timing guide',
+              tagline: isHi
+                ? 'जीवन के हर नए और महत्वपूर्ण कदम के लिए सही शुभ समय'
+                : 'Auspicious dates and timing for life’s meaningful milestones',
+              description: isHi
+                ? 'विवाह, सगाई, गृह प्रवेश, नई नौकरी, व्यवसाय या विदेश यात्रा की शुरुआत अपने स्थानीय समय क्षेत्र के अनुसार शुभ तिथि व मुहूर्त में करें।'
+                : 'Choose calm, auspicious windows for weddings, engagements, new jobs, relocations, or ceremonies—adjusted to your local country time zone.',
+              idealFor: isHi
+                ? 'विवाह, गृह प्रवेश, यात्रा या नई शुरुआत की योजना बना रहे परिवार'
+                : 'Women & families planning weddings, moves, jobs, or new beginnings',
+              countBadge: isHi ? 'दैनिक पंचांग' : 'Daily Guide',
+              listLabel: isHi ? 'मुख्य शामिल मार्गदर्शन' : 'Timing guidance inside',
+              bulletItems: isHi
+                ? [
+                    { label: 'विवाह व सगाई मुहूर्त', meta: 'दोनों परिवारों की सुविधा अनुसार' },
+                    { label: 'गृह प्रवेश व नया घर', meta: 'शुभ तिथि, वार और नक्षत्र' },
+                    { label: 'नई नौकरी व विदेश यात्रा', meta: 'स्थानीय टाइम-ज़ोन के अनुसार' },
+                    { label: 'दैनिक तिथि, नक्षत्र व राहुकाल', meta: 'सरल ऑनलाइन पंचांग देखें' },
+                  ]
+                : [
+                    { label: 'Wedding & Engagement Dates', meta: 'Balanced for both families' },
+                    { label: 'Housewarming & Relocation', meta: 'Auspicious tithi & nakshatra' },
+                    { label: 'Job Start & Abroad Travel', meta: 'Adjusted to your time zone' },
+                    { label: 'Daily Tithi & Rahu Kaal', meta: 'Quick online Panchang check' },
+                  ],
+              footerNote: isHi
+                ? 'भारत और विदेश—दोनों के टाइम-ज़ोन में गणना'
+                : 'Calculated for India & international time zones',
+              exploreTo: ROUTES.panchang,
+              exploreLabel: isHi ? 'पंचांग देखें' : 'Open Panchang',
+              waMessage: isHi
+                ? 'नमस्ते बुलबुल जोशी जी, मुझे किसी शुभ कार्य के लिए मुहूर्त पूछना है।'
+                : 'Namaste Bulbul Joshi Ji, I would like an auspicious Muhurta date consultation.',
+            },
+          ].map((card, idx) => {
+            const isMiddleFeatured = idx % 3 === 1;
+            const waUrl = buildWhatsAppUrl(card.waMessage);
 
             return (
-              <StaggerItem key={category.id} className="h-full">
+              <StaggerItem key={card.id} className="h-full">
                 <EditorialServiceTierCard
-                  title={t(category.title)}
-                imageSrc={category.photo}
-                imageAlt={t(category.photoAlt)}
-                highlightLabel={
-                  isHi ? 'गोपनीय परामर्श' : 'Private Consultation'
-                }
-                bullets={bullets}
-                footerNote={
-                  remainingCount > 0
-                    ? isHi
-                      ? `+ ${remainingCount} और विशेष परामर्श शामिल`
-                      : `+ ${remainingCount} more readings inside`
-                    : isHi
-                      ? 'विवरण कॉल पर निजी रूप से तय'
-                      : 'Details shared privately on call'
-                }
-                featured={isMiddleFeatured}
-                isHindi={isHi}
-                className={
-                  isLastCentered
-                    ? 'md:col-span-2 md:max-w-[440px] md:mx-auto md:w-full lg:col-span-1 lg:col-start-2 lg:max-w-none'
-                    : ''
-                }
-                actions={
-                  <div className="grid grid-cols-2 gap-2.5">
-                    <Link
-                      to={`${ROUTES.services}?category=${category.id}`}
-                      className={`inline-flex items-center justify-center gap-1 min-h-[42px] px-3 py-2 rounded-full border text-xs font-semibold transition-colors whitespace-nowrap ${
-                        isMiddleFeatured
-                          ? 'bg-[#7C8460] border-[#7C8460] text-[#FCF7ED] hover:bg-[#6A7150]'
-                          : 'bg-[#FFFDF9] border-[#C9B3A1] text-[#4E3629] hover:border-[#4E3629]'
-                      } ${isHi ? 'font-hindi' : ''}`}
-                    >
-                      <span>{isHi ? 'सभी देखें' : 'Explore All'}</span>
-                      <ArrowRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                    </Link>
+                  title={card.title}
+                  imageSrc={card.imageSrc}
+                  imageAlt={card.imageAlt}
+                  highlightLabel={card.tagline}
+                  description={card.description}
+                  idealFor={card.idealFor}
+                  privacyLabel={isHi ? '100% गोपनीय' : '100% Private'}
+                  countBadge={card.countBadge}
+                  listLabel={card.listLabel}
+                  bullets={card.bulletItems.map((b) => b.label)}
+                  bulletItems={card.bulletItems}
+                  footerNote={card.footerNote}
+                  featured={isMiddleFeatured}
+                  isHindi={isHi}
+                  className="h-full"
+                  actions={
+                    <div className="grid grid-cols-2 gap-2.5">
+                      <Link
+                        to={card.exploreTo}
+                        className={`inline-flex items-center justify-center gap-1 min-h-[42px] px-3 py-2 rounded-full border text-xs font-semibold transition-colors whitespace-nowrap ${
+                          isMiddleFeatured
+                            ? 'bg-[#7C8460] border-[#7C8460] text-[#FCF7ED] hover:bg-[#6A7150]'
+                            : 'bg-[#FFFDF9] border-[#C9B3A1] text-[#4E3629] hover:border-[#4E3629]'
+                        } ${isHi ? 'font-hindi' : ''}`}
+                      >
+                        <span>{card.exploreLabel}</span>
+                        <ArrowRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                      </Link>
 
-                    <a
-                      href={waUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center gap-1.5 min-h-[42px] px-3 py-2 rounded-full bg-[#1B6B46] text-[#FCF7ED] hover:bg-[#155739] text-xs font-semibold transition-colors whitespace-nowrap"
-                    >
-                      <MessageCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                      <span>{isHi ? 'WhatsApp' : 'WhatsApp'}</span>
-                    </a>
-                  </div>
-                }
-              />
+                      <a
+                        href={waUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center justify-center gap-1.5 min-h-[42px] px-3 py-2 rounded-full bg-[#1B6B46] text-[#FCF7ED] hover:bg-[#155739] text-xs font-semibold transition-colors whitespace-nowrap"
+                      >
+                        <MessageCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                        <span>{isHi ? 'WhatsApp' : 'WhatsApp'}</span>
+                      </a>
+                    </div>
+                  }
+                />
               </StaggerItem>
             );
           })}

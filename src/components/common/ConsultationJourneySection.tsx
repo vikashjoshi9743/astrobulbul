@@ -3,6 +3,7 @@ import { Container } from '@/src/components/common/Container';
 import { SectionHeading } from '@/src/components/common/SectionHeading';
 import { useLanguage } from '@/src/contexts/LanguageContext';
 import { CONSULTATION_STEPS, GLOBAL_REGIONS } from '@/src/data/astrologerShowcaseData';
+import { TOTAL_GLOBAL_COUNTRIES } from '@/src/data/globalLocationsData';
 
 interface ConsultationJourneySectionProps {
   background?: 'cream' | 'parchment';
@@ -88,8 +89,8 @@ export function ConsultationJourneySection({
                   <Globe2 className="w-4 h-4 text-[#B85A14]" aria-hidden="true" />
                   <span>
                     {language === 'hi'
-                      ? 'भारत एवं अंतर्राष्ट्रीय समय क्षेत्र'
-                      : 'SERVING INDIA & 18+ COUNTRIES WORLDWIDE'}
+                      ? `भारत एवं विश्वभर के ${TOTAL_GLOBAL_COUNTRIES} देश`
+                      : `SERVING INDIA & ${TOTAL_GLOBAL_COUNTRIES} COUNTRIES WORLDWIDE`}
                   </span>
                 </p>
                 <h3

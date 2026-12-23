@@ -97,7 +97,7 @@ const MICRO_TRUST_ITEMS = [
   },
   {
     icon: Globe2,
-    title: { en: 'India & 18+ Countries', hi: 'भारत व १८+ देश' },
+    title: { en: 'India & 28 Countries', hi: 'भारत व २८ देश' },
     desc: { en: 'English, Hindi & Hinglish', hi: 'अंग्रेज़ी व हिन्दी में सुविधा' },
   },
 ] as const;

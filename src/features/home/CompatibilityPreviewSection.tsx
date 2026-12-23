@@ -301,8 +301,8 @@ export function CompatibilityPreviewSection({
 
                     <p className="text-[11px] text-[#6E6178]">
                       {language === 'hi'
-                        ? '* केवल डेमो झलक। सटीक मिलान हेतु जन्म समय आवश्यक है।'
-                        : '* Demo preview only. Real 36-Guna Milan needs birth date & time.'}
+                        ? '* केवल त्वरित झलक। सटीक ३६ गुण मिलान हेतु जन्म तिथि व समय आवश्यक है।'
+                        : '* Quick preview only. Real 36-Guna Milan needs birth date & time.'}
                     </p>
                   </div>
                 </form>

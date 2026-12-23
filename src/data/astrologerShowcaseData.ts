@@ -1,3 +1,7 @@
+import {
+  TOTAL_GLOBAL_CITIES,
+  TOTAL_GLOBAL_COUNTRIES,
+} from '@/src/data/globalLocationsData';
 import type { LocalizedText } from '@/src/types/i18n';
 
 export interface ImpactStatItem {
@@ -144,12 +148,12 @@ export const DEMO_SERVICE_META: Record<string, ServiceShowcaseMeta> = {
     reviewsCount: '290+',
     format: { en: 'Floor Plan / Photos + Guidance', hi: 'नक्शा / फ़ोटो समीक्षा व उपाय' },
     whoFor: {
-      en: 'For homes, boutiques, studios, and workplaces feeling heavy energy, low flow, or restlessness.',
-      hi: 'घर, बुटीक, दुकान व ऑफिस में भारीपन या नकारात्मक ऊर्जा अनुभव करने वाली महिलाओं हेतु।',
+      en: 'For homes, bedrooms, studios, and workplaces feeling heavy energy or restlessness.',
+      hi: 'घर, शयनकक्ष, स्टूडियो व कार्यस्थल में भारीपन या अशांति अनुभव करने वाली महिलाओं हेतु।',
     },
     deliverable: {
-      en: 'No-demolition Vastu map + Nimbu-Mirchi-Koyala protection guide',
-      hi: 'बिना तोड़-फोड़ वास्तु सुझाव + नींबू-मिर्च-कोयला रक्षा विधि',
+      en: 'No-demolition Vastu layout tips & calming home energy guide',
+      hi: 'बिना तोड़-फोड़ वास्तु सुझाव एवं शांत गृह ऊर्जा मार्गदर्शन',
     },
   },
   'career-varshphal': {
@@ -216,10 +220,10 @@ export const DEMO_SERVICE_META: Record<string, ServiceShowcaseMeta> = {
 
 export const IMPACT_STATS: readonly ImpactStatItem[] = [
   {
-    id: 'years',
-    value: '12+',
-    label: { en: 'Years of Practice', hi: 'वर्षों का अनुभव' },
-    sublabel: { en: 'Classical Jyotish & Tarot', hi: 'वैदिक ज्योतिष एवं टैरो' },
+    id: 'privacy',
+    value: '100%',
+    label: { en: 'Private & Women-Only', hi: 'पूर्णतः गोपनीय मंच' },
+    sublabel: { en: 'Direct with Bulbul Joshi', hi: 'सीधे बुलबुल जोशी से संवाद' },
   },
   {
     id: 'charts',
@@ -229,15 +233,15 @@ export const IMPACT_STATS: readonly ImpactStatItem[] = [
   },
   {
     id: 'countries',
-    value: '18+',
+    value: String(TOTAL_GLOBAL_COUNTRIES),
     label: { en: 'Countries Served', hi: 'देशों में सेवा' },
     sublabel: { en: 'India, UK, USA, UAE & more', hi: 'भारत व विश्व भर में' },
   },
   {
-    id: 'rating',
-    value: '4.9 / 5',
-    label: { en: 'Client Rating', hi: 'औसत रेटिंग' },
-    sublabel: { en: 'Illustrative preview', hi: 'प्रारंभिक झलक' },
+    id: 'cities',
+    value: String(TOTAL_GLOBAL_CITIES),
+    label: { en: 'Cities Connected', hi: 'प्रमुख शहर' },
+    sublabel: { en: 'Online in your time zone', hi: 'आपके समय अनुसार ऑनलाइन' },
   },
 ] as const;
 
@@ -246,36 +250,36 @@ export const GLOBAL_REGIONS: readonly GlobalRegionItem[] = [
     id: 'india',
     country: { en: 'India', hi: 'भारत' },
     timezone: 'IST (UTC +5:30)',
-    cities: { en: 'Mumbai, Delhi NCR, Jaipur, Bengaluru, Pune', hi: 'मुंबई, दिल्ली, जयपुर, बेंगलुरु, पुणे' },
-    clientsCount: '2,900+',
+    cities: { en: 'Haridwar, Delhi NCR, Mumbai, Jaipur, Bengaluru, Pune', hi: 'हरिद्वार, दिल्ली, मुंबई, जयपुर, बेंगलुरु, पुणे' },
+    clientsCount: '27 Cities',
   },
   {
     id: 'uk',
-    country: { en: 'United Kingdom', hi: 'यूनाइटेड किंगडम' },
-    timezone: 'GMT / BST',
-    cities: { en: 'London, Birmingham, Manchester, Leicester', hi: 'लंदन, बर्मिंघम, मैनचेस्टर' },
-    clientsCount: '540+',
+    country: { en: 'United Kingdom & Europe', hi: 'यूके व यूरोप' },
+    timezone: 'GMT / CET',
+    cities: { en: 'London, Birmingham, Manchester, Dublin, Frankfurt, Paris', hi: 'लंदन, बर्मिंघम, डबलिन, फ्रैंकफर्ट, पेरिस' },
+    clientsCount: 'UK & EU',
   },
   {
     id: 'uae',
     country: { en: 'UAE & Middle East', hi: 'यूएई व खाड़ी देश' },
-    timezone: 'GST (UTC +4)',
-    cities: { en: 'Dubai, Abu Dhabi, Sharjah, Doha', hi: 'दुबई, अबू धाबी, दोहा' },
-    clientsCount: '480+',
+    timezone: 'GST / AST',
+    cities: { en: 'Dubai, Abu Dhabi, Doha, Muscat, Riyadh, Manama', hi: 'दुबई, अबू धाबी, दोहा, मस्कट, रियाद' },
+    clientsCount: 'Gulf Region',
   },
   {
     id: 'na',
     country: { en: 'USA & Canada', hi: 'अमेरिका व कनाडा' },
     timezone: 'EST / PST',
-    cities: { en: 'New York, Bay Area, Dallas, Toronto, Vancouver', hi: 'न्यूयॉर्क, डलास, टोरंटो, वैंकूवर' },
-    clientsCount: '610+',
+    cities: { en: 'New York, Bay Area, Seattle, Austin, Toronto, Vancouver', hi: 'न्यूयॉर्क, सिएटल, ऑस्टिन, टोरंटो, वैंकूवर' },
+    clientsCount: '28 Cities',
   },
   {
     id: 'apac',
-    country: { en: 'Australia & Singapore', hi: 'ऑस्ट्रेलिया व सिंगापुर' },
+    country: { en: 'Australia, NZ & Asia', hi: 'ऑस्ट्रेलिया व एशिया' },
     timezone: 'AEST / SGT',
-    cities: { en: 'Sydney, Melbourne, Auckland, Singapore', hi: 'सिडनी, मेलबर्न, सिंगापुर' },
-    clientsCount: '270+',
+    cities: { en: 'Sydney, Melbourne, Auckland, Singapore, Tokyo, Bangkok', hi: 'सिडनी, मेलबर्न, ऑकलैंड, सिंगापुर, टोक्यो' },
+    clientsCount: 'Asia-Pacific',
   },
 ] as const;
 
@@ -579,39 +583,39 @@ export const CLIENT_REVIEWS: readonly ClientReviewItem[] = [
 
 export const FOUNDER_TIMELINE: readonly TimelineMilestone[] = [
   {
-    year: '2014',
-    title: { en: 'Classical Jyotisha Foundations', hi: 'शास्त्रीय ज्योतिष शिक्षा का आरंभ' },
-    subtitle: { en: 'Varanasi & Jaipur Lineage Study', hi: 'काशी व जयपुर परंपरा अध्ययन' },
+    year: '01',
+    title: { en: 'Classical Jyotisha Study', hi: 'शास्त्रीय ज्योतिष अध्ययन' },
+    subtitle: { en: 'Parashari & Navamsha Foundations', hi: 'पाराशरी व नवांश आधार' },
     description: {
-      en: 'Began intensive study of Brihat Parashara Hora Shastra, Nirayana Lagna calculation, Nakshatra psychology, and Vimshottari Dasha systems.',
-      hi: 'बृहत्पाराशर होरा शास्त्र, निरयण लग्न गणना, नक्षत्र स्वभाव और विंशोत्तरी दशा का गहन अध्ययन आरंभ किया।',
+      en: 'Rooted in Brihat Parashara Hora Shastra, Nirayana Lagna calculation, Nakshatra insight, and Vimshottari Dasha timing.',
+      hi: 'बृहत्पाराशर होरा शास्त्र, निरयण लग्न गणना, नक्षत्र स्वभाव और विंशोत्तरी दशा पर आधारित अध्ययन।',
     },
   },
   {
-    year: '2017',
-    title: { en: 'Tarot, Numerology & Vastu Mastery', hi: 'टैरो, अंकज्योतिष एवं वास्तु विशेषज्ञता' },
-    subtitle: { en: 'Integrated Modern Practice', hi: 'आधुनिक समग्र मार्गदर्शन' },
+    year: '02',
+    title: { en: 'Tarot, Numerology & Vastu', hi: 'टैरो, अंकज्योतिष एवं वास्तु' },
+    subtitle: { en: 'Integrated Modern Guidance', hi: 'आधुनिक समग्र मार्गदर्शन' },
     description: {
-      en: 'Expanded beyond birth charts with certified Tarot card reading, Lo Shu Grid numerology, and practical non-demolition Vastu for urban homes & shops.',
-      hi: 'जन्म कुंडली के साथ टैरो कार्ड, लो शू ग्रिड अंकज्योतिष और बिना तोड़-फोड़ वाले शहरी वास्तु उपायों को जोड़ा।',
+      en: 'Combines birth charts with intuitive Tarot spreads, Lo Shu Grid numerology, and practical non-demolition Vastu for modern homes.',
+      hi: 'जन्म कुंडली के साथ टैरो कार्ड, लो शू ग्रिड अंकज्योतिष और बिना तोड़-फोड़ वाले सरल वास्तु उपाय।',
     },
   },
   {
-    year: '2020',
-    title: { en: 'Global Online Sanctuary Launched', hi: 'विश्वव्यापी ऑनलाइन परामर्श की शुरुआत' },
-    subtitle: { en: 'Serving Seekers Across 18+ Countries', hi: '१८+ देशों के साधकों के साथ जुड़ाव' },
+    year: '03',
+    title: { en: 'Global Online Women’s Sanctuary', hi: 'विश्वव्यापी ऑनलाइन महिला मंच' },
+    subtitle: { en: `Serving Women Across ${TOTAL_GLOBAL_COUNTRIES} Countries`, hi: `${TOTAL_GLOBAL_COUNTRIES} देशों की महिलाओं के साथ जुड़ाव` },
     description: {
-      en: 'Opened bilingual English & Hindi video consultations to support women, couples, and NRI families across the UK, USA, UAE, Canada, Australia, and India.',
-      hi: 'भारत के साथ-साथ ब्रिटेन, अमेरिका, दुबई, कनाडा और ऑस्ट्रेलिया की महिलाओं व परिवारों के लिए अंग्रेज़ी-हिन्दी ऑनलाइन सत्र आरंभ किए।',
+      en: 'Bilingual English & Hindi consultations supporting women and girls across India, UK, USA, UAE, Canada, Australia, and Europe.',
+      hi: 'भारत के साथ-साथ ब्रिटेन, अमेरिका, दुबई, कनाडा, ऑस्ट्रेलिया व यूरोप की महिलाओं के लिए अंग्रेज़ी-हिन्दी ऑनलाइन सत्र।',
     },
   },
   {
-    year: '2024',
-    title: { en: '4,800+ Personal Readings Milestone', hi: '४,८००+ सफल व्यक्तिगत परामर्श' },
-    subtitle: { en: 'Featured Mentor & Community Guide', hi: 'प्रमुख ज्योतिष मार्गदर्शक' },
+    year: '04',
+    title: { en: '4,800+ Women Guided Privately', hi: '४,८००+ महिलाओं का व्यक्तिगत मार्गदर्शन' },
+    subtitle: { en: 'Calm, Fear-Free Guidance', hi: 'शांत व भय-मुक्त परामर्श' },
     description: {
-      en: 'Celebrated over 4,800 private readings with a 4.9/5 rating—known especially for calm, fear-free love marriage counseling and practical daily remedies.',
-      hi: '४.९/५ रेटिंग के साथ ४,८०० से अधिक गोपनीय परामर्श पूर्ण किए—विशेषकर भय-मुक्त प्रेम विवाह और सरल घरेलू उपायों के लिए जानी जाती हैं।',
+      en: 'Trusted by 4,800+ women and girls for love marriage clarity, breakup healing, Kundli matching, career timing, and gentle daily remedies.',
+      hi: '४,८००+ महिलाओं व युवतियों द्वारा प्रेम विवाह, ब्रेकअप शांति, कुंडली मिलान, करियर समय व सरल दैनिक उपायों हेतु विश्वसनीय।',
     },
   },
 ] as const;
@@ -638,8 +642,8 @@ export const SERVICE_FAQS: readonly FaqItem[] = [
       hi: 'क्या मैं भारत के बाहर (लंदन, दुबई, अमेरिका, कनाडा) से परामर्श बुक कर सकती/सकता हूँ?',
     },
     answer: {
-      en: 'Yes! Over 40% of clients join from outside India. You can consult in English or Hindi, coordinate slots smoothly across IST, GMT, EST, PST, GST, and AEST via WhatsApp, and consultation details are shared privately during your call.',
-      hi: 'जी हाँ! ४०% से अधिक महिलाएँ विदेशों से जुड़ती हैं। आप अंग्रेज़ी या हिन्दी में परामर्श चुन सकती हैं और WhatsApp पर अपने देश के समय अनुसार स्लॉट तय कर सकती हैं—सभी विवरण कॉल पर निजी रूप से तय होते हैं।',
+      en: 'Yes! Women join from 28 countries worldwide. You can consult in English or Hindi, coordinate slots smoothly across IST, GMT, EST, PST, GST, and AEST via WhatsApp, and consultation details are shared privately during your call.',
+      hi: 'जी हाँ! विश्व के २८ देशों से महिलाएँ जुड़ती हैं। आप अंग्रेज़ी या हिन्दी में परामर्श चुन सकती हैं और WhatsApp पर अपने देश के समय अनुसार स्लॉट तय कर सकती हैं—सभी विवरण कॉल पर निजी रूप से तय होते हैं।',
     },
   },
   {
@@ -682,8 +686,8 @@ export const SERVICE_FAQS: readonly FaqItem[] = [
       hi: 'क्या आप महंगे अनुष्ठान या डरावने उपाय बताती हैं?',
     },
     answer: {
-      en: 'Never. Bulbul Joshi believes in calm, empowering astrology. Remedies focus on gentle daily habits, mantras, colors, practical communication timing, charity, and simple home/shop energy balance.',
-      hi: 'कभी नहीं। बुलबुल जोशी जी सकारात्मक और भय-मुक्त ज्योतिष में विश्वास रखती हैं। उपाय सरल मंत्र, शुभ रंग, सही समय और घर-दुकान की सात्विक ऊर्जा शुद्धि पर आधारित होते हैं।',
+      en: 'Never. Bulbul Joshi believes in calm, empowering astrology. Remedies focus on gentle daily habits, mantras, colors, practical communication timing, charity, and simple home Vastu balance.',
+      hi: 'कभी नहीं। बुलबुल जोशी जी सकारात्मक और भय-मुक्त ज्योतिष में विश्वास रखती हैं। उपाय सरल मंत्र, शुभ रंग, सही समय और घर के सरल वास्तु संतुलन पर आधारित होते हैं।',
     },
   },
 ] as const;

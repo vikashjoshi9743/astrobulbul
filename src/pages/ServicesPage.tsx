@@ -19,9 +19,7 @@ import { EmotionalMessageBanner } from '@/src/components/common/EmotionalMessage
 import { FaqAccordionSection } from '@/src/components/common/FaqAccordionSection';
 import { StructuredData } from '@/src/components/common/StructuredData';
 import { WomenSafeSpaceSection } from '@/src/components/common/WomenSafeSpaceSection';
-import { NazarBattuCharm } from '@/src/components/effects/NazarBattuCharm';
 import { useLanguage } from '@/src/contexts/LanguageContext';
-import { NAZAR_TOTKE_LIST } from '@/src/data/panchangServicesData';
 import { FEMALE_ASTROLOGER_PORTRAIT } from '@/src/data/sanatanPoojaData';
 import {
   MAIN_SERVICE_CATEGORIES,
@@ -191,8 +189,8 @@ export function ServicesPage() {
         imageAspect="fourThree"
         imageCaption={
           isHi
-            ? 'महिला से महिला गोपनीय परामर्श · भारत व 18 देश'
-            : 'Private Woman-to-Woman Readings · India & 18 Countries'
+            ? 'महिला से महिला गोपनीय परामर्श · भारत व 28 देश'
+            : 'Private Woman-to-Woman Readings · India & 28 Countries'
         }
         isHindi={isHi}
         actions={
@@ -557,49 +555,6 @@ export function ServicesPage() {
               })}
             </div>
           )}
-
-          {/* Home & Shop Protection Highlight */}
-          <div className="editorial-card rounded-2xl p-6 sm:p-8 border-[#C89535]/40">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              <div className="lg:col-span-4 flex justify-center bg-[#F7EFE1] rounded-2xl border border-[#C89535]/30 py-6">
-                <NazarBattuCharm />
-              </div>
-              <div className="lg:col-span-8 space-y-5">
-                <h2
-                  className={`text-2xl font-semibold text-[#231936] ${
-                    isHi ? 'font-hindi' : 'font-editorial'
-                  }`}
-                >
-                  {isHi
-                    ? 'दुकान व घर के लिए नज़र दोष व नींबू-मिर्च-कोयला उपाय'
-                    : 'Home & Shop Energy Protection Remedies'}
-                </h2>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                  {NAZAR_TOTKE_LIST.map((item) => (
-                    <div
-                      key={item.id}
-                      className="rounded-xl border border-[#C89535]/30 bg-[#F7EFE1] p-4 space-y-2"
-                    >
-                      <h3
-                        className={`text-sm font-semibold text-[#9A6E1C] ${
-                          isHi ? 'font-hindi' : ''
-                        }`}
-                      >
-                        {t(item.title)}
-                      </h3>
-                      <p
-                        className={`text-xs text-[#433A4B] leading-[1.65] ${
-                          isHi ? 'font-hindi' : ''
-                        }`}
-                      >
-                        {t(item.method)}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
         </Container>
       </section>
 

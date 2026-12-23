@@ -90,7 +90,7 @@ export const WEEKDAY_PANCHANG_GUIDES: readonly WeekdayPanchangGuide[] = [
     deity: { en: 'Discipline & Balance', hi: 'अनुशासन, धैर्य व कर्मफल' },
     rahukaal: '09:00 – 10:30',
     abhijitWindow: '11:52 – 12:44',
-    auspiciousFocus: { en: 'Charity, patience & shop Nazar protection', hi: 'सेवा-दान, धैर्य व दुकान नज़र रक्षा उपाय' },
+    auspiciousFocus: { en: 'Charity, patience & grounding habits', hi: 'सेवा-दान, धैर्य व आत्म-संतुलन' },
   },
 ] as const;
 
@@ -162,17 +162,17 @@ export const ASTROLOGER_SERVICES: readonly AstrologerServiceItem[] = [
   {
     id: 'nazar-shop-raksha',
     index: '05',
-    sanskrit: 'नज़र दोष एवं व्यापार रक्षा',
-    title: { en: 'Vastu Harmony & Shop Nazar Remedies', hi: 'वास्तु संतुलन एवं दुकान नज़र दोष उपाय' },
-    duration: { en: 'Home & Shop · Simple Remedies', hi: 'घर व दुकान · बिना तोड़-फोड़ उपाय' },
+    sanskrit: 'गृह वास्तु एवं ऊर्जा संतुलन',
+    title: { en: 'Vastu Harmony & Home Energy Guidance', hi: 'वास्तु संतुलन एवं गृह ऊर्जा मार्गदर्शन' },
+    duration: { en: 'Home & Workspace · Simple Tips', hi: 'घर व कार्यस्थल · बिना तोड़-फोड़ उपाय' },
     summary: {
-      en: 'Practical non-demolition Vastu adjustments and traditional Nimbu-Mirchi-Koyala protection guidance to clear stagnant energy and support business flow.',
-      hi: 'बिना तोड़-फोड़ वास्तु सुझाव और दुकान व घर से बुरी नज़र व मंदी दूर करने हेतु नींबू-मिर्च-कोयला व धूप शुद्धि उपाय।',
+      en: 'Practical non-demolition Vastu adjustments for homes, bedrooms, and workspaces to welcome calm, clarity, and balanced energy.',
+      hi: 'घर, शयनकक्ष व कार्यस्थल में शांति, स्पष्टता और सकारात्मक ऊर्जा बढ़ाने हेतु बिना तोड़-फोड़ वाले सरल वास्तु सुझाव।',
     },
     includes: [
-      { en: 'Floor plan & direction energy check', hi: 'दिशा, मुख्य द्वार एवं कार्यस्थल ऊर्जा जांच' },
-      { en: 'Nimbu-Mirchi-Koyala shop entrance Vidhi', hi: 'मुख्य द्वार पर नींबू-मिर्च-कोयला लगाने की सही विधि' },
-      { en: 'Kapoor, Loban & rock-salt cleansing guide', hi: 'कपूर, लोबान व सेंधा नमक शुद्धि मार्गदर्शन' },
+      { en: 'Floor plan & direction energy check', hi: 'दिशा, मुख्य द्वार एवं कक्ष ऊर्जा जांच' },
+      { en: 'Bedroom & study placement harmony', hi: 'शयनकक्ष व अध्ययन स्थान संतुलन सुझाव' },
+      { en: 'Simple light, color & clutter-clearing guide', hi: 'प्रकाश, शुभ रंग व सरल गृह शुद्धि मार्गदर्शन' },
     ],
   },
   {

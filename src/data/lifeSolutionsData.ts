@@ -53,10 +53,10 @@ export const LIVE_ANNOUNCEMENTS: readonly { id: string; tag: LocalizedText; text
   },
   {
     id: 'vastu',
-    tag: { en: 'VASTU & NAZAR', hi: 'वास्तु व नज़र रक्षा' },
+    tag: { en: 'VASTU & HOME PEACE', hi: 'वास्तु व गृह शांति' },
     text: {
-      en: 'No-demolition home & boutique Vastu tips with traditional Nimbu-Mirchi-Koyala protection guidance',
-      hi: 'बिना तोड़-फोड़ घर व दुकान वास्तु सुझाव और पारंपरिक नींबू-मिर्च-कोयला सुरक्षा विधि',
+      en: 'No-demolition home & workspace Vastu tips for calmer energy and harmonious daily living',
+      hi: 'घर व कार्यस्थल में शांत और सकारात्मक ऊर्जा के लिए बिना तोड़-फोड़ सरल वास्तु सुझाव',
     },
   },
 ] as const;
@@ -227,18 +227,18 @@ export const LIFE_SOLUTIONS: readonly LifeSolutionItem[] = [
     id: 'evil-eye-nazar',
     category: 'protection',
     serviceId: 'nazar-shop-raksha',
-    eyebrow: { en: 'Nazar & Space Clearing', hi: 'दृष्टि दोष निवारण' },
-    title: { en: 'Evil Eye & Negative Energy Relief', hi: 'बुरी नज़र व नकारात्मक ऊर्जा मुक्ति' },
+    eyebrow: { en: 'Space & Energy Balance', hi: 'गृह ऊर्जा संतुलन' },
+    title: { en: 'Heavy Home Energy & Peace Relief', hi: 'भारीपन दूर कर गृह शांति उपाय' },
     summary: {
-      en: 'Simple, dignified cleansing practices—including traditional Nimbu-Mirchi-Koyala, camphor-clove dhoop, and rock-salt routines—to keep home & shop light.',
-      hi: 'घर और दुकान की ऊर्जा हल्की व सकारात्मक रखने हेतु पारंपरिक नींबू-मिर्च-कोयला, कपूर धूप व नमक जल उपाय।',
+      en: 'Simple, calming cleansing habits—natural light, ventilation, gentle camphor dhoop, and directional balance—to keep your home peaceful and uplifting.',
+      hi: 'घर का वातावरण हल्का व शांत रखने हेतु प्राकृतिक प्रकाश, कपूर धूप और सरल दिशा संतुलन के उपाय।',
     },
     signs: [
-      { en: 'Unexplained fatigue or heavy mood at home/shop', hi: 'घर या दुकान में अचानक थकान व भारीपन' },
-      { en: 'Good plans stalling right at the final moment', hi: 'बनते-बनते काम अंतिम क्षण में रुक जाना' },
-      { en: 'Wanting protective, traditional entrance rituals', hi: 'मुख्य द्वार हेतु सरल पारंपरिक सुरक्षा उपाय' },
+      { en: 'Unexplained restlessness or heavy mood at home', hi: 'घर में अचानक बेचैनी या भारीपन का अनुभव' },
+      { en: 'Feeling drained in your bedroom or workspace', hi: 'कमरे या कार्यस्थल में थकान महसूस होना' },
+      { en: 'Wanting simple, calm daily energy habits', hi: 'सरल व सकारात्मक दैनिक गृह नियम चाहना' },
     ],
-    focusLine: { en: 'Nimbu–Mirchi–Koyala + Dhoop', hi: 'नींबू-मिर्च-कोयला व धूप' },
+    focusLine: { en: 'Light, Space & Vastu Balance', hi: 'प्रकाश, दिशा व वास्तु संतुलन' },
   },
   {
     id: 'sade-sati-rahu',

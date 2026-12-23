@@ -28,11 +28,13 @@ export const SCHEMA_IDS = {
 
 /**
  * Consistent ISO 3166-1 alpha-2 country codes matching globalLocationsData.ts
- * (18 countries served online in English and Hindi).
+ * (28 countries served online in English and Hindi).
  */
 export const SERVED_COUNTRY_CODES = [
-  'IN', 'CA', 'US', 'GB', 'DE', 'AE', 'QA', 'OM', 'KW',
-  'AU', 'NZ', 'NP', 'MU', 'SG', 'MY', 'FJ', 'ZA', 'KE',
+  'IN', 'CA', 'US', 'GB', 'DE', 'IE', 'NL', 'CH', 'FR', 'SE',
+  'AE', 'SA', 'QA', 'OM', 'KW', 'BH',
+  'AU', 'NZ', 'NP', 'MU', 'SG', 'MY', 'HK', 'JP', 'TH', 'FJ',
+  'ZA', 'KE',
 ] as const;
 
 /** Build an absolute canonical/schema URL from a root-relative path. */

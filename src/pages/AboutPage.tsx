@@ -60,12 +60,12 @@ const LINEAGE_PILLARS = [
     image: '/src/assets/images/sub_inlaws_family_1797851345318.webp',
     sanskrit: 'सद्भाव एवं मार्गदर्शन',
     title: {
-      en: 'Love Marriage, Family & Shop Remedies',
-      hi: 'प्रेम विवाह, कुटुंब सुख एवं दुकान सुरक्षा उपाय',
+      en: 'Love Marriage, Family & Home Peace',
+      hi: 'प्रेम विवाह, कुटुंब सुख एवं गृह शांति',
     },
     body: {
-      en: 'Compassionate, non-fear-based solutions for relationship harmony, marriage approval, and traditional Nimbu-Mirchi-Koyala Nazar protection.',
-      hi: 'बिना किसी भय के प्रेम विवाह सहमति, दांपत्य शांति और दुकान व घर के लिए पारंपरिक नींबू-मिर्च-कोयला नज़र दोष उपाय।',
+      en: 'Compassionate, non-fear-based guidance for relationship harmony, marriage approval, emotional clarity, and peaceful everyday living.',
+      hi: 'बिना किसी भय के प्रेम विवाह सहमति, दांपत्य शांति, भावनात्मक स्पष्टता और शांत गृह जीवन हेतु करुणामय मार्गदर्शन।',
     },
   },
 ] as const;
@@ -146,8 +146,8 @@ export function AboutPage() {
         }
         description={
           language === 'hi'
-            ? '१२+ वर्षों के अनुभव के साथ एस्ट्रो बुलबुल जोशी भारत और १८+ देशों की महिलाओं व युवतियों को प्रेम विवाह, करियर व मानसिक शांति के लिए भय-मुक्त मार्गदर्शन देती हैं।'
-            : 'With 12+ years of practice, Astro Bulbul Joshi blends classical Parashari Jyotish, love compatibility, Tarot, Numerology, and practical Vastu—exclusively guiding women and girls across India and 18+ countries.'
+            ? 'एस्ट्रो बुलबुल जोशी भारत और २८ देशों की महिलाओं व युवतियों को प्रेम विवाह, करियर व मानसिक शांति के लिए शांत और भय-मुक्त वैदिक मार्गदर्शन देती हैं।'
+            : 'Astro Bulbul Joshi blends classical Parashari Jyotish, love compatibility, Tarot, Numerology, and practical Vastu—exclusively guiding women and girls across India and 28 countries.'
         }
         imageSrc={FEMALE_ASTROLOGER_PORTRAIT}
         imageAlt={
@@ -158,8 +158,8 @@ export function AboutPage() {
         imageAspect="fourThree"
         imageCaption={
           language === 'hi'
-            ? 'ज्योतिषाचार्य एस्ट्रो बुलबुल जोशी · १२+ वर्षों का अनुभव'
-            : 'Astro Bulbul Joshi · 12+ Years · Jyotish, Tarot & Vastu'
+            ? 'ज्योतिषाचार्य एस्ट्रो बुलबुल जोशी · ज्योतिष, टैरो व वास्तु'
+            : 'Astro Bulbul Joshi · Jyotish, Tarot & Vastu'
         }
         isHindi={language === 'hi'}
         actions={
@@ -200,11 +200,6 @@ export function AboutPage() {
               </div>
             ))}
           </div>
-          <p className="mt-4 text-center text-[11px] text-[#6E6178]">
-            {language === 'hi'
-              ? 'नोट: इस पृष्ठ पर दिखाए गए आँकड़े, समयरेखा और समीक्षाएँ प्रारंभिक झलक हैं; सत्यापित जानकारी उपलब्ध होते ही अपडेट की जाएँगी।'
-              : 'Note: Figures, milestones, and reviews shown here are illustrative previews pending final verification.'}
-          </p>
         </Container>
       </section>
 
@@ -260,13 +255,13 @@ export function AboutPage() {
               >
                 <p>
                   {language === 'hi'
-                    ? 'मैंने अपने जीवन में अनेक महिलाओं और परिवारों को केवल ग्रह दोष या मांगलिक के नाम पर भ्रमित और भयभीत होते देखा है। इसी अनुभव ने मुझे प्रेरित किया कि मैं भारतीय ऋषि परंपरा के शुद्ध ज्योतिष शास्त्र को करुणा, स्पष्टता और आधुनिक समझ के साथ प्रस्तुत करूँ।'
-                    : 'Over the past twelve years, I noticed how often women and young couples walked away from astrology readings feeling more anxious than before. My mission became simple: translate ancient Parashari Jyotish into warm, grounded guidance that helps you make calm decisions about love, career, family, and peace of mind.'}
+                    ? 'मैंने अपने अनुभव में अनेक महिलाओं और परिवारों को केवल ग्रह दोष या मांगलिक के नाम पर भ्रमित और भयभीत होते देखा है। इसी भावना ने मुझे प्रेरित किया कि मैं भारतीय ऋषि परंपरा के शुद्ध ज्योतिष शास्त्र को करुणा, स्पष्टता और आधुनिक समझ के साथ प्रस्तुत करूँ।'
+                    : 'I have seen how often women and young couples walk away from astrology readings feeling more anxious than before. My mission is simple: translate classical Parashari Jyotish into warm, grounded guidance that helps you make calm decisions about love, career, family, and peace of mind.'}
                 </p>
                 <p>
                   {language === 'hi'
-                    ? 'आज चाहे कोई मुंबई या जयपुर से जुड़े, या लंदन, दुबई, न्यूयॉर्क और सिडनी से—मेरा प्रयास रहता है कि हर व्यक्ति कॉल के बाद हल्का, स्पष्ट और आत्मविश्वासी महसूस करे।'
-                    : 'Whether you are calling from Mumbai, Jaipur, London, Dubai, New York, or Sydney, every session blends exact chart mathematics with empathetic listening—and ends with clear timelines, simple daily habits, and remedies you can genuinely live with.'}
+                    ? 'आज चाहे कोई हरिद्वार, मुंबई या दिल्ली से जुड़े, या लंदन, दुबई, न्यूयॉर्क और सिडनी से—मेरा प्रयास रहता है कि हर महिला कॉल के बाद हल्का, स्पष्ट और आत्मविश्वासी महसूस करे।'
+                    : 'Whether you are calling from Haridwar, Mumbai, Delhi, London, Dubai, New York, or Sydney, every session blends exact chart mathematics with empathetic listening—and ends with clear timelines, simple daily habits, and remedies you can genuinely live with.'}
                 </p>
               </div>
 
@@ -292,7 +287,7 @@ export function AboutPage() {
         </Container>
       </section>
 
-      {/* 4. Journey Timeline (2014–2024) + Credentials & Awards */}
+      {/* 4. Practice Overview & Consultation Focus */}
       <section className="py-9 sm:py-12 lg:py-20 bg-[#F7EFE1] border-b border-[#C89535]/25">
         <Container className="space-y-12">
           <SectionHeading

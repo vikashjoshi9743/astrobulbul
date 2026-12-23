@@ -54,6 +54,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'प्रातः 08:30 – रात्रि 09:30 IST',
         },
         cities: [
+          'Haridwar',
+          'Dehradun',
           'Delhi NCR (Noida, Gurugram)',
           'Mumbai',
           'Bengaluru',
@@ -61,11 +63,24 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           'Pune',
           'Hyderabad',
           'Chandigarh',
+          'Amritsar',
+          'Ludhiana',
+          'Jalandhar',
           'Ahmedabad',
           'Surat',
+          'Vadodara',
+          'Rajkot',
           'Indore',
+          'Bhopal',
           'Lucknow',
+          'Varanasi',
+          'Kanpur',
+          'Agra',
+          'Nagpur',
           'Kolkata',
+          'Patna',
+          'Chennai',
+          'Kochi',
         ],
         note: {
           en: 'Love marriage family talks, Manglik clarity, breakup healing, career shifts & married-life peace.',
@@ -104,6 +119,10 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           'Brampton, Ontario',
           'Toronto, Ontario',
           'Mississauga, Ontario',
+          'Ottawa, Ontario',
+          'Hamilton, Ontario',
+          'Montreal, Quebec',
+          'Winnipeg, Manitoba',
           'Surrey, British Columbia',
           'Vancouver, British Columbia',
           'Calgary, Alberta',
@@ -132,10 +151,16 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           'Jersey City, New Jersey',
           'Fremont, California',
           'San Jose, California',
+          'Los Angeles, California',
+          'Seattle, Washington',
           'Irving, Texas',
           'Dallas, Texas',
+          'Austin, Texas',
           'Sugar Land, Texas',
           'Houston, Texas',
+          'Atlanta, Georgia',
+          'Charlotte, North Carolina',
+          'Boston, Massachusetts',
           'Queens, New York',
           'Naperville, Illinois',
           'Chicago, Illinois',
@@ -155,14 +180,14 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
   {
     id: 'europe-uk',
     tabLabel: { en: 'Europe & UK', hi: 'यूरोप व UK' },
-    sanskritLabel: 'ब्रिटेन एवं जर्मनी',
+    sanskritLabel: 'ब्रिटेन एवं यूरोप',
     heading: {
-      en: 'United Kingdom & Germany',
-      hi: 'यूनाइटेड किंगडम और जर्मनी',
+      en: 'United Kingdom, Germany, Ireland, Netherlands, Switzerland, France & Sweden',
+      hi: 'यूके, जर्मनी, आयरलैंड, नीदरलैंड, स्विट्ज़रलैंड, फ़्रांस व स्वीडन',
     },
     description: {
-      en: 'Effortless daytime and early-evening GMT/BST and CET slots for British-Indian women, students, and expat professionals across Europe.',
-      hi: 'लंदन व जर्मनी में रह रही महिलाओं और छात्राओं के लिए दिन व शाम के सहज GMT/BST और CET स्लॉट।',
+      en: 'Effortless daytime and early-evening GMT/BST and CET slots for Indian women, students, and expat professionals across the UK & Europe.',
+      hi: 'यूके और यूरोप में रह रही भारतीय महिलाओं और छात्राओं के लिए दिन व शाम के सहज GMT/BST और CET स्लॉट।',
     },
     countries: [
       {
@@ -179,6 +204,11 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           'Birmingham',
           'Manchester',
           'Slough',
+          'Glasgow',
+          'Leeds',
+          'Coventry',
+          'Reading',
+          'Bristol',
         ],
         note: {
           en: 'UK–India long-distance marriage clarity, career & relocation timing, and flat-friendly Vastu guidance.',
@@ -208,6 +238,96 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'नमस्ते बुलबुल जोशी जी, मैं जर्मनी से गोपनीय महिला ज्योतिष परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
+      {
+        countryCode: 'IE',
+        countryName: { en: 'Ireland', hi: 'आयरलैंड' },
+        timezone: 'GMT / IST (Irish)',
+        callWindow: {
+          en: '08:00 AM – 05:00 PM Dublin Time',
+          hi: 'प्रातः 08:00 – सायं 05:00 डबलिन समय',
+        },
+        cities: ['Dublin'],
+        note: {
+          en: 'Private English & Hindi readings for Indian women students and tech professionals in Ireland.',
+          hi: 'आयरलैंड में पढ़ाई व करियर बना रहीं भारतीय महिलाओं के लिए गोपनीय अंग्रेज़ी व हिन्दी परामर्श।',
+        },
+        whatsappPrompt: {
+          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Dublin, Ireland for a private women-only consultation.',
+          hi: 'नमस्ते बुलबुल जोशी जी, मैं डबलिन, आयरलैंड से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+        },
+      },
+      {
+        countryCode: 'NL',
+        countryName: { en: 'Netherlands', hi: 'नीदरलैंड' },
+        timezone: 'CET / CEST',
+        callWindow: {
+          en: '08:00 AM – 06:00 PM CET',
+          hi: 'प्रातः 08:00 – सायं 06:00 CET',
+        },
+        cities: ['Amsterdam', 'Eindhoven'],
+        note: {
+          en: 'Calm relationship clarity, marriage timing & career guidance for Indian families and expats in the Netherlands.',
+          hi: 'नीदरलैंड में रह रहीं भारतीय महिलाओं व परिवारों के लिए रिश्ते, विवाह व करियर मार्गदर्शन।',
+        },
+        whatsappPrompt: {
+          en: 'Namaste Bulbul Joshi Ji, I am reaching out from the Netherlands for a private astrology reading.',
+          hi: 'नमस्ते बुलबुल जोशी जी, मैं नीदरलैंड से गोपनीय ज्योतिष परामर्श हेतु संपर्क कर रही हूँ।',
+        },
+      },
+      {
+        countryCode: 'CH',
+        countryName: { en: 'Switzerland', hi: 'स्विट्ज़रलैंड' },
+        timezone: 'CET / CEST',
+        callWindow: {
+          en: '08:00 AM – 06:00 PM Zurich Time',
+          hi: 'प्रातः 08:00 – सायं 06:00 ज़्यूरिख समय',
+        },
+        cities: ['Zurich'],
+        note: {
+          en: 'Discreet online consultations on love, family harmony & life transitions in comfortable European hours.',
+          hi: 'स्विट्ज़रलैंड के सहज समय में प्रेम, परिवार और जीवन निर्णयों हेतु गोपनीय मार्गदर्शन।',
+        },
+        whatsappPrompt: {
+          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Zurich, Switzerland for a private reading.',
+          hi: 'नमस्ते बुलबुल जोशी जी, मैं ज़्यूरिख, स्विट्ज़रलैंड से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+        },
+      },
+      {
+        countryCode: 'FR',
+        countryName: { en: 'France', hi: 'फ़्रांस' },
+        timezone: 'CET / CEST',
+        callWindow: {
+          en: '08:00 AM – 06:00 PM Paris Time',
+          hi: 'प्रातः 08:00 – सायं 06:00 पेरिस समय',
+        },
+        cities: ['Paris'],
+        note: {
+          en: 'Thoughtful bilingual Kundli, compatibility & personal clarity readings for women living in France.',
+          hi: 'फ़्रांस में रह रहीं महिलाओं हेतु कुंडली, मिलान और व्यक्तिगत स्पष्टता परामर्श।',
+        },
+        whatsappPrompt: {
+          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Paris, France for a private consultation.',
+          hi: 'नमस्ते बुलबुल जोशी जी, मैं पेरिस, फ़्रांस से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+        },
+      },
+      {
+        countryCode: 'SE',
+        countryName: { en: 'Sweden', hi: 'स्वीडन' },
+        timezone: 'CET / CEST',
+        callWindow: {
+          en: '08:00 AM – 06:00 PM Stockholm Time',
+          hi: 'प्रातः 08:00 – सायं 06:00 स्टॉकहोम समय',
+        },
+        cities: ['Stockholm'],
+        note: {
+          en: 'Warm woman-to-woman guidance on love, relocation, career growth & family balance.',
+          hi: 'स्वीडन में रह रहीं भारतीय महिलाओं हेतु प्रेम, करियर और पारिवारिक संतुलन पर शांत सलाह।',
+        },
+        whatsappPrompt: {
+          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Stockholm, Sweden for a private reading.',
+          hi: 'नमस्ते बुलबुल जोशी जी, मैं स्टॉकहोम, स्वीडन से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+        },
+      },
     ],
   },
   {
@@ -215,8 +335,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
     tabLabel: { en: 'Middle East', hi: 'खाड़ी देश' },
     sanskritLabel: 'मध्य पूर्व · सहज समय',
     heading: {
-      en: 'UAE, Qatar, Oman & Kuwait',
-      hi: 'UAE, क़तर, ओमान एवं कुवैत',
+      en: 'UAE, Saudi Arabia, Qatar, Oman, Kuwait & Bahrain',
+      hi: 'UAE, सऊदी अरब, क़तर, ओमान, कुवैत व बहरीन',
     },
     description: {
       en: 'Only 1.5 to 2.5 hours from IST—enjoy fast same-day or weekend audio/video privacy with zero late-night scheduling.',
@@ -296,6 +416,42 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'नमस्ते बुलबुल जोशी जी, मैं कुवैत सिटी से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
         },
       },
+      {
+        countryCode: 'SA',
+        countryName: { en: 'Saudi Arabia', hi: 'सऊदी अरब' },
+        timezone: 'AST (UTC+3)',
+        callWindow: {
+          en: '07:00 AM – 07:00 PM Riyadh Time',
+          hi: 'प्रातः 07:00 – सायं 07:00 रियाद समय',
+        },
+        cities: ['Riyadh', 'Jeddah', 'Dammam'],
+        note: {
+          en: 'Completely private audio, chat, or voice-note consultations aligned comfortably with Saudi Arabia hours.',
+          hi: 'सऊदी अरब के समय अनुसार पूर्ण गोपनीय ऑडियो कॉल, चैट अथवा वॉइस नोट परामर्श।',
+        },
+        whatsappPrompt: {
+          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Saudi Arabia for a private women-only consultation.',
+          hi: 'नमस्ते बुलबुल जोशी जी, मैं सऊदी अरब से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+        },
+      },
+      {
+        countryCode: 'BH',
+        countryName: { en: 'Bahrain', hi: 'बहरीन' },
+        timezone: 'AST (UTC+3)',
+        callWindow: {
+          en: '07:00 AM – 07:00 PM Bahrain Time',
+          hi: 'प्रातः 07:00 – सायं 07:00 बहरीन समय',
+        },
+        cities: ['Manama'],
+        note: {
+          en: 'Warm English & Hindi WhatsApp guidance for marriage compatibility, home peace & career moves.',
+          hi: 'बहरीन में रह रहे भारतीय परिवारों हेतु विवाह मिलान, गृह शांति और करियर मार्गदर्शन।',
+        },
+        whatsappPrompt: {
+          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Manama, Bahrain for a private consultation.',
+          hi: 'नमस्ते बुलबुल जोशी जी, मैं मनामा, बहरीन से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+        },
+      },
     ],
   },
   {
@@ -361,8 +517,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
     tabLabel: { en: 'Asia & Islands', hi: 'एशिया व द्वीप राष्ट्र' },
     sanskritLabel: 'सांस्कृतिक आत्मीयता · एशिया',
     heading: {
-      en: 'Nepal, Mauritius, Singapore, Malaysia & Fiji',
-      hi: 'नेपाल, मॉरीशस, सिंगापुर, मलेशिया एवं फ़िजी',
+      en: 'Nepal, Mauritius, Singapore, Malaysia, Hong Kong, Japan, Thailand & Fiji',
+      hi: 'नेपाल, मॉरीशस, सिंगापुर, मलेशिया, हांगकांग, जापान, थाईलैंड व फ़िजी',
     },
     description: {
       en: 'Deeply shared Sanatan & Vedic heritage with almost identical calling hours—comfortable Hindi, Hinglish, and English guidance.',
@@ -465,6 +621,60 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'नमस्ते बुलबुल जोशी जी, मैं फ़िजी से गोपनीय वैदिक परामर्श के लिए संपर्क कर रही हूँ।',
         },
       },
+      {
+        countryCode: 'HK',
+        countryName: { en: 'Hong Kong', hi: 'हांगकांग' },
+        timezone: 'HKT (UTC+8)',
+        callWindow: {
+          en: '11:00 AM – 10:30 PM HKT',
+          hi: 'प्रातः 11:00 – रात्रि 10:30 HKT',
+        },
+        cities: ['Hong Kong'],
+        note: {
+          en: 'Confidential career, marriage compatibility & Tarot readings suited to busy Hong Kong schedules.',
+          hi: 'हांगकांग की महिलाओं हेतु करियर, विवाह मिलान व टैरो परामर्श।',
+        },
+        whatsappPrompt: {
+          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Hong Kong for a private consultation.',
+          hi: 'नमस्ते बुलबुल जोशी जी, मैं हांगकांग से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+        },
+      },
+      {
+        countryCode: 'JP',
+        countryName: { en: 'Japan', hi: 'जापान' },
+        timezone: 'JST (UTC+9)',
+        callWindow: {
+          en: '12:00 PM – 11:30 PM JST',
+          hi: 'दोपहर 12:00 – रात्रि 11:30 JST',
+        },
+        cities: ['Tokyo'],
+        note: {
+          en: 'Easy evening Japan-time video & voice-note consultations for Indian women living in Tokyo and nearby cities.',
+          hi: 'जापान में रह रहीं भारतीय महिलाओं के लिए शाम के सहज समय में वीडियो व वॉइस नोट परामर्श।',
+        },
+        whatsappPrompt: {
+          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Tokyo, Japan for a private astrology reading.',
+          hi: 'नमस्ते बुलबुल जोशी जी, मैं टोक्यो, जापान से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+        },
+      },
+      {
+        countryCode: 'TH',
+        countryName: { en: 'Thailand', hi: 'थाईलैंड' },
+        timezone: 'ICT (UTC+7)',
+        callWindow: {
+          en: '10:00 AM – 10:00 PM ICT',
+          hi: 'प्रातः 10:00 – रात्रि 10:00 ICT',
+        },
+        cities: ['Bangkok'],
+        note: {
+          en: 'Calm Hindi & English guidance on relationships, business timing & home energy for Indian families in Bangkok.',
+          hi: 'बैंकॉक में रह रहे भारतीय परिवारों हेतु रिश्ते, व्यापार समय व गृह शांति परामर्श।',
+        },
+        whatsappPrompt: {
+          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Bangkok, Thailand for a private reading.',
+          hi: 'नमस्ते बुलबुल जोशी जी, मैं बैंकॉक, थाईलैंड से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+        },
+      },
     ],
   },
   {
@@ -522,6 +732,12 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
 
 export const TOTAL_GLOBAL_COUNTRIES = GLOBAL_LOCATIONS_DATA.reduce(
   (sum, region) => sum + region.countries.length,
+  0
+);
+
+export const TOTAL_GLOBAL_CITIES = GLOBAL_LOCATIONS_DATA.reduce(
+  (sum, region) =>
+    sum + region.countries.reduce((cSum, country) => cSum + country.cities.length, 0),
   0
 );
 
