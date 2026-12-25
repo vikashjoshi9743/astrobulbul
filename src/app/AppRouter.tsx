@@ -11,6 +11,9 @@ import { HomePage } from '@/src/pages/HomePage';
 
 // Lazy-load secondary routes for faster initial Core Web Vitals (LCP / TBT)
 const AboutPage = lazy(() => import('@/src/pages/AboutPage').then((m) => ({ default: m.AboutPage })));
+const AdminFestivalsPage = lazy(() =>
+  import('@/src/pages/AdminFestivalsPage').then((m) => ({ default: m.AdminFestivalsPage }))
+);
 const BookingPage = lazy(() => import('@/src/pages/BookingPage').then((m) => ({ default: m.BookingPage })));
 const CityLandingPage = lazy(() =>
   import('@/src/pages/CityLandingPage').then((m) => ({ default: m.CityLandingPage }))
@@ -103,6 +106,13 @@ function RouteTracker() {
       return;
     }
 
+    // Never emit GA4 analytics events for private admin routes.
+    if (location.pathname.startsWith('/admin')) {
+      pendingNavRef.current = null;
+      lastPathnameRef.current = location.pathname;
+      return;
+    }
+
     const pagePath = location.pathname + location.search;
     const pageLocation = window.location.href;
 
@@ -133,51 +143,61 @@ export function AppRouter() {
   return (
     <BrowserRouter>
       <RouteTracker />
-      <MainLayout>
-        <Suspense fallback={<RouteFallback />}>
-          <Routes>
-            <Route path={ROUTES.home} element={<HomePage />} />
-            <Route path={ROUTES.about} element={<AboutPage />} />
-            <Route path={ROUTES.services} element={<ServicesPage />} />
-            <Route path={ROUTES.loveMatch} element={<LoveMatchPage />} />
-            <Route path={ROUTES.stories} element={<StoriesPage />} />
-            <Route path={ROUTES.guides} element={<GuidesPage />} />
-            <Route path={`${ROUTES.guides}/:slug`} element={<GuideDetailPage />} />
-            <Route path={ROUTES.privacyFaq} element={<PrivacyFaqPage />} />
-            <Route path={ROUTES.privacyPolicy} element={<PrivacyPolicyPage />} />
-            <Route path={ROUTES.terms} element={<TermsDisclaimerPage />} />
-            <Route path={ROUTES.booking} element={<BookingPage />} />
-            <Route path={ROUTES.contact} element={<ContactPage />} />
+      <Suspense fallback={<RouteFallback />}>
+        <Routes>
+          <Route path="/admin/festivals" element={<AdminFestivalsPage />} />
+          <Route
+            path="*"
+            element={
+              <MainLayout>
+                <Suspense fallback={<RouteFallback />}>
+                  <Routes>
+                    <Route path={ROUTES.home} element={<HomePage />} />
+                    <Route path={ROUTES.about} element={<AboutPage />} />
+                    <Route path={ROUTES.services} element={<ServicesPage />} />
+                    <Route path={ROUTES.loveMatch} element={<LoveMatchPage />} />
+                    <Route path={ROUTES.stories} element={<StoriesPage />} />
+                    <Route path={ROUTES.guides} element={<GuidesPage />} />
+                    <Route path={`${ROUTES.guides}/:slug`} element={<GuideDetailPage />} />
+                    <Route path={ROUTES.privacyFaq} element={<PrivacyFaqPage />} />
+                    <Route path={ROUTES.privacyPolicy} element={<PrivacyPolicyPage />} />
+                    <Route path={ROUTES.terms} element={<TermsDisclaimerPage />} />
+                    <Route path={ROUTES.booking} element={<BookingPage />} />
+                    <Route path={ROUTES.contact} element={<ContactPage />} />
 
-            {/* International SEO Country Landing Pages & Full Directory */}
-            <Route path={ROUTES.locations} element={<LocationsPage />} />
-            {COUNTRY_ROUTES.map((market) => (
-              <Route
-                key={market.slug}
-                path={market.path}
-                element={<CountryLandingPage countrySlug={market.slug} />}
-              />
-            ))}
+                    {/* International SEO Country Landing Pages & Full Directory */}
+                    <Route path={ROUTES.locations} element={<LocationsPage />} />
+                    {COUNTRY_ROUTES.map((market) => (
+                      <Route
+                        key={market.slug}
+                        path={market.path}
+                        element={<CountryLandingPage countrySlug={market.slug} />}
+                      />
+                    ))}
 
-            {/* Dedicated City-Wise Local SEO Landing Pages */}
-            {CITY_ROUTES.map((city) => (
-              <Route
-                key={city.slug}
-                path={city.path}
-                element={<CityLandingPage citySlug={city.slug} />}
-              />
-            ))}
+                    {/* Dedicated City-Wise Local SEO Landing Pages */}
+                    {CITY_ROUTES.map((city) => (
+                      <Route
+                        key={city.slug}
+                        path={city.path}
+                        element={<CityLandingPage citySlug={city.slug} />}
+                      />
+                    ))}
 
-            <Route path={ROUTES.universe} element={<UniversePage />} />
-            <Route path={ROUTES.navagraha} element={<NavagrahaPage />} />
-            <Route path={ROUTES.rashis} element={<RashisPage />} />
-            <Route path={ROUTES.nakshatra} element={<NakshatraPage />} />
-            <Route path={ROUTES.sanatan} element={<SanatanPage />} />
-            <Route path={ROUTES.panchang} element={<PanchangPage />} />
-            <Route path="*" element={<NotFoundPage />} />
-          </Routes>
-        </Suspense>
-      </MainLayout>
+                    <Route path={ROUTES.universe} element={<UniversePage />} />
+                    <Route path={ROUTES.navagraha} element={<NavagrahaPage />} />
+                    <Route path={ROUTES.rashis} element={<RashisPage />} />
+                    <Route path={ROUTES.nakshatra} element={<NakshatraPage />} />
+                    <Route path={ROUTES.sanatan} element={<SanatanPage />} />
+                    <Route path={ROUTES.panchang} element={<PanchangPage />} />
+                    <Route path="*" element={<NotFoundPage />} />
+                  </Routes>
+                </Suspense>
+              </MainLayout>
+            }
+          />
+        </Routes>
+      </Suspense>
     </BrowserRouter>
   );
 }

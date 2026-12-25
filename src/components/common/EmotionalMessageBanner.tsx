@@ -143,45 +143,64 @@ export function EmotionalMessageBanner({ variant }: EmotionalMessageBannerProps)
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="relative w-full max-w-full overflow-hidden rounded-[20px] border border-[#C89535]/30 bg-gradient-to-r from-[#FBF0EC] via-[#FCF7ED] to-[#F8EBD9] px-6 py-5 md:min-h-[116px] flex flex-col items-center justify-center text-center shadow-[0_12px_30px_-20px_rgba(154,110,28,0.35)]"
+          className="festival-offer-glow festival-offer-shimmer relative w-full max-w-full overflow-hidden rounded-[22px] border border-[#C89535]/60 bg-gradient-to-br from-[#FBF0E6] via-[#FFFDF8] to-[#F4E4CE] p-1.5 shadow-[0_16px_38px_-20px_rgba(35,25,54,0.3)]"
         >
-          {/* Left & Right Symmetrical Rangoli / Mandala Accents */}
-          <m.div
-            aria-hidden="true"
-            animate={prefersReduced ? undefined : { rotate: 360 }}
-            transition={{ duration: 42, repeat: Infinity, ease: 'linear' }}
-            className="pointer-events-none absolute -left-8 sm:-left-4 top-1/2 -translate-y-1/2 w-28 h-28 sm:w-32 sm:h-32 opacity-80"
-          >
-            <RangoliAccent className="w-full h-full" />
-          </m.div>
+          {/* Inner Antique Gold Hairline Frame */}
+          <div className="relative z-10 overflow-hidden rounded-[17px] border border-[#C89535]/35 bg-gradient-to-r from-[#FCF2EA]/80 via-[#FFFDF9]/90 to-[#F8EBD9]/80 px-6 py-6 sm:px-10 sm:py-7 md:min-h-[132px] flex flex-col items-center justify-center text-center">
+            {/* Left & Right Symmetrical Rotating Rangoli / Mandala Accents */}
+            <m.div
+              aria-hidden="true"
+              animate={prefersReduced ? undefined : { rotate: 360 }}
+              transition={{ duration: 42, repeat: Infinity, ease: 'linear' }}
+              className="pointer-events-none absolute -left-8 sm:-left-4 top-1/2 -translate-y-1/2 w-28 h-28 sm:w-36 sm:h-36 opacity-85"
+            >
+              <RangoliAccent className="w-full h-full" />
+            </m.div>
 
-          <m.div
-            aria-hidden="true"
-            animate={prefersReduced ? undefined : { rotate: -360 }}
-            transition={{ duration: 42, repeat: Infinity, ease: 'linear' }}
-            className="pointer-events-none absolute -right-8 sm:-right-4 top-1/2 -translate-y-1/2 w-28 h-28 sm:w-32 sm:h-32 opacity-80"
-          >
-            <RangoliAccent className="w-full h-full" />
-          </m.div>
+            <m.div
+              aria-hidden="true"
+              animate={prefersReduced ? undefined : { rotate: -360 }}
+              transition={{ duration: 42, repeat: Infinity, ease: 'linear' }}
+              className="pointer-events-none absolute -right-8 sm:-right-4 top-1/2 -translate-y-1/2 w-28 h-28 sm:w-36 sm:h-36 opacity-85"
+            >
+              <RangoliAccent className="w-full h-full" />
+            </m.div>
 
-          <p
-            className={`relative z-10 max-w-3xl text-[#231936] leading-[1.28] tracking-[-0.015em] ${
-              isHi
-                ? 'font-hindi text-[20px] sm:text-[24px] md:text-[26px] font-semibold'
-                : 'font-editorial italic text-[21px] sm:text-[25px] md:text-[28px] font-semibold'
-            }`}
-          >
-            {t(copy.title)}
-          </p>
-          <p
-            className={`relative z-10 mt-1.5 max-w-2xl text-[#5D4E57] leading-[1.45] ${
-              isHi
-                ? 'font-hindi text-[13px] sm:text-[15px] font-normal'
-                : 'text-[13px] sm:text-[15px] font-normal tracking-[0.005em]'
-            }`}
-          >
-            {t(copy.subtitle)}
-          </p>
+            {/* Top Decorative Gold Divider with Soft Blinking Gem */}
+            <div
+              aria-hidden="true"
+              className="relative z-10 mb-2.5 flex items-center justify-center gap-2.5"
+            >
+              <span className="h-px w-10 sm:w-14 bg-gradient-to-r from-transparent to-[#C89535]/75" />
+              <span className="festival-offer-dot h-2 w-2 rounded-full bg-[#B85A14]" />
+              <span className="h-px w-10 sm:w-14 bg-gradient-to-l from-transparent to-[#C89535]/75" />
+            </div>
+
+            <p
+              className={`emotional-headline-blink relative z-10 max-w-3xl text-[#231936] leading-[1.28] tracking-[-0.015em] ${
+                isHi
+                  ? 'font-hindi text-[20px] sm:text-[24px] md:text-[27px] font-bold'
+                  : 'font-editorial italic text-[21px] sm:text-[25px] md:text-[29px] font-bold'
+              }`}
+            >
+              {t(copy.title)}
+            </p>
+            <p
+              className={`relative z-10 mt-2 max-w-2xl text-[#504257] leading-[1.5] ${
+                isHi
+                  ? 'font-hindi text-[13px] sm:text-[15px] font-medium'
+                  : 'text-[13px] sm:text-[15px] font-medium tracking-[0.005em]'
+              }`}
+            >
+              {t(copy.subtitle)}
+            </p>
+
+            {/* Subtle Bottom Gold Flourish */}
+            <div
+              aria-hidden="true"
+              className="relative z-10 mt-3 h-px w-24 bg-gradient-to-r from-transparent via-[#C89535]/70 to-transparent"
+            />
+          </div>
         </m.div>
       </Container>
     </section>

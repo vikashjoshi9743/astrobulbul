@@ -17,6 +17,7 @@ import { Container } from '@/src/components/common/Container';
 import { EditorialBanner } from '@/src/components/common/EditorialBanner';
 import { EmotionalMessageBanner } from '@/src/components/common/EmotionalMessageBanner';
 import { FaqAccordionSection } from '@/src/components/common/FaqAccordionSection';
+import { FestivalOfferBanner } from '@/src/components/common/FestivalOfferBanner';
 import { SectionHeading } from '@/src/components/common/SectionHeading';
 import { WomenSafeSpaceSection } from '@/src/components/common/WomenSafeSpaceSection';
 import { useLanguage } from '@/src/contexts/LanguageContext';
@@ -237,6 +238,13 @@ export function AboutPage() {
           </div>
         </Container>
       </section>
+
+      <FestivalOfferBanner
+        placement="about"
+        variant="strip"
+        withContainer
+        sectionClassName="py-5 sm:py-6 bg-[#FCF7ED] border-b border-[#C89535]/20"
+      />
 
       {/* 3. Founder Story & Philosophy Letter */}
       <section className="py-9 sm:py-12 lg:py-20 bg-[#FCF7ED] border-b border-[#C89535]/25">
@@ -507,6 +515,14 @@ export function AboutPage() {
           </div>
         </Container>
       </section>
+
+      <FestivalOfferBanner
+        placement="about"
+        variant="banner"
+        withContainer
+        compact
+        sectionClassName="py-8 sm:py-10 bg-[#F7EFE1] border-t border-[#C89535]/20"
+      />
 
       {/* 6. Women Safe Space + Global Reach + Client Reviews + FAQs */}
       <WomenSafeSpaceSection />

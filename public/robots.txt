@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /api/
 
 # Replace with your final custom domain after connecting a custom domain
 Sitemap: https://astrobulbul.vercel.app/sitemap.xml

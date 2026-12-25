@@ -4,6 +4,7 @@ import { Button } from '@/src/components/common/Button';
 import { Container } from '@/src/components/common/Container';
 import { EditorialBanner } from '@/src/components/common/EditorialBanner';
 import { EmotionalMessageBanner } from '@/src/components/common/EmotionalMessageBanner';
+import { FestivalOfferBanner } from '@/src/components/common/FestivalOfferBanner';
 import { SectionHeading } from '@/src/components/common/SectionHeading';
 import { WomenSafeSpaceSection } from '@/src/components/common/WomenSafeSpaceSection';
 import { useLanguage } from '@/src/contexts/LanguageContext';
@@ -190,6 +191,13 @@ export function LoveMatchPage() {
       {/* 1. Reuse Interactive 36-Guna Name Harmony Preview */}
       <CompatibilityPreviewSection hideFullPageLink />
 
+      <FestivalOfferBanner
+        placement="loveMatch"
+        withContainer
+        compact
+        sectionClassName="py-7 sm:py-9 bg-[#FCF7ED] border-b border-[#C89535]/20"
+      />
+
       {/* 2. Birth-Date Moolank (Numerology) Love Harmony Check */}
       <section
         aria-labelledby="moolank-match-heading"
@@ -375,6 +383,13 @@ export function LoveMatchPage() {
         </Container>
       </section>
 
+      <FestivalOfferBanner
+        placement="loveMatch"
+        variant="strip"
+        withContainer
+        sectionClassName="py-5 sm:py-6 bg-[#F7EFE1] border-b border-[#C89535]/20"
+      />
+
       {/* 3. 6 Real Love & Relationship Scenarios Women Ask Most */}
       <section className="py-9 sm:py-12 lg:py-20 bg-[#FCF7ED] border-b border-[#C89535]/25">
         <Container className="space-y-10">
@@ -465,6 +480,13 @@ export function LoveMatchPage() {
           </div>
         </Container>
       </section>
+
+      <FestivalOfferBanner
+        placement="loveMatch"
+        variant="strip"
+        withContainer
+        sectionClassName="py-5 sm:py-6 bg-[#FCF7ED] border-b border-[#C89535]/20"
+      />
 
       <WomenSafeSpaceSection />
     </div>

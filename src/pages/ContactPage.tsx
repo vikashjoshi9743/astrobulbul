@@ -5,6 +5,7 @@ import { Button } from '@/src/components/common/Button';
 import { Container } from '@/src/components/common/Container';
 import { EditorialBanner } from '@/src/components/common/EditorialBanner';
 import { EmotionalMessageBanner } from '@/src/components/common/EmotionalMessageBanner';
+import { FestivalOfferBanner } from '@/src/components/common/FestivalOfferBanner';
 import { useLanguage } from '@/src/contexts/LanguageContext';
 import { ASTROLOGER_SERVICES } from '@/src/data/panchangServicesData';
 import { useDocumentTitle } from '@/src/hooks/useDocumentTitle';
@@ -175,7 +176,8 @@ export function ContactPage() {
       <EmotionalMessageBanner variant="contact" />
 
       <section className="py-8 sm:py-10 lg:py-20 bg-[#FCF7ED]">
-        <Container>
+        <Container className="space-y-6 sm:space-y-8">
+          <FestivalOfferBanner placement="contact" variant="strip" />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div className="lg:col-span-8 editorial-card rounded-2xl p-6 sm:p-8 lg:p-10">
               {submitted ? (
@@ -440,6 +442,8 @@ export function ContactPage() {
                   <span>{language === 'hi' ? 'WhatsApp चैट खोलें' : 'Chat on WhatsApp'}</span>
                 </a>
               </div>
+
+              <FestivalOfferBanner placement="contact" variant="tile" />
             </aside>
           </div>
         </Container>
