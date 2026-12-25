@@ -154,7 +154,7 @@ export function BookingPage() {
             height={600}
             decoding="async"
             fetchPriority="high"
-            className="block w-full h-auto aspect-[8/3] max-h-[540px] object-cover object-center select-none transition-transform duration-500 ease-out group-hover:scale-[1.01]"
+            className="block w-full h-auto aspect-[8/3] sm:h-[240px] md:h-[300px] lg:h-[360px] xl:h-[390px] sm:aspect-auto object-cover object-center select-none transition-transform duration-500 ease-out group-hover:scale-[1.01]"
           />
         </Link>
       </section>

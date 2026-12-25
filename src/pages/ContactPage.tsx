@@ -89,17 +89,17 @@ export function ContactPage() {
           className="group block relative w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#C89535]"
         >
           <img
-            src="/images/banner-sunrise.webp"
+            src="/images/banner-contact.webp"
             alt={
               language === 'hi'
-                ? 'एस्ट्रो बुलबुल जोशी — अपने दिन की शुरुआत अपने सितारों के मार्गदर्शन के साथ करें'
-                : 'Astro Bulbul Joshi — Start Each Day With Your Sky'
+                ? 'एस्ट्रो बुलबुल जोशी — वैदिक ज्योतिष एवं संबंध मार्गदर्शन'
+                : 'Astro Bulbul Joshi — Vedic Astrology and Relationship Guidance'
             }
             width={1600}
             height={600}
             decoding="async"
             fetchPriority="high"
-            className="block w-full h-auto aspect-[8/3] max-h-[540px] object-cover object-center select-none transition-transform duration-500 ease-out group-hover:scale-[1.01]"
+            className="block w-full h-auto aspect-[8/3] sm:h-[240px] md:h-[300px] lg:h-[360px] xl:h-[390px] sm:aspect-auto object-cover object-center select-none transition-transform duration-500 ease-out group-hover:scale-[1.01]"
           />
         </Link>
       </section>
