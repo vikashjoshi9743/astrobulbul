@@ -83,7 +83,7 @@ const MICRO_TRUST_ITEMS = [
   {
     icon: HeartHandshake,
     title: { en: 'Woman-to-Woman Only', hi: 'केवल महिला-से-महिला' },
-    desc: { en: 'Read personally by Bulbul Joshi', hi: 'स्वयं बुलबुल जोशी जी से संवाद' },
+    desc: { en: 'Read personally by Aaradhya', hi: 'स्वयं आराध्या जी से संवाद' },
   },
   {
     icon: PhoneCall,
@@ -107,8 +107,8 @@ export function SacredDarshanSection() {
 
   const loveWaUrl = buildWhatsAppUrl(
     language === 'hi'
-      ? 'नमस्ते बुलबुल जोशी जी, मुझे प्रेम विवाह / रिश्ते के विषय में एक गोपनीय बात करनी है।'
-      : 'Namaste Bulbul Joshi Ji, I would like a private consultation regarding love, relationship, or marriage.'
+      ? 'नमस्ते आराध्या जी, मुझे प्रेम विवाह / रिश्ते के विषय में एक गोपनीय बात करनी है।'
+      : 'Namaste Aaradhya Ji, I would like a private consultation regarding love, relationship, or marriage.'
   );
 
   return (
@@ -201,7 +201,7 @@ export function SacredDarshanSection() {
               <p className="text-sm text-[#EFE5D5] leading-[1.68] max-w-md">
                 {language === 'hi'
                   ? 'क्या परिवार नहीं मान रहा, या रिश्ते में अचानक दूरी आ गई है? बिना किसी डर के सही समय और सरल समाधान जानें।'
-                  : 'Whether parents are hesitating or silence has grown between you two, read the real Jupiter–Venus timing calmly with Bulbul Joshi.'}
+                  : 'Whether parents are hesitating or silence has grown between you two, read the real Jupiter–Venus timing calmly with Aaradhya.'}
               </p>
 
               <div className="pt-2 flex flex-wrap items-center gap-3">

@@ -103,8 +103,8 @@ export function LifeSolutionsSection() {
               exploreTo: `${ROUTES.services}?category=${category.id}`,
               exploreLabel: isHi ? 'सभी देखें' : 'Explore All',
               waMessage: isHi
-                ? `नमस्ते बुलबुल जोशी जी, मुझे "${t(category.title)}" से जुड़ा गोपनीय परामर्श लेना है।`
-                : `Namaste Bulbul Joshi Ji, I would like private guidance on ${category.title.en}.`,
+                ? `नमस्ते आराध्या जी, मुझे "${t(category.title)}" से जुड़ा गोपनीय परामर्श लेना है।`
+                : `Namaste Aaradhya Ji, I would like private guidance on ${category.title.en}.`,
             })),
             {
               id: 'vastu-home-energy',
@@ -143,8 +143,8 @@ export function LifeSolutionsSection() {
               exploreTo: ROUTES.booking,
               exploreLabel: isHi ? 'बुक करें' : 'Book Session',
               waMessage: isHi
-                ? 'नमस्ते बुलबुल जोशी जी, मुझे घर/फ़्लैट के लिए सरल वास्तु मार्गदर्शन चाहिए।'
-                : 'Namaste Bulbul Joshi Ji, I would like practical Vastu guidance for my home/flat.',
+                ? 'नमस्ते आराध्या जी, मुझे घर/फ़्लैट के लिए सरल वास्तु मार्गदर्शन चाहिए।'
+                : 'Namaste Aaradhya Ji, I would like practical Vastu guidance for my home/flat.',
             },
             {
               id: 'muhurta-panchang',
@@ -183,8 +183,8 @@ export function LifeSolutionsSection() {
               exploreTo: ROUTES.panchang,
               exploreLabel: isHi ? 'पंचांग देखें' : 'Open Panchang',
               waMessage: isHi
-                ? 'नमस्ते बुलबुल जोशी जी, मुझे किसी शुभ कार्य के लिए मुहूर्त पूछना है।'
-                : 'Namaste Bulbul Joshi Ji, I would like an auspicious Muhurta date consultation.',
+                ? 'नमस्ते आराध्या जी, मुझे किसी शुभ कार्य के लिए मुहूर्त पूछना है।'
+                : 'Namaste Aaradhya Ji, I would like an auspicious Muhurta date consultation.',
             },
           ].map((card, idx) => {
             const isMiddleFeatured = idx % 3 === 1;

@@ -35,12 +35,12 @@ export const CITY_LANDING_PAGES: readonly CitySeoData[] = [
     countryPath: ROUTES.india,
     timezone: 'IST (UTC+5:30)',
     seoTitle: {
-      en: 'Lady Astrologer in Haridwar — Women-Only | Bulbul Joshi',
-      hi: 'हरिद्वार में महिला ज्योतिषी — गोपनीय परामर्श | एस्ट्रो बुलबुल जोशी',
+      en: 'Lady Astrologer in Haridwar — Women-Only | Astro Aaradhya',
+      hi: 'हरिद्वार में महिला ज्योतिषी — गोपनीय परामर्श | एस्ट्रो आराध्या',
     },
     seoDescription: {
-      en: 'Private woman-to-woman Vedic astrology from Haridwar by Astro Bulbul Joshi. Love marriage, Kundli matching, career & family clarity—100% confidential.',
-      hi: 'हरिद्वार से एस्ट्रो बुलबुल जोशी द्वारा महिलाओं के लिए गोपनीय वैदिक ज्योतिष, प्रेम विवाह, कुंडली मिलान और करियर मार्गदर्शन।',
+      en: 'Private woman-to-woman Vedic astrology from Haridwar by Astro Aaradhya. Love marriage, Kundli matching, career & family clarity—100% confidential.',
+      hi: 'हरिद्वार से एस्ट्रो आराध्या द्वारा महिलाओं के लिए गोपनीय वैदिक ज्योतिष, प्रेम विवाह, कुंडली मिलान और करियर मार्गदर्शन।',
     },
     kicker: {
       en: 'HARIDWAR, UTTARAKHAND · WOMEN-ONLY SANCTUARY',
@@ -51,8 +51,8 @@ export const CITY_LANDING_PAGES: readonly CitySeoData[] = [
       hi: 'हरिद्वार में महिलाओं व युवतियों हेतु गोपनीय वैदिक ज्योतिष',
     },
     intro: {
-      en: 'Rooted in sacred Haridwar, Astro Bulbul Joshi offers calm, non-judgmental Parashari Jyotish, love marriage guidance, Kundli matching, Tarot, and practical Vastu—strictly woman-to-woman.',
-      hi: 'तीर्थ नगरी हरिद्वार से एस्ट्रो बुलबुल जोशी महिलाओं को प्रेम विवाह, गुण मिलान, करियर व जीवन स्पष्टता के लिए शांत और गोपनीय वैदिक मार्गदर्शन देती हैं।',
+      en: 'Rooted in sacred Haridwar, Astro Aaradhya offers calm, non-judgmental Parashari Jyotish, love marriage guidance, Kundli matching, Tarot, and practical Vastu—strictly woman-to-woman.',
+      hi: 'तीर्थ नगरी हरिद्वार से एस्ट्रो आराध्या महिलाओं को प्रेम विवाह, गुण मिलान, करियर व जीवन स्पष्टता के लिए शांत और गोपनीय वैदिक मार्गदर्शन देती हैं।',
     },
     localFocusTitle: {
       en: 'Haridwar’s Trusted Woman-to-Woman Guidance Space',
@@ -83,7 +83,7 @@ export const CITY_LANDING_PAGES: readonly CitySeoData[] = [
           hi: 'क्या हरिद्वार से होने वाले परामर्श पूरी तरह गोपनीय होते हैं?',
         },
         a: {
-          en: 'Yes. Every conversation is strictly private between you and Astro Bulbul Joshi—never shared with family or third parties.',
+          en: 'Yes. Every conversation is strictly private between you and Astro Aaradhya—never shared with family or third parties.',
           hi: 'हाँ। प्रत्येक बातचीत पूरी तरह गोपनीय और केवल महिला-से-महिला संवाद में रहती है।',
         },
       },
@@ -109,8 +109,8 @@ export const CITY_LANDING_PAGES: readonly CitySeoData[] = [
     countryPath: ROUTES.india,
     timezone: 'IST (UTC+5:30)',
     seoTitle: {
-      en: 'Lady Astrologer in Delhi NCR — Women Only | Bulbul Joshi',
-      hi: 'दिल्ली NCR में महिला ज्योतिषी — गोपनीय परामर्श | बुलबुल जोशी',
+      en: 'Lady Astrologer in Delhi NCR — Women Only | Astro Aaradhya',
+      hi: 'दिल्ली NCR में महिला ज्योतिषी — गोपनीय परामर्श | एस्ट्रो आराध्या',
     },
     seoDescription: {
       en: 'Confidential woman-to-woman Vedic astrology for Delhi, Noida & Gurugram women. Love marriage, breakup healing, Kundli match & career timing online.',
@@ -122,7 +122,7 @@ export const CITY_LANDING_PAGES: readonly CitySeoData[] = [
       hi: 'दिल्ली NCR की महिलाओं के लिए गोपनीय वैदिक ज्योतिष',
     },
     intro: {
-      en: 'Skip crowded chambers and awkward calls. Women across South Delhi, Noida, Gurugram, Faridabad, and Ghaziabad trust Astro Bulbul Joshi for calm, private relationship and career clarity.',
+      en: 'Skip crowded chambers and awkward calls. Women across South Delhi, Noida, Gurugram, Faridabad, and Ghaziabad trust Astro Aaradhya for calm, private relationship and career clarity.',
       hi: 'भीड़भाड़ और संकोच से दूर, दिल्ली, नोएडा, गुरुग्राम, फरीदाबाद और गाज़ियाबाद की महिलाएँ शांत व गोपनीय मार्गदर्शन के लिए ऑनलाइन जुड़ती हैं।',
     },
     localFocusTitle: {
@@ -180,8 +180,8 @@ export const CITY_LANDING_PAGES: readonly CitySeoData[] = [
     countryPath: ROUTES.india,
     timezone: 'IST (UTC+5:30)',
     seoTitle: {
-      en: 'Lady Astrologer in Mumbai — Women Only | Bulbul Joshi',
-      hi: 'मुंबई में महिला ज्योतिषी — गोपनीय परामर्श | बुलबुल जोशी',
+      en: 'Lady Astrologer in Mumbai — Women Only | Astro Aaradhya',
+      hi: 'मुंबई में महिला ज्योतिषी — गोपनीय परामर्श | एस्ट्रो आराध्या',
     },
     seoDescription: {
       en: 'Private woman-to-woman Vedic astrology for Mumbai, Navi Mumbai & Pune women. Love clarity, Kundli matching, Tarot & career timing online.',
@@ -193,7 +193,7 @@ export const CITY_LANDING_PAGES: readonly CitySeoData[] = [
       hi: 'मुंबई की महिलाओं के लिए गोपनीय वैदिक ज्योतिष',
     },
     intro: {
-      en: 'From Bandra and Andheri to Thane, Navi Mumbai, and Pune—speak privately with Astro Bulbul Joshi for grounded Vedic timing, Tarot clarity, and empathetic relationship guidance.',
+      en: 'From Bandra and Andheri to Thane, Navi Mumbai, and Pune—speak privately with Astro Aaradhya for grounded Vedic timing, Tarot clarity, and empathetic relationship guidance.',
       hi: 'बांद्रा व अंधेरी से लेकर ठाणे, नवी मुंबई और पुणे तक—शांत, सटीक और संवेदनशील वैदिक ज्योतिष व टैरो मार्गदर्शन।',
     },
     localFocusTitle: {
@@ -241,8 +241,8 @@ export const CITY_LANDING_PAGES: readonly CitySeoData[] = [
     countryPath: ROUTES.uk,
     timezone: 'GMT / BST',
     seoTitle: {
-      en: 'Indian Lady Astrologer in London UK | Bulbul Joshi',
-      hi: 'लंदन UK में भारतीय महिला ज्योतिषी | एस्ट्रो बुलबुल जोशी',
+      en: 'Indian Lady Astrologer in London UK | Astro Aaradhya',
+      hi: 'लंदन UK में भारतीय महिला ज्योतिषी | एस्ट्रो आराध्या',
     },
     seoDescription: {
       en: 'Private Vedic astrology for Indian & NRI women in London, Southall, Wembley & across the UK. Love marriage, Kundli matching & career clarity on WhatsApp.',
@@ -302,8 +302,8 @@ export const CITY_LANDING_PAGES: readonly CitySeoData[] = [
     countryPath: ROUTES.uae,
     timezone: 'GST (UTC+4)',
     seoTitle: {
-      en: 'Indian Lady Astrologer in Dubai UAE | Bulbul Joshi',
-      hi: 'दुबई UAE में भारतीय महिला ज्योतिषी | एस्ट्रो बुलबुल जोशी',
+      en: 'Indian Lady Astrologer in Dubai UAE | Astro Aaradhya',
+      hi: 'दुबई UAE में भारतीय महिला ज्योतिषी | एस्ट्रो आराध्या',
     },
     seoDescription: {
       en: 'Confidential woman-to-woman Vedic astrology for Indian & NRI women in Dubai, Sharjah & Abu Dhabi. Love, marriage, career & Vastu harmony online.',
@@ -363,8 +363,8 @@ export const CITY_LANDING_PAGES: readonly CitySeoData[] = [
     countryPath: ROUTES.canada,
     timezone: 'EST / EDT',
     seoTitle: {
-      en: 'Indian Lady Astrologer in Toronto & Brampton | Bulbul Joshi',
-      hi: 'टोरंटो व ब्रैम्पटन में महिला ज्योतिषी | एस्ट्रो बुलबुल जोशी',
+      en: 'Indian Lady Astrologer in Toronto & Brampton | Astro Aaradhya',
+      hi: 'टोरंटो व ब्रैम्पटन में महिला ज्योतिषी | एस्ट्रो आराध्या',
     },
     seoDescription: {
       en: 'Private woman-to-woman Vedic astrology for women in Toronto, Brampton, Mississauga & Surrey. Love marriage, PR/career timing & Kundli match online.',
@@ -424,8 +424,8 @@ export const CITY_LANDING_PAGES: readonly CitySeoData[] = [
     countryPath: ROUTES.australia,
     timezone: 'AEST / AEDT',
     seoTitle: {
-      en: 'Indian Lady Astrologer in Sydney & Melbourne | Bulbul Joshi',
-      hi: 'सिडनी व मेलबर्न में महिला ज्योतिषी | एस्ट्रो बुलबुल जोशी',
+      en: 'Indian Lady Astrologer in Sydney & Melbourne | Astro Aaradhya',
+      hi: 'सिडनी व मेलबर्न में महिला ज्योतिषी | एस्ट्रो आराध्या',
     },
     seoDescription: {
       en: 'Confidential Vedic astrology for Indian & NRI women in Sydney, Melbourne, Brisbane & Perth. Love clarity, Kundli match & career timing in AEST/AEDT.',
@@ -485,8 +485,8 @@ export const CITY_LANDING_PAGES: readonly CitySeoData[] = [
     countryPath: ROUTES.usa,
     timezone: 'EST / EDT',
     seoTitle: {
-      en: 'Indian Lady Astrologer in New York & NJ | Bulbul Joshi',
-      hi: 'न्यूयॉर्क व NJ में भारतीय महिला ज्योतिषी | एस्ट्रो बुलबुल जोशी',
+      en: 'Indian Lady Astrologer in New York & NJ | Astro Aaradhya',
+      hi: 'न्यूयॉर्क व NJ में भारतीय महिला ज्योतिषी | एस्ट्रो आराध्या',
     },
     seoDescription: {
       en: 'Private woman-to-woman Vedic astrology for women in New York, Edison NJ, Bay Area & USA. Love marriage, Kundli matching, Tarot & career timing online.',

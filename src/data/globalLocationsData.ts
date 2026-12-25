@@ -88,8 +88,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
         },
         dedicatedPath: ROUTES.india,
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from India for a private women-only astrology reading.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं भारत से गोपनीय महिला ज्योतिष परामर्श के लिए संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from India for a private women-only astrology reading.',
+          hi: 'नमस्ते आराध्या जी, मैं भारत से गोपनीय महिला ज्योतिष परामर्श के लिए संपर्क कर रही हूँ।',
         },
       },
     ],
@@ -134,8 +134,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
         },
         dedicatedPath: ROUTES.canada,
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am messaging from Canada for a private women-only reading.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं कनाडा से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am messaging from Canada for a private women-only reading.',
+          hi: 'नमस्ते आराध्या जी, मैं कनाडा से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
         },
       },
       {
@@ -171,8 +171,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
         },
         dedicatedPath: ROUTES.usa,
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from the USA for a private Vedic consultation.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं अमेरिका (USA) से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from the USA for a private Vedic consultation.',
+          hi: 'नमस्ते आराध्या जी, मैं अमेरिका (USA) से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
         },
       },
     ],
@@ -216,8 +216,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
         },
         dedicatedPath: ROUTES.uk,
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from the UK for a private consultation.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं UK से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from the UK for a private consultation.',
+          hi: 'नमस्ते आराध्या जी, मैं UK से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
         },
       },
       {
@@ -234,8 +234,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'जर्मनी में पढ़ाई या करियर बना रहीं भारतीय महिलाओं के लिए अंग्रेज़ी व हिन्दी में परामर्श।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am messaging from Germany for a private women-only astrology consultation.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं जर्मनी से गोपनीय महिला ज्योतिष परामर्श हेतु संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am messaging from Germany for a private women-only astrology consultation.',
+          hi: 'नमस्ते आराध्या जी, मैं जर्मनी से गोपनीय महिला ज्योतिष परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
       {
@@ -252,8 +252,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'आयरलैंड में पढ़ाई व करियर बना रहीं भारतीय महिलाओं के लिए गोपनीय अंग्रेज़ी व हिन्दी परामर्श।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Dublin, Ireland for a private women-only consultation.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं डबलिन, आयरलैंड से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Dublin, Ireland for a private women-only consultation.',
+          hi: 'नमस्ते आराध्या जी, मैं डबलिन, आयरलैंड से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
       {
@@ -270,8 +270,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'नीदरलैंड में रह रहीं भारतीय महिलाओं व परिवारों के लिए रिश्ते, विवाह व करियर मार्गदर्शन।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from the Netherlands for a private astrology reading.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं नीदरलैंड से गोपनीय ज्योतिष परामर्श हेतु संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from the Netherlands for a private astrology reading.',
+          hi: 'नमस्ते आराध्या जी, मैं नीदरलैंड से गोपनीय ज्योतिष परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
       {
@@ -288,8 +288,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'स्विट्ज़रलैंड के सहज समय में प्रेम, परिवार और जीवन निर्णयों हेतु गोपनीय मार्गदर्शन।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Zurich, Switzerland for a private reading.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं ज़्यूरिख, स्विट्ज़रलैंड से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Zurich, Switzerland for a private reading.',
+          hi: 'नमस्ते आराध्या जी, मैं ज़्यूरिख, स्विट्ज़रलैंड से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
       {
@@ -306,8 +306,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'फ़्रांस में रह रहीं महिलाओं हेतु कुंडली, मिलान और व्यक्तिगत स्पष्टता परामर्श।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Paris, France for a private consultation.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं पेरिस, फ़्रांस से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Paris, France for a private consultation.',
+          hi: 'नमस्ते आराध्या जी, मैं पेरिस, फ़्रांस से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
       {
@@ -324,8 +324,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'स्वीडन में रह रहीं भारतीय महिलाओं हेतु प्रेम, करियर और पारिवारिक संतुलन पर शांत सलाह।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Stockholm, Sweden for a private reading.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं स्टॉकहोम, स्वीडन से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Stockholm, Sweden for a private reading.',
+          hi: 'नमस्ते आराध्या जी, मैं स्टॉकहोम, स्वीडन से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
     ],
@@ -358,8 +358,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
         },
         dedicatedPath: ROUTES.uae,
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Dubai/UAE for a private consultation.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं दुबई/UAE से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Dubai/UAE for a private consultation.',
+          hi: 'नमस्ते आराध्या जी, मैं दुबई/UAE से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
       {
@@ -376,8 +376,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'दोहा में रह रहीं भारतीय महिलाओं व परिवारों के लिए आत्मीय और शांत मार्गदर्शन।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Doha, Qatar for a private astrology reading.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं दोहा, क़तर से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Doha, Qatar for a private astrology reading.',
+          hi: 'नमस्ते आराध्या जी, मैं दोहा, क़तर से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
         },
       },
       {
@@ -394,8 +394,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'विवाह मिलान, गृह शांति और पारिवारिक निर्णयों हेतु सरल हिन्दी व अंग्रेज़ी कॉल।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Muscat, Oman for a private consultation.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं मस्कट, ओमान से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Muscat, Oman for a private consultation.',
+          hi: 'नमस्ते आराध्या जी, मैं मस्कट, ओमान से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
       {
@@ -412,8 +412,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'कुवैत के समय अनुसार गोपनीय ऑडियो कॉल, चैट अथवा वॉइस नोट परामर्श।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Kuwait City for a private women-only consultation.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं कुवैत सिटी से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Kuwait City for a private women-only consultation.',
+          hi: 'नमस्ते आराध्या जी, मैं कुवैत सिटी से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
         },
       },
       {
@@ -430,8 +430,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'सऊदी अरब के समय अनुसार पूर्ण गोपनीय ऑडियो कॉल, चैट अथवा वॉइस नोट परामर्श।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Saudi Arabia for a private women-only consultation.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं सऊदी अरब से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Saudi Arabia for a private women-only consultation.',
+          hi: 'नमस्ते आराध्या जी, मैं सऊदी अरब से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
       {
@@ -448,8 +448,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'बहरीन में रह रहे भारतीय परिवारों हेतु विवाह मिलान, गृह शांति और करियर मार्गदर्शन।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Manama, Bahrain for a private consultation.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं मनामा, बहरीन से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Manama, Bahrain for a private consultation.',
+          hi: 'नमस्ते आराध्या जी, मैं मनामा, बहरीन से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
     ],
@@ -488,8 +488,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
         },
         dedicatedPath: ROUTES.australia,
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Australia for a private consultation.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं ऑस्ट्रेलिया से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Australia for a private consultation.',
+          hi: 'नमस्ते आराध्या जी, मैं ऑस्ट्रेलिया से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
         },
       },
       {
@@ -506,8 +506,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'ऑकलैंड व वेलिंगटन में रह रहीं भारतीय महिलाओं और परिवारों हेतु शांत मार्गदर्शन।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from New Zealand for a private women-only reading.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं न्यूज़ीलैंड से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from New Zealand for a private women-only reading.',
+          hi: 'नमस्ते आराध्या जी, मैं न्यूज़ीलैंड से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
         },
       },
     ],
@@ -539,8 +539,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'भारत से केवल १५ मिनट का अंतर—प्रेम विवाह, कुंडली मिलान व करियर हेतु सहज संवाद।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Nepal for a private Vedic astrology reading.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं नेपाल से गोपनीय वैदिक ज्योतिष परामर्श हेतु संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Nepal for a private Vedic astrology reading.',
+          hi: 'नमस्ते आराध्या जी, मैं नेपाल से गोपनीय वैदिक ज्योतिष परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
       {
@@ -563,8 +563,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'विवाह, पारिवारिक शांति व करियर स्पष्टता हेतु सम्मानजनक वैदिक मार्गदर्शन।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Mauritius for a private women-only consultation.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं मॉरीशस से गोपनीय महिला परामर्श के लिए संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Mauritius for a private women-only consultation.',
+          hi: 'नमस्ते आराध्या जी, मैं मॉरीशस से गोपनीय महिला परामर्श के लिए संपर्क कर रही हूँ।',
         },
       },
       {
@@ -581,8 +581,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'सिंगापुर की व्यस्त कामकाजी महिलाओं हेतु करियर, टैरो व रिश्ते से जुड़ा शांत परामर्श।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Singapore for a private astrology reading.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं सिंगापुर से गोपनीय ज्योतिष परामर्श हेतु संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Singapore for a private astrology reading.',
+          hi: 'नमस्ते आराध्या जी, मैं सिंगापुर से गोपनीय ज्योतिष परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
       {
@@ -599,8 +599,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'नवांश मिलान, प्रेम स्पष्टता और घर-व्यवसाय की ऊर्जा शुद्धि पर शांत सलाह।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Malaysia for a private women-only consultation.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं मलेशिया से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Malaysia for a private women-only consultation.',
+          hi: 'नमस्ते आराध्या जी, मैं मलेशिया से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
       {
@@ -617,8 +617,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'फ़िजी की महिलाओं व परिवारों के लिए पारंपरिक वैदिक सम्मान और आधुनिक गोपनीयता।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Fiji for a private Vedic astrology consultation.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं फ़िजी से गोपनीय वैदिक परामर्श के लिए संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Fiji for a private Vedic astrology consultation.',
+          hi: 'नमस्ते आराध्या जी, मैं फ़िजी से गोपनीय वैदिक परामर्श के लिए संपर्क कर रही हूँ।',
         },
       },
       {
@@ -635,8 +635,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'हांगकांग की महिलाओं हेतु करियर, विवाह मिलान व टैरो परामर्श।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Hong Kong for a private consultation.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं हांगकांग से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Hong Kong for a private consultation.',
+          hi: 'नमस्ते आराध्या जी, मैं हांगकांग से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
       {
@@ -653,8 +653,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'जापान में रह रहीं भारतीय महिलाओं के लिए शाम के सहज समय में वीडियो व वॉइस नोट परामर्श।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Tokyo, Japan for a private astrology reading.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं टोक्यो, जापान से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Tokyo, Japan for a private astrology reading.',
+          hi: 'नमस्ते आराध्या जी, मैं टोक्यो, जापान से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
       {
@@ -671,8 +671,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'बैंकॉक में रह रहे भारतीय परिवारों हेतु रिश्ते, व्यापार समय व गृह शांति परामर्श।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Bangkok, Thailand for a private reading.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं बैंकॉक, थाईलैंड से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Bangkok, Thailand for a private reading.',
+          hi: 'नमस्ते आराध्या जी, मैं बैंकॉक, थाईलैंड से गोपनीय परामर्श हेतु संपर्क कर रही हूँ।',
         },
       },
     ],
@@ -704,8 +704,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'विवाह सामंजस्य, गृह शांति, व्यापार वास्तु और वार्षिक मार्गदर्शन।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from South Africa for a private women-only consultation.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं दक्षिण अफ़्रीका से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from South Africa for a private women-only consultation.',
+          hi: 'नमस्ते आराध्या जी, मैं दक्षिण अफ़्रीका से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
         },
       },
       {
@@ -722,8 +722,8 @@ export const GLOBAL_LOCATIONS_DATA: readonly GlobalRegionSection[] = [
           hi: 'नैरोबी की महिलाओं हेतु कुंडली, मिलान व व्यापार समय पर विश्वसनीय मार्गदर्शन।',
         },
         whatsappPrompt: {
-          en: 'Namaste Bulbul Joshi Ji, I am reaching out from Nairobi, Kenya for a private astrology reading.',
-          hi: 'नमस्ते बुलबुल जोशी जी, मैं नैरोबी, केन्या से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
+          en: 'Namaste Aaradhya Ji, I am reaching out from Nairobi, Kenya for a private astrology reading.',
+          hi: 'नमस्ते आराध्या जी, मैं नैरोबी, केन्या से गोपनीय परामर्श के लिए संपर्क कर रही हूँ।',
         },
       },
     ],

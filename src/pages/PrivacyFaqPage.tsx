@@ -31,9 +31,9 @@ export function PrivacyFaqPage() {
   useDocumentTitle(
     language === 'hi'
       ? 'महिला सुरक्षा, गोपनीयता व सामान्य प्रश्न | DIVINE UNIVERSE'
-      : 'Women-Only Privacy Promise & FAQ | Astro Bulbul Joshi',
+      : 'Women-Only Privacy Promise & FAQ | Astro Aaradhya',
     language === 'hi'
-      ? 'जानें एस्ट्रो बुलबुल जोशी महिलाओं की चैट, फ़ोन नंबर व प्रेम कहानी कैसे सुरक्षित रखती हैं—गोपनीयता, समय क्षेत्र और सरल उपायों के सभी उत्तर।'
+      ? 'जानें एस्ट्रो आराध्या महिलाओं की चैट, फ़ोन नंबर व प्रेम कहानी कैसे सुरक्षित रखती हैं—गोपनीयता, समय क्षेत्र और सरल उपायों के सभी उत्तर।'
       : 'Read our 6-point confidentiality charter and answers to common questions on privacy, love marriage readings, global call windows & simple remedies.',
     { lang: language }
   );
@@ -85,7 +85,7 @@ export function PrivacyFaqPage() {
         imageAspect="fourThree"
         imageCaption={
           language === 'hi'
-            ? 'केवल एस्ट्रो बुलबुल जोशी द्वारा पाठन · डेटा अनुरोध पर हटाया जाता है'
+            ? 'केवल एस्ट्रो आराध्या द्वारा पाठन · डेटा अनुरोध पर हटाया जाता है'
             : 'Female-Led Only · Deleted Anytime on Request'
         }
         isHindi={language === 'hi'}
@@ -94,8 +94,8 @@ export function PrivacyFaqPage() {
             <a
               href={buildWhatsAppUrl(
                 language === 'hi'
-                  ? 'नमस्ते बुलबुल जोशी जी, मुझे गोपनीय महिला परामर्श के बारे में एक प्रश्न पूछना है।'
-                  : 'Namaste Bulbul Joshi Ji, I have a quick private question before booking a reading.'
+                  ? 'नमस्ते आराध्या जी, मुझे गोपनीय महिला परामर्श के बारे में एक प्रश्न पूछना है।'
+                  : 'Namaste Aaradhya Ji, I have a quick private question before booking a reading.'
               )}
               target="_blank"
               rel="noopener noreferrer"

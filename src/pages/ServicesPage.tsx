@@ -143,14 +143,14 @@ export function ServicesPage() {
     if (isHi) {
       return buildWhatsAppUrl(
         subTitle
-          ? `नमस्ते बुलबुल जोशी जी, मुझे "${categoryTitle} — ${subTitle}" पर गोपनीय परामर्श लेना है।`
-          : `नमस्ते बुलबुल जोशी जी, मुझे "${categoryTitle}" से जुड़ी सेवाओं के बारे में बात करनी है।`
+          ? `नमस्ते आराध्या जी, मुझे "${categoryTitle} — ${subTitle}" पर गोपनीय परामर्श लेना है।`
+          : `नमस्ते आराध्या जी, मुझे "${categoryTitle}" से जुड़ी सेवाओं के बारे में बात करनी है।`
       );
     }
     return buildWhatsAppUrl(
       subTitle
-        ? `Namaste Bulbul Joshi Ji, I would like private guidance on: ${categoryTitle} — ${subTitle}.`
-        : `Namaste Bulbul Joshi Ji, I would like to inquire about your ${categoryTitle} readings.`
+        ? `Namaste Aaradhya Ji, I would like private guidance on: ${categoryTitle} — ${subTitle}.`
+        : `Namaste Aaradhya Ji, I would like to inquire about your ${categoryTitle} readings.`
     );
   };
 
@@ -165,8 +165,8 @@ export function ServicesPage() {
         ]}
         kicker={
           isHi
-            ? 'एस्ट्रो बुलबुल जोशी · 7 श्रेणियाँ व 46 निजी परामर्श'
-            : 'ASTRO BULBUL JOSHI · 7 CATEGORIES & 46 READINGS'
+            ? 'एस्ट्रो आराध्या · 7 श्रेणियाँ व 46 निजी परामर्श'
+            : 'ASTRO AARADHYA · 7 CATEGORIES & 46 READINGS'
         }
         sanskrit={isHi ? 'प्रेम · विवाह · परिवार · करियर · आध्यात्मिक शांति' : undefined}
         title={
@@ -201,8 +201,8 @@ export function ServicesPage() {
             <a
               href={buildWhatsAppUrl(
                 isHi
-                  ? 'नमस्ते बुलबुल जोशी जी, मुझे आपकी ज्योतिष सेवाओं के बारे में मार्गदर्शन चाहिए।'
-                  : 'Namaste Bulbul Joshi Ji, I would like help choosing the right astrology reading.'
+                  ? 'नमस्ते आराध्या जी, मुझे आपकी ज्योतिष सेवाओं के बारे में मार्गदर्शन चाहिए।'
+                  : 'Namaste Aaradhya Ji, I would like help choosing the right astrology reading.'
               )}
               target="_blank"
               rel="noopener noreferrer"

@@ -14,7 +14,7 @@ const envSiteUrl =
 
 export const SITE_URL = (envSiteUrl || DEFAULT_SITE_URL).replace(/\/+$/, '');
 
-export const BRAND_NAME = 'ASTRO BULBUL JOSHI';
+export const BRAND_NAME = 'ASTRO AARADHYA';
 export const BRAND_TAGLINE = 'Vedic Astrology & Relationship Guidance';
 export const BRAND_SUPPORTING_LINE = 'Private Consultations for Women';
 

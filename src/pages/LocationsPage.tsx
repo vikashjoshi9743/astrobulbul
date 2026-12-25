@@ -40,8 +40,8 @@ export function LocationsPage() {
 
   useDocumentTitle(
     isHi
-      ? 'भारत व २८ देश — वैश्विक शहर निर्देशिका | एस्ट्रो बुलबुल जोशी'
-      : 'Global Cities & Countries Served | Astro Bulbul Joshi',
+      ? 'भारत व २८ देश — वैश्विक शहर निर्देशिका | एस्ट्रो आराध्या'
+      : 'Global Cities & Countries Served | Astro Aaradhya',
     isHi
       ? 'भारत, कनाडा, USA, UK, जर्मनी, UAE, क़तर, ओमान, कुवैत, ऑस्ट्रेलिया, न्यूज़ीलैंड, नेपाल, मॉरीशस, सिंगापुर, मलेशिया, फ़िजी, दक्षिण अफ़्रीका व केन्या के शहर।'
       : 'Women-only Vedic astrology cities across India, Canada, USA, UK, Germany, UAE, Qatar, Oman, Kuwait, Australia, NZ, Nepal, Mauritius, Singapore & more.',
@@ -145,7 +145,7 @@ export function LocationsPage() {
           <div className="flex flex-wrap items-center gap-3">
             <a
               href={buildWhatsAppUrl(
-                'Namaste Bulbul Joshi Ji, I found my city on your Global Locations page and would like a private consultation.'
+                'Namaste Aaradhya Ji, I found my city on your Global Locations page and would like a private consultation.'
               )}
               target="_blank"
               rel="noopener noreferrer"

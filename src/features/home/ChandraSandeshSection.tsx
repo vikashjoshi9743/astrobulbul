@@ -119,15 +119,15 @@ export function ChandraSandeshSection() {
   const waHref = drawnCard
     ? isHi
       ? buildWhatsAppUrl(
-          `नमस्ते बुलबुल जोशी जी, मैंने "${t(currentMood.label)}" के लिए आज का फ़्री मार्गदर्शन कार्ड "${t(drawnCard.title)}" निकाला। मेरा सवाल है: ${selectedFollowUp.hi}`
+          `नमस्ते आराध्या जी, मैंने "${t(currentMood.label)}" के लिए आज का फ़्री मार्गदर्शन कार्ड "${t(drawnCard.title)}" निकाला। मेरा सवाल है: ${selectedFollowUp.hi}`
         )
       : buildWhatsAppUrl(
-          `Namaste Bulbul Joshi Ji, I pulled today's Free Guidance Card "${drawnCard.title.en}" under "${currentMood.label.en}". My question: ${selectedFollowUp.en}`
+          `Namaste Aaradhya Ji, I pulled today's Free Guidance Card "${drawnCard.title.en}" under "${currentMood.label.en}". My question: ${selectedFollowUp.en}`
         )
     : buildWhatsAppUrl(
         isHi
-          ? `नमस्ते बुलबुल जोशी जी, मुझे "${t(currentMood.label)}" पर व्यक्तिगत मार्गदर्शन चाहिए।`
-          : `Namaste Bulbul Joshi Ji, I would love personal guidance regarding "${currentMood.label.en}".`
+          ? `नमस्ते आराध्या जी, मुझे "${t(currentMood.label)}" पर व्यक्तिगत मार्गदर्शन चाहिए।`
+          : `Namaste Aaradhya Ji, I would love personal guidance regarding "${currentMood.label.en}".`
       );
 
   return (
@@ -154,7 +154,7 @@ export function ChandraSandeshSection() {
               subtitle={
                 isHi
                   ? 'कोई लॉगिन या ईमेल नहीं—अपनी समस्या का विषय चुनें, 3 में से कोई 1 कार्ड खोलें और तुरंत आज का संदेश व अगला कदम जानें।'
-                  : 'Pick your topic below and tap one card to read today’s calming message—plus your next step to ask Bulbul Joshi directly.'
+                  : 'Pick your topic below and tap one card to read today’s calming message—plus your next step to ask Aaradhya directly.'
               }
             />
           </div>
@@ -326,8 +326,8 @@ export function ChandraSandeshSection() {
                     }`}
                   >
                     {isHi
-                      ? 'चरण 3: अब बुलबुल जोशी जी से अपना अगला सवाल चुनें'
-                      : 'Step 3 · Choose what you want to ask Bulbul Joshi next'}
+                      ? 'चरण 3: अब आराध्या जी से अपना अगला सवाल चुनें'
+                      : 'Step 3 · Choose what you want to ask Aaradhya next'}
                   </p>
                   <div className="flex flex-wrap gap-2">
                     {FOLLOW_UP_CHIPS.map((chip) => {

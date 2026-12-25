@@ -182,7 +182,7 @@ function getLocalComfortLabels(
 }
 
 /**
- * Converts Bulbul Joshi's real IST consultation windows into the user's selected IANA timezone
+ * Converts Aaradhya's real IST consultation windows into the user's selected IANA timezone
  * with accurate Daylight Saving Time (DST) handling for the chosen booking date.
  */
 export function getConvertedWindows(dateStr: string, targetTimeZone: string): ConvertedWindow[] {

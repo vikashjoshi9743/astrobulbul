@@ -65,11 +65,11 @@ export function LoveMatchPage() {
 
   useDocumentTitle(
     language === 'hi'
-      ? 'गुण मिलान, प्रेम सामंजस्य व मूलांक जांच — एस्ट्रो बुलबुल जोशी'
-      : 'Love Match, 36-Guna & Moolank Check — Astro Bulbul Joshi',
+      ? 'गुण मिलान, प्रेम सामंजस्य व मूलांक जांच — एस्ट्रो आराध्या'
+      : 'Love Match, 36-Guna & Moolank Check — Astro Aaradhya',
     language === 'hi'
       ? 'भय-मुक्त वैदिक गुण मिलान और मूलांक प्रेम सामंजस्य जांचें। जानें क्यों सिर्फ मांगलिक लेबल अच्छे रिश्ते को नहीं रोकता।'
-      : 'Check love compatibility with Moolank & calm 36-Guna guidance by Astro Bulbul Joshi. Honest Navamsha matching so Manglik labels never stall true love.',
+      : 'Check love compatibility with Moolank & calm 36-Guna guidance by Astro Aaradhya. Honest Navamsha matching so Manglik labels never stall true love.',
     { lang: language }
   );
 
@@ -93,8 +93,8 @@ export function LoveMatchPage() {
 
   const waMoolankUrl = buildWhatsAppUrl(
     pairResult
-      ? `Namaste Bulbul Joshi Ji, I checked Moolank Love Harmony (My DOB: ${dobA} [Moolank ${pairResult.a}], Partner DOB: ${dobB} [Moolank ${pairResult.b}]). Can I book a private love compatibility reading?`
-      : 'Namaste Bulbul Joshi Ji, I would like a private love compatibility & relationship clarity reading.'
+      ? `Namaste Aaradhya Ji, I checked Moolank Love Harmony (My DOB: ${dobA} [Moolank ${pairResult.a}], Partner DOB: ${dobB} [Moolank ${pairResult.b}]). Can I book a private love compatibility reading?`
+      : 'Namaste Aaradhya Ji, I would like a private love compatibility & relationship clarity reading.'
   );
 
   return (
@@ -103,8 +103,8 @@ export function LoveMatchPage() {
       <section
         aria-label={
           language === 'hi'
-            ? 'एस्ट्रो बुलबुल जोशी — प्रेम मिलान बैनर'
-            : 'Astro Bulbul Joshi — Love Match Banner'
+            ? 'एस्ट्रो आराध्या — प्रेम मिलान बैनर'
+            : 'Astro Aaradhya — Love Match Banner'
         }
         className="relative w-full overflow-hidden border-b border-[#C89535]/25 bg-gradient-to-r from-[#FBF4E4] via-[#F2E9F7] to-[#EDE0C9]"
       >
@@ -121,17 +121,17 @@ export function LoveMatchPage() {
           className="group block relative w-full cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#C89535]"
         >
           <img
-            src="/images/banner-lovematch.webp"
+            src="/images/banner-lovematch-aaradhya.webp"
             alt={
               language === 'hi'
-                ? 'एस्ट्रो बुलबुल जोशी — लव मैच और वैदिक प्रेम सामंजस्य'
-                : 'Astro Bulbul Joshi — Love Match: Find Your Perfect Partner with Astrology'
+                ? 'एस्ट्रो आराध्या — लव मैच और वैदिक प्रेम सामंजस्य'
+                : 'Astro Aaradhya — Love Match: Find Your Perfect Partner with Astrology'
             }
             width={1600}
             height={600}
             decoding="async"
             fetchPriority="high"
-            className="block w-full h-auto aspect-[8/3] sm:h-[240px] md:h-[300px] lg:h-[360px] xl:h-[390px] sm:aspect-auto object-cover object-center select-none transition-transform duration-500 ease-out group-hover:scale-[1.01]"
+            className="block w-full h-auto aspect-[8/3] select-none transition-transform duration-500 ease-out group-hover:scale-[1.01]"
           />
         </button>
       </section>
@@ -175,7 +175,7 @@ export function LoveMatchPage() {
               className="inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-3 rounded-full bg-[#1B6B46] text-[#FCF7ED] hover:bg-[#155739] text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
             >
               <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
-              <span>{language === 'hi' ? 'WhatsApp पर मिलान पूछें' : 'Ask Bulbul Joshi on WhatsApp'}</span>
+              <span>{language === 'hi' ? 'WhatsApp पर मिलान पूछें' : 'Ask Aaradhya on WhatsApp'}</span>
             </a>
             <Button to={`${ROUTES.booking}?service=love-marriage`} variant="secondary" size="lg">
               <Calendar className="w-4 h-4 shrink-0" aria-hidden="true" />
@@ -296,7 +296,7 @@ export function LoveMatchPage() {
                       >
                         <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
                         <span>
-                          {language === 'hi' ? 'WhatsApp पर गहराई से पूछें' : 'Ask Bulbul Joshi About This Match'}
+                          {language === 'hi' ? 'WhatsApp पर गहराई से पूछें' : 'Ask Aaradhya About This Match'}
                         </span>
                       </a>
                       <button
@@ -388,7 +388,7 @@ export function LoveMatchPage() {
             }
             subtitle={
               language === 'hi'
-                ? 'अपनी वर्तमान परिस्थिति चुनें और सीधे एस्ट्रो बुलबुल जोशी से शांत, गोपनीय मार्गदर्शन पाएँ।'
+                ? 'अपनी वर्तमान परिस्थिति चुनें और सीधे एस्ट्रो आराध्या से शांत, गोपनीय मार्गदर्शन पाएँ।'
                 : 'Choose the relationship situation that feels closest to yours to book a private session or message on WhatsApp.'
             }
           />
@@ -449,7 +449,7 @@ export function LoveMatchPage() {
                   </Button>
                   <a
                     href={buildWhatsAppUrl(
-                      `Namaste Bulbul Joshi Ji, I need private guidance about: ${item.title.en}`
+                      `Namaste Aaradhya Ji, I need private guidance about: ${item.title.en}`
                     )}
                     target="_blank"
                     rel="noopener noreferrer"

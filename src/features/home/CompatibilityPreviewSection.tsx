@@ -90,8 +90,8 @@ export function CompatibilityPreviewSection({
 
   const whatsappMatchUrl = buildWhatsAppUrl(
     result
-      ? `Namaste Bulbul Joshi Ji, I checked the quick compatibility preview for ${result.nameA} & ${result.nameB} (Preview: ${result.gunaScore}/36). I would like a real birth-chart Kundli matching.`
-      : 'Namaste Bulbul Joshi Ji, I would like a real 36-Guna Kundli matching session.'
+      ? `Namaste Aaradhya Ji, I checked the quick compatibility preview for ${result.nameA} & ${result.nameB} (Preview: ${result.gunaScore}/36). I would like a real birth-chart Kundli matching.`
+      : 'Namaste Aaradhya Ji, I would like a real 36-Guna Kundli matching session.'
   );
 
   return (
@@ -126,7 +126,7 @@ export function CompatibilityPreviewSection({
               <p className="text-sm text-[#433A4B] leading-[1.68]">
                 {language === 'hi'
                   ? 'यह केवल त्वरित पूर्वावलोकन है। वास्तविक ३६ गुण अष्टकूट व नवांश मिलान के लिए दोनों की सही जन्म तिथि, समय व स्थान आवश्यक होता है।'
-                  : 'Enter both names for an instant preview score. For real 36-Guna Ashtakoota & Navamsha matching, exact birth details are studied personally by Bulbul Joshi.'}
+                  : 'Enter both names for an instant preview score. For real 36-Guna Ashtakoota & Navamsha matching, exact birth details are studied personally by Aaradhya.'}
               </p>
               {!hideFullPageLink && (
                 <Link

@@ -98,8 +98,8 @@ export function Navbar() {
 
   const whatsappHref = buildWhatsAppUrl(
     isHi
-      ? 'नमस्ते बुलबुल जोशी जी, मुझे ज्योतिष परामर्श / बुकिंग की जानकारी चाहिए।'
-      : 'Namaste Bulbul Joshi Ji, I would like an astrology consultation.'
+      ? 'नमस्ते आराध्या जी, मुझे ज्योतिष परामर्श / बुकिंग की जानकारी चाहिए।'
+      : 'Namaste Aaradhya Ji, I would like an astrology consultation.'
   );
 
   return (
@@ -547,8 +547,8 @@ export function Navbar() {
                 <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
                 <span>
                   {isHi
-                    ? 'WhatsApp पर बुलबुल जोशी से जुड़ें'
-                    : 'Chat With Bulbul Joshi on WhatsApp'}
+                    ? 'WhatsApp पर आराध्या से जुड़ें'
+                    : 'Chat With Aaradhya on WhatsApp'}
                 </span>
               </a>
             </div>

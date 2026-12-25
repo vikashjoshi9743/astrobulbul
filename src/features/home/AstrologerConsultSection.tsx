@@ -43,13 +43,13 @@ export function AstrologerConsultSection() {
                 sanskritLabel="व्यक्तिगत परामर्श · प्रेम विवाह · टैरो एवं कुण्डली"
                 kicker={
                   language === 'hi'
-                    ? 'एस्ट्रो बुलबुल जोशी · व्यक्तिगत परामर्श'
+                    ? 'एस्ट्रो आराध्या · व्यक्तिगत परामर्श'
                     : 'Private Astrology Consultations'
                 }
                 title={
                   language === 'hi'
                     ? 'प्रेम विवाह, करियर, वास्तु एवं जीवन समाधान हेतु बात करें'
-                    : 'Speak With Bulbul Joshi for Love, Career & Life Clarity'
+                    : 'Speak With Aaradhya for Love, Career & Life Clarity'
                 }
                 subtitle={
                   language === 'hi'
@@ -106,8 +106,8 @@ export function AstrologerConsultSection() {
               </h3>
               <p className="text-sm sm:text-base text-[#433A4B] leading-[1.68]">
                 {language === 'hi'
-                  ? 'नीचे दी गई किसी भी सेवा कार्ड पर क्लिक करें और तुरंत अपने प्रश्न व जन्म विवरण के साथ बुलबुल जोशी जी से बात बुक करें।'
-                  : 'Select any reading below to schedule a confidential 1-on-1 session with Astro Bulbul Joshi grounded in classical Parashari Jyotish and intuition.'}
+                  ? 'नीचे दी गई किसी भी सेवा कार्ड पर क्लिक करें और तुरंत अपने प्रश्न व जन्म विवरण के साथ आराध्या जी से बात बुक करें।'
+                  : 'Select any reading below to schedule a confidential 1-on-1 session with Astro Aaradhya grounded in classical Parashari Jyotish and intuition.'}
               </p>
             </div>
           </MotionReveal>

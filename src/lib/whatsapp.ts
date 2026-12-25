@@ -4,8 +4,8 @@
  * (avoids window.open inside iframe containers).
  */
 export const ASTROLOGER_NAME = {
-  en: 'Astro Bulbul Joshi',
-  hi: 'एस्ट्रो बुलबुल जोशी',
+  en: 'Astro Aaradhya',
+  hi: 'एस्ट्रो आराध्या',
 };
 
 export const WHATSAPP_DISPLAY_PHONE = '+91 79868 77465';
@@ -19,7 +19,7 @@ export const SERVICE_REGION = {
 
 export function buildWhatsAppUrl(customMessage?: string): string {
   const defaultMsg =
-    'Namaste Bulbul Joshi Ji, I would like a personal Vedic Astrology consultation from Divine Universe.';
+    'Namaste Aaradhya Ji, I would like a personal Vedic Astrology consultation from Divine Universe.';
   const text = encodeURIComponent(customMessage?.trim() || defaultMsg);
   return `https://wa.me/${WHATSAPP_RAW_NUMBER}?text=${text}`;
 }

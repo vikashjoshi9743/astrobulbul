@@ -99,7 +99,7 @@ export function GuideDetailPage() {
         imageSrc={guide.image}
         imageAlt={t(guide.imageAlt)}
         imageAspect="fourThree"
-        imageCaption={isHi ? 'एस्ट्रो बुलबुल जोशी · शांत वैदिक दृष्टिकोण' : 'Astro Bulbul Joshi · Calm Vedic Perspective'}
+        imageCaption={isHi ? 'एस्ट्रो आराध्या · शांत वैदिक दृष्टिकोण' : 'Astro Aaradhya · Calm Vedic Perspective'}
         isHindi={isHi}
       />
 
@@ -151,7 +151,7 @@ export function GuideDetailPage() {
                 <span>{isHi ? 'बुक करें' : 'Book Slot'}</span>
               </Button>
               <a
-                href={buildWhatsAppUrl(`Namaste Bulbul Joshi Ji, I just read "${guide.title.en}" and have a private question.`)}
+                href={buildWhatsAppUrl(`Namaste Aaradhya Ji, I just read "${guide.title.en}" and have a private question.`)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-1.5 min-h-[40px] px-4 py-2 rounded-full bg-[#1B6B46] text-[#FCF7ED] hover:bg-[#155739] text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap"

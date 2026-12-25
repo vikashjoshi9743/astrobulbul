@@ -19,8 +19,8 @@ const POLICY_SECTIONS = [
       hi: '1. परिचय एवं दायरा',
     },
     body: {
-      en: 'DIVINE UNIVERSE, led by Astro Bulbul Joshi, provides private woman-to-woman Vedic astrology, Kundli analysis, Tarot guidance, numerology, and Vastu consultation services online for women in India and worldwide. This Privacy Policy explains how personal details shared through our website, forms, or WhatsApp are collected, protected, and deleted.',
-      hi: 'DIVINE UNIVERSE (ज्योतिषाचार्य एस्ट्रो बुलबुल जोशी) भारत एवं विश्वभर की महिलाओं के लिए निजी वैदिक ज्योतिष, कुंडली विश्लेषण, टैरो, अंकज्योतिष व वास्तु परामर्श प्रदान करता है। यह गोपनीयता नीति बताती है कि आपकी जानकारी कैसे सुरक्षित रखी जाती है।',
+      en: 'DIVINE UNIVERSE, led by Astro Aaradhya, provides private woman-to-woman Vedic astrology, Kundli analysis, Tarot guidance, numerology, and Vastu consultation services online for women in India and worldwide. This Privacy Policy explains how personal details shared through our website, forms, or WhatsApp are collected, protected, and deleted.',
+      hi: 'DIVINE UNIVERSE (ज्योतिषाचार्य एस्ट्रो आराध्या) भारत एवं विश्वभर की महिलाओं के लिए निजी वैदिक ज्योतिष, कुंडली विश्लेषण, टैरो, अंकज्योतिष व वास्तु परामर्श प्रदान करता है। यह गोपनीयता नीति बताती है कि आपकी जानकारी कैसे सुरक्षित रखी जाती है।',
     },
   },
   {
@@ -63,8 +63,8 @@ const POLICY_SECTIONS = [
       hi: '5. WhatsApp एवं बाहरी लिंक',
     },
     body: {
-      en: 'Clicking a WhatsApp button opens a standard wa.me link governed by WhatsApp’s own privacy and encryption policies. Messages sent to Astro Bulbul Joshi are handled confidentially by our female-led consultation desk only.',
-      hi: 'WhatsApp बटन पर क्लिक करने पर आप WhatsApp की अपनी गोपनीयता व एन्क्रिप्शन नीति के अंतर्गत संवाद करती हैं। एस्ट्रो बुलबुल जोशी को भेजे गए सभी संदेश केवल हमारी महिला परामर्श डेस्क द्वारा गोपनीय रखे जाते हैं।',
+      en: 'Clicking a WhatsApp button opens a standard wa.me link governed by WhatsApp’s own privacy and encryption policies. Messages sent to Astro Aaradhya are handled confidentially by our female-led consultation desk only.',
+      hi: 'WhatsApp बटन पर क्लिक करने पर आप WhatsApp की अपनी गोपनीयता व एन्क्रिप्शन नीति के अंतर्गत संवाद करती हैं। एस्ट्रो आराध्या को भेजे गए सभी संदेश केवल हमारी महिला परामर्श डेस्क द्वारा गोपनीय रखे जाते हैं।',
     },
   },
   {
@@ -96,11 +96,11 @@ export function PrivacyPolicyPage() {
 
   useDocumentTitle(
     language === 'hi'
-      ? 'गोपनीयता नीति | DIVINE UNIVERSE — एस्ट्रो बुलबुल जोशी'
-      : 'Privacy Policy | DIVINE UNIVERSE — Astro Bulbul Joshi',
+      ? 'गोपनीयता नीति | DIVINE UNIVERSE — एस्ट्रो आराध्या'
+      : 'Privacy Policy | DIVINE UNIVERSE — Astro Aaradhya',
     language === 'hi'
       ? 'DIVINE UNIVERSE की औपचारिक गोपनीयता नीति: डेटा सुरक्षा, कुकीज़, WhatsApp गोपनीयता और डेटा हटाने के आपके अधिकार।'
-      : 'Official Privacy Policy for DIVINE UNIVERSE by Astro Bulbul Joshi. Learn how personal details, cookies, WhatsApp chats, and deletion requests are protected.',
+      : 'Official Privacy Policy for DIVINE UNIVERSE by Astro Aaradhya. Learn how personal details, cookies, WhatsApp chats, and deletion requests are protected.',
     { lang: language }
   );
 
@@ -140,8 +140,8 @@ export function PrivacyPolicyPage() {
             <ShieldCheck className="w-5 h-5 text-[#1B6B46] shrink-0 mt-0.5" aria-hidden="true" />
             <p className="text-xs sm:text-sm text-[#231936] leading-[1.68]">
               {language === 'hi'
-                ? 'सरल शब्दों में: आपकी जानकारी केवल एस्ट्रो बुलबुल जोशी द्वारा आपके परामर्श हेतु पढ़ी जाती है। कोई स्पैम कॉल नहीं, कोई डेटा बिक्री नहीं, और अनुरोध पर आपका सारा रिकॉर्ड तुरंत हटा दिया जाता है।'
-                : 'In plain words: only Astro Bulbul Joshi reads your consultation request. Zero spam, zero data selling, zero sharing with family or advertisers, and complete deletion whenever you ask.'}
+                ? 'सरल शब्दों में: आपकी जानकारी केवल एस्ट्रो आराध्या द्वारा आपके परामर्श हेतु पढ़ी जाती है। कोई स्पैम कॉल नहीं, कोई डेटा बिक्री नहीं, और अनुरोध पर आपका सारा रिकॉर्ड तुरंत हटा दिया जाता है।'
+                : 'In plain words: only Astro Aaradhya reads your consultation request. Zero spam, zero data selling, zero sharing with family or advertisers, and complete deletion whenever you ask.'}
             </p>
           </div>
 

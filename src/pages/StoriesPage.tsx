@@ -105,22 +105,59 @@ export function StoriesPage() {
 
   useDocumentTitle(
     isHi
-      ? 'महिलाओं का विश्वास व अनुभव | भारत व विदेश — एस्ट्रो बुलबुल जोशी'
-      : 'Women’s Trust & Consultation Experience | Astro Bulbul Joshi',
+      ? 'महिलाओं का विश्वास व अनुभव | भारत व विदेश — एस्ट्रो आराध्या'
+      : 'Women’s Trust & Consultation Experience | Astro Aaradhya',
     isHi
-      ? `भारत व ${TOTAL_GLOBAL_COUNTRIES} देशों के ${TOTAL_GLOBAL_CITIES} शहरों की ४,८००+ महिलाएँ एस्ट्रो बुलबुल जोशी के शांत व गोपनीय वैदिक मार्गदर्शन पर भरोसा करती हैं।`
+      ? `भारत व ${TOTAL_GLOBAL_COUNTRIES} देशों के ${TOTAL_GLOBAL_CITIES} शहरों की ४,८००+ महिलाएँ एस्ट्रो आराध्या के शांत व गोपनीय वैदिक मार्गदर्शन पर भरोसा करती हैं।`
       : `Trusted by 4,800+ women & girls across India and ${TOTAL_GLOBAL_COUNTRIES} countries (${TOTAL_GLOBAL_CITIES} cities) for private, fear-free Vedic astrology guidance.`,
     { lang: language }
   );
 
   const shareExperienceUrl = buildWhatsAppUrl(
     isHi
-      ? 'नमस्ते बुलबुल जोशी जी, मैं अपना वास्तविक परामर्श अनुभव साझा करना चाहती हूँ।'
-      : 'Namaste Bulbul Joshi Ji, I would like to share my genuine consultation experience with you.'
+      ? 'नमस्ते आराध्या जी, मैं अपना वास्तविक परामर्श अनुभव साझा करना चाहती हूँ।'
+      : 'Namaste Aaradhya Ji, I would like to share my genuine consultation experience with you.'
   );
 
   return (
     <div className="bg-[#FCF7ED]">
+      {/* 0. Full-Width Uncropped Top Brand Banner */}
+      <section
+        aria-label={
+          isHi
+            ? 'एस्ट्रो आराध्या — वास्तविक अनुभव और सार्थक यात्राएँ बैनर'
+            : 'Astro Aaradhya — Real Stories, Meaningful Journeys Banner'
+        }
+        className="relative w-full overflow-hidden border-b border-[#C89535]/25 bg-gradient-to-r from-[#FBF4E4] via-[#F2E9F7] to-[#EDE0C9]"
+      >
+        <button
+          type="button"
+          onClick={() => {
+            document.getElementById('stories-section')?.scrollIntoView({ behavior: 'smooth' });
+          }}
+          aria-label={
+            isHi
+              ? 'अनुभव व मार्गदर्शन कहानियाँ देखें'
+              : 'Explore Stories — Jump to Guidance Experiences'
+          }
+          className="group block relative w-full cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#C89535]"
+        >
+          <img
+            src="/images/banner-stories-aaradhya.webp"
+            alt={
+              isHi
+                ? 'एस्ट्रो आराध्या — वास्तविक अनुभव, प्रेरणा और जीवन की सार्थक यात्राएँ'
+                : 'Astro Aaradhya — Real Stories, Meaningful Journeys'
+            }
+            width={1600}
+            height={600}
+            decoding="async"
+            fetchPriority="high"
+            className="block w-full h-auto aspect-[8/3] select-none transition-transform duration-500 ease-out group-hover:scale-[1.01]"
+          />
+        </button>
+      </section>
+
       <EditorialBanner
         breadcrumbs={[
           { label: isHi ? 'मुख्य पृष्ठ' : 'Home', to: ROUTES.home },
@@ -134,8 +171,8 @@ export function StoriesPage() {
         sanskrit="अनुभव एवं विश्वास · नारी संवाद"
         title={
           isHi
-            ? 'क्यों ४,८००+ महिलाएँ एस्ट्रो बुलबुल जोशी पर भरोसा करती हैं'
-            : 'Why 4,800+ Women Trust Astro Bulbul Joshi Privately'
+            ? 'क्यों ४,८००+ महिलाएँ एस्ट्रो आराध्या पर भरोसा करती हैं'
+            : 'Why 4,800+ Women Trust Astro Aaradhya Privately'
         }
         description={
           isHi
@@ -192,7 +229,10 @@ export function StoriesPage() {
       </section>
 
       {/* How Guidance Helps Across 4 Core Concerns */}
-      <section className="py-9 sm:py-12 lg:py-20 bg-[#FCF7ED] border-b border-[#C89535]/25">
+      <section
+        id="stories-section"
+        className="scroll-mt-24 py-9 sm:py-12 lg:py-20 bg-[#FCF7ED] border-b border-[#C89535]/25"
+      >
         <Container className="space-y-10">
           <SectionHeading
             sanskritLabel="समस्या से स्पष्टता तक"
@@ -241,7 +281,7 @@ export function StoriesPage() {
                     </div>
                     <div className="rounded-xl bg-[#FCF7ED] border border-[#C89535]/20 p-3.5">
                       <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#B85A14] mb-1">
-                        {isHi ? 'बुलबुल जोशी का तरीका' : 'Bulbul Joshi’s Approach'}
+                        {isHi ? 'आराध्या का तरीका' : 'Aaradhya’s Approach'}
                       </p>
                       <p className="text-[#352C40]">{t(item.approach)}</p>
                     </div>
@@ -257,8 +297,8 @@ export function StoriesPage() {
                 <a
                   href={buildWhatsAppUrl(
                     isHi
-                      ? `नमस्ते बुलबुल जोशी जी, मुझे ${item.tag.hi} विषय पर गोपनीय मार्गदर्शन चाहिए।`
-                      : `Namaste Bulbul Joshi Ji, I would like private guidance on ${item.tag.en}.`
+                      ? `नमस्ते आराध्या जी, मुझे ${item.tag.hi} विषय पर गोपनीय मार्गदर्शन चाहिए।`
+                      : `Namaste Aaradhya Ji, I would like private guidance on ${item.tag.en}.`
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -283,8 +323,8 @@ export function StoriesPage() {
                 }`}
               >
                 {isHi
-                  ? 'क्या आप पहले बुलबुल जोशी से परामर्श ले चुकी हैं?'
-                  : 'Have You Already Spoken With Astro Bulbul Joshi?'}
+                  ? 'क्या आप पहले आराध्या से परामर्श ले चुकी हैं?'
+                  : 'Have You Already Spoken With Astro Aaradhya?'}
               </h3>
               <p className="text-sm text-[#433A4B] leading-[1.65]">
                 {isHi

@@ -18,8 +18,8 @@ export function GuidesPage() {
 
   useDocumentTitle(
     isHi
-      ? 'महिला ज्योतिष गाइड व उपयोगी लेख | एस्ट्रो बुलबुल जोशी'
-      : 'Vedic Astrology Guides for Women | Astro Bulbul Joshi',
+      ? 'महिला ज्योतिष गाइड व उपयोगी लेख | एस्ट्रो आराध्या'
+      : 'Vedic Astrology Guides for Women | Astro Aaradhya',
     isHi
       ? 'मांगलिक दोष की सच्चाई, प्रेम विवाह में देरी, विदेश योग और ब्रेकअप के बाद शांति—महिलाओं के लिए शांत व प्रामाणिक मार्गदर्शिकाएँ।'
       : 'Original, calm Vedic astrology guides for women on Manglik myths, love marriage timing, abroad career yoga, and healing after heartbreak.',

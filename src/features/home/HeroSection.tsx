@@ -11,8 +11,8 @@ export function HeroSection() {
 
   const whatsappHref = buildWhatsAppUrl(
     language === 'hi'
-      ? 'नमस्ते बुलबुल जोशी जी, मुझे अपनी कुंडली / प्रेम विवाह के विषय में परामर्श चाहिए।'
-      : 'Namaste Bulbul Joshi Ji, I would like to book a personal astrology reading with you.'
+      ? 'नमस्ते आराध्या जी, मुझे अपनी कुंडली / प्रेम विवाह के विषय में परामर्श चाहिए।'
+      : 'Namaste Aaradhya Ji, I would like to book a personal astrology reading with you.'
   );
 
   return (
@@ -23,14 +23,14 @@ export function HeroSection() {
     >
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-8 lg:gap-12">
-          {/* Left Column: Meet Female Astrologer Astro Bulbul Joshi */}
+          {/* Left Column: Meet Female Astrologer Astro Aaradhya */}
           <div className="lg:col-span-6 flex flex-col items-start">
             <div className="flex items-center gap-3">
               <span aria-hidden="true" className="h-px w-8 bg-[#C89535]/75" />
               <p className="font-sanskrit text-sm text-[#B85A14] font-medium">
                 {language === 'hi'
-                  ? 'ज्योतिषाचार्य एस्ट्रो बुलबुल जोशी · संस्थापक'
-                  : 'Meet Your Astrologer · Astro Bulbul Joshi'}
+                  ? 'ज्योतिषाचार्य एस्ट्रो आराध्या · संस्थापक'
+                  : 'Meet Your Astrologer · Astro Aaradhya'}
               </p>
             </div>
 
@@ -90,7 +90,7 @@ export function HeroSection() {
 
             <div className="mt-6 flex flex-wrap items-center gap-3 w-full sm:w-auto">
               <Button to={ROUTES.about} variant="primary" size="md">
-                <span>{language === 'hi' ? 'मेरा परिचय पढ़ें' : 'About Bulbul Joshi'}</span>
+                <span>{language === 'hi' ? 'मेरा परिचय पढ़ें' : 'About Aaradhya'}</span>
               </Button>
               <a
                 href={whatsappHref}
@@ -112,8 +112,8 @@ export function HeroSection() {
                   src={FEMALE_ASTROLOGER_PORTRAIT}
                   alt={
                     language === 'hi'
-                      ? 'ज्योतिषाचार्य एस्ट्रो बुलबुल जोशी अपनी डेस्क पर जन्म कुंडली देखती हुई'
-                      : 'Vedic astrologer Astro Bulbul Joshi reviewing a hand-drawn Janma Kundli chart at her sunlit desk'
+                      ? 'ज्योतिषाचार्य एस्ट्रो आराध्या अपनी डेस्क पर जन्म कुंडली देखती हुई'
+                      : 'Vedic astrologer Astro Aaradhya reviewing a hand-drawn Janma Kundli chart at her sunlit desk'
                   }
                   width={1200}
                   height={896}
@@ -127,8 +127,8 @@ export function HeroSection() {
                 />
                 <p className="absolute bottom-3 left-4 right-4 text-xs sm:text-sm font-medium text-[#FCF7ED]">
                   {language === 'hi'
-                    ? 'ज्योतिषाचार्य एस्ट्रो बुलबुल जोशी · जन्म कुंडली, प्रेम विवाह व अंकज्योतिष विशेषज्ञ'
-                    : 'Astro Bulbul Joshi · Vedic Astrology, Numerology & Relationship Guide'}
+                    ? 'ज्योतिषाचार्य एस्ट्रो आराध्या · जन्म कुंडली, प्रेम विवाह व अंकज्योतिष विशेषज्ञ'
+                    : 'Astro Aaradhya · Vedic Astrology, Numerology & Relationship Guide'}
                 </p>
               </div>
             </div>

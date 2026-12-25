@@ -116,18 +116,18 @@ export function AboutPage() {
 
   useDocumentTitle(
     language === 'hi'
-      ? 'एस्ट्रो बुलबुल जोशी परिचय — महिला वैदिक ज्योतिषी व टैरो गाइड'
-      : 'About Astro Bulbul Joshi — Female Vedic Astrologer & Guide',
+      ? 'एस्ट्रो आराध्या परिचय — महिला वैदिक ज्योतिषी व टैरो गाइड'
+      : 'About Astro Aaradhya — Female Vedic Astrologer & Guide',
     language === 'hi'
-      ? 'ज्योतिषाचार्य एस्ट्रो बुलबुल जोशी के बारे में जानें—भारत एवं विदेश की महिलाओं हेतु सुरक्षित, बिना डराने वाला वैदिक ज्योतिष व टैरो मार्गदर्शन।'
-      : 'Meet Astro Bulbul Joshi, a female Vedic astrologer offering calm, non-fear-based Kundli, love marriage, Tarot, and life guidance for women across India & NRI.',
+      ? 'ज्योतिषाचार्य एस्ट्रो आराध्या के बारे में जानें—भारत एवं विदेश की महिलाओं हेतु सुरक्षित, बिना डराने वाला वैदिक ज्योतिष व टैरो मार्गदर्शन।'
+      : 'Meet Astro Aaradhya, a female Vedic astrologer offering calm, non-fear-based Kundli, love marriage, Tarot, and life guidance for women across India & NRI.',
     { lang: language }
   );
 
   const whatsappHref = buildWhatsAppUrl(
     language === 'hi'
-      ? 'नमस्ते बुलबुल जोशी जी, मैं आपकी ज्योतिष सेवाओं और परामर्श के बारे में जानना चाहती/चाहता हूँ।'
-      : 'Namaste Bulbul Joshi Ji, I would like to learn more about your astrology consultations.'
+      ? 'नमस्ते आराध्या जी, मैं आपकी ज्योतिष सेवाओं और परामर्श के बारे में जानना चाहती/चाहता हूँ।'
+      : 'Namaste Aaradhya Ji, I would like to learn more about your astrology consultations.'
   );
 
   return (
@@ -136,8 +136,8 @@ export function AboutPage() {
       <section
         aria-label={
           language === 'hi'
-            ? 'एस्ट्रो बुलबुल जोशी — वैदिक ज्योतिष एवं संबंध मार्गदर्शन बैनर'
-            : 'Astro Bulbul Joshi — Vedic Astrology & Relationship Guidance Banner'
+            ? 'एस्ट्रो आराध्या — वैदिक ज्योतिष एवं संबंध मार्गदर्शन बैनर'
+            : 'Astro Aaradhya — Vedic Astrology & Relationship Guidance Banner'
         }
         className="relative w-full overflow-hidden border-b border-[#C89535]/25 bg-gradient-to-r from-[#FBF4E4] via-[#F2E9F7] to-[#EDE0C9]"
       >
@@ -151,17 +151,17 @@ export function AboutPage() {
           className="group block relative w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#C89535]"
         >
           <img
-            src="/images/banner-about.webp"
+            src="/images/banner-about-aaradhya.webp"
             alt={
               language === 'hi'
-                ? 'एस्ट्रो बुलबुल जोशी — वैदिक ज्योतिष एवं संबंध मार्गदर्शन'
-                : 'Astro Bulbul Joshi — Vedic Astrology and Relationship Guidance cosmic banner'
+                ? 'एस्ट्रो आराध्या — वैदिक ज्योतिष एवं संबंध मार्गदर्शन'
+                : 'Astro Aaradhya — Vedic Astrology and Relationship Guidance cosmic banner'
             }
             width={1600}
             height={600}
             decoding="async"
             fetchPriority="high"
-            className="block w-full h-auto aspect-[8/3] sm:h-[240px] md:h-[300px] lg:h-[360px] xl:h-[390px] sm:aspect-auto object-cover object-center select-none transition-transform duration-500 ease-out group-hover:scale-[1.01]"
+            className="block w-full h-auto aspect-[8/3] select-none transition-transform duration-500 ease-out group-hover:scale-[1.01]"
           />
         </Link>
       </section>
@@ -170,9 +170,9 @@ export function AboutPage() {
       <EditorialBanner
         breadcrumbs={[
           { label: language === 'hi' ? 'मुख्य पृष्ठ' : 'Home', to: ROUTES.home },
-          { label: language === 'hi' ? 'एस्ट्रो बुलबुल जोशी परिचय' : 'About' },
+          { label: language === 'hi' ? 'एस्ट्रो आराध्या परिचय' : 'About' },
         ]}
-        kicker={language === 'hi' ? 'ज्योतिषाचार्य एस्ट्रो बुलबुल जोशी' : 'MEET ASTRO BULBUL JOSHI · FOUNDER'}
+        kicker={language === 'hi' ? 'ज्योतिषाचार्य एस्ट्रो आराध्या' : 'MEET ASTRO AARADHYA · FOUNDER'}
         sanskrit="श्रद्धावान् लभते ज्ञानम् · वैदिक ज्योतिष एवं अंतर्ज्ञान"
         title={
           language === 'hi'
@@ -181,20 +181,20 @@ export function AboutPage() {
         }
         description={
           language === 'hi'
-            ? 'एस्ट्रो बुलबुल जोशी भारत और २८ देशों की महिलाओं व युवतियों को प्रेम विवाह, करियर व मानसिक शांति के लिए शांत और भय-मुक्त वैदिक मार्गदर्शन देती हैं।'
-            : 'Astro Bulbul Joshi blends classical Parashari Jyotish, love compatibility, Tarot, Numerology, and practical Vastu—exclusively guiding women and girls across India and 28 countries.'
+            ? 'एस्ट्रो आराध्या भारत और २८ देशों की महिलाओं व युवतियों को प्रेम विवाह, करियर व मानसिक शांति के लिए शांत और भय-मुक्त वैदिक मार्गदर्शन देती हैं।'
+            : 'Astro Aaradhya blends classical Parashari Jyotish, love compatibility, Tarot, Numerology, and practical Vastu—exclusively guiding women and girls across India and 28 countries.'
         }
         imageSrc={FEMALE_ASTROLOGER_PORTRAIT}
         imageAlt={
           language === 'hi'
-            ? 'ज्योतिषाचार्य एस्ट्रो बुलबुल जोशी अपनी डेस्क पर जन्म कुंडली देखती हुई'
-            : 'Vedic astrologer Astro Bulbul Joshi smiling at her desk while reviewing a Kundli birth chart'
+            ? 'ज्योतिषाचार्य एस्ट्रो आराध्या अपनी डेस्क पर जन्म कुंडली देखती हुई'
+            : 'Vedic astrologer Astro Aaradhya smiling at her desk while reviewing a Kundli birth chart'
         }
         imageAspect="fourThree"
         imageCaption={
           language === 'hi'
-            ? 'ज्योतिषाचार्य एस्ट्रो बुलबुल जोशी · ज्योतिष, टैरो व वास्तु'
-            : 'Astro Bulbul Joshi · Jyotish, Tarot & Vastu'
+            ? 'ज्योतिषाचार्य एस्ट्रो आराध्या · ज्योतिष, टैरो व वास्तु'
+            : 'Astro Aaradhya · Jyotish, Tarot & Vastu'
         }
         isHindi={language === 'hi'}
         actions={
@@ -249,8 +249,8 @@ export function AboutPage() {
                     src="/src/assets/images/relationship_coach_portrait_1797591113503.webp"
                     alt={
                       language === 'hi'
-                        ? 'एस्ट्रो बुलबुल जोशी — वैदिक ज्योतिष एवं संबंध मार्गदर्शक'
-                        : 'Astro Bulbul Joshi portrait in soft cream editorial sanctuary lighting'
+                        ? 'एस्ट्रो आराध्या — वैदिक ज्योतिष एवं संबंध मार्गदर्शक'
+                        : 'Astro Aaradhya portrait in soft cream editorial sanctuary lighting'
                     }
                     width={896}
                     height={1200}

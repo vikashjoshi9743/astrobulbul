@@ -19,11 +19,11 @@ export function HomePage() {
 
   useDocumentTitle(
     language === 'hi'
-      ? 'एस्ट्रो बुलबुल जोशी — महिलाओं हेतु वैदिक ज्योतिष'
-      : 'Astro Bulbul Joshi — Vedic Astrology & Love Guidance',
+      ? 'एस्ट्रो आराध्या — महिलाओं हेतु वैदिक ज्योतिष'
+      : 'Astro Aaradhya — Vedic Astrology & Love Guidance',
     language === 'hi'
-      ? 'केवल महिलाओं व युवतियों के लिए गोपनीय जन्म कुंडली, प्रेम विवाह, ब्रेकअप स्पष्टता, करियर व विदेश मार्गदर्शन — एस्ट्रो बुलबुल जोशी द्वारा।'
-      : 'Private woman-to-woman Vedic astrology by Astro Bulbul Joshi. Love marriage, breakup clarity, Kundli match, career & abroad guidance worldwide.',
+      ? 'केवल महिलाओं व युवतियों के लिए गोपनीय जन्म कुंडली, प्रेम विवाह, ब्रेकअप स्पष्टता, करियर व विदेश मार्गदर्शन — एस्ट्रो आराध्या द्वारा।'
+      : 'Private woman-to-woman Vedic astrology by Astro Aaradhya. Love marriage, breakup clarity, Kundli match, career & abroad guidance worldwide.',
     { lang: language }
   );
 

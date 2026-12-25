@@ -73,11 +73,11 @@ export function BookingPage() {
 
   useDocumentTitle(
     isHi
-      ? 'निजी ज्योतिष परामर्श बुक करें — एस्ट्रो बुलबुल जोशी'
-      : 'Book Private Astrology Reading — Astro Bulbul Joshi',
+      ? 'निजी ज्योतिष परामर्श बुक करें — एस्ट्रो आराध्या'
+      : 'Book Private Astrology Reading — Astro Aaradhya',
     isHi
-      ? 'प्रेम विवाह, ब्रेकअप स्पष्टता, कुंडली मिलान, करियर व विदेश मार्गदर्शन हेतु एस्ट्रो बुलबुल जोशी से गोपनीय कॉल या WhatsApp परामर्श बुक करें।'
-      : 'Reserve a 100% confidential video, phone, or WhatsApp consultation with Astro Bulbul Joshi across 7 categories and 46 readings.',
+      ? 'प्रेम विवाह, ब्रेकअप स्पष्टता, कुंडली मिलान, करियर व विदेश मार्गदर्शन हेतु एस्ट्रो आराध्या से गोपनीय कॉल या WhatsApp परामर्श बुक करें।'
+      : 'Reserve a 100% confidential video, phone, or WhatsApp consultation with Astro Aaradhya across 7 categories and 46 readings.',
     { lang: language }
   );
 
@@ -106,8 +106,8 @@ export function BookingPage() {
   const whatsappSummaryUrl = buildWhatsAppUrl(
     [
       isHi
-        ? 'नमस्ते बुलबुल जोशी जी, मैं एस्ट्रो बुलबुल जोशी वेबसाइट पर महिला-विशेष गोपनीय परामर्श बुक करना चाहती हूँ:'
-        : 'Namaste Bulbul Joshi Ji, I would like to book a private women-only appointment with Astro Bulbul Joshi:',
+        ? 'नमस्ते आराध्या जी, मैं एस्ट्रो आराध्या वेबसाइट पर महिला-विशेष गोपनीय परामर्श बुक करना चाहती हूँ:'
+        : 'Namaste Aaradhya Ji, I would like to book a private women-only appointment with Astro Aaradhya:',
       bookedRef ? (isHi ? `बुकिंग संदर्भ: ${bookedRef}` : `Booking Ref: ${bookedRef}`) : null,
       `${isHi ? 'नाम' : 'Name'}: ${fullName || (isHi ? 'परामर्शार्थी' : 'Seeker')}`,
       `${isHi ? 'फ़ोन' : 'Phone'}: ${phone || (isHi ? 'नहीं दिया गया' : 'Not provided')}`,
@@ -129,8 +129,8 @@ export function BookingPage() {
       <section
         aria-label={
           isHi
-            ? 'एस्ट्रो बुलबुल जोशी — दैनिक ज्योतिष मार्गदर्शन बैनर'
-            : 'Astro Bulbul Joshi — Start Each Day With Your Sky Banner'
+            ? 'एस्ट्रो आराध्या — दैनिक ज्योतिष मार्गदर्शन बैनर'
+            : 'Astro Aaradhya — Start Each Day With Your Sky Banner'
         }
         className="relative w-full overflow-hidden border-b border-[#C89535]/25 bg-gradient-to-r from-[#FBF4E4] via-[#F2E9F7] to-[#EDE0C9]"
       >
@@ -144,17 +144,17 @@ export function BookingPage() {
           className="group block relative w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#C89535]"
         >
           <img
-            src="/images/banner-sunrise.webp"
+            src="/images/banner-booking-aaradhya.webp"
             alt={
               isHi
-                ? 'एस्ट्रो बुलबुल जोशी — अपने दिन की शुरुआत अपने सितारों के मार्गदर्शन के साथ करें'
-                : 'Astro Bulbul Joshi — Start Each Day With Your Sky'
+                ? 'एस्ट्रो आराध्या — अपने दिन की शुरुआत अपने सितारों के मार्गदर्शन के साथ करें'
+                : 'Astro Aaradhya — Start Each Day With Your Sky'
             }
             width={1600}
             height={600}
             decoding="async"
             fetchPriority="high"
-            className="block w-full h-auto aspect-[8/3] sm:h-[240px] md:h-[300px] lg:h-[360px] xl:h-[390px] sm:aspect-auto object-cover object-center select-none transition-transform duration-500 ease-out group-hover:scale-[1.01]"
+            className="block w-full h-auto aspect-[8/3] select-none transition-transform duration-500 ease-out group-hover:scale-[1.01]"
           />
         </Link>
       </section>
@@ -168,13 +168,13 @@ export function BookingPage() {
         sanskrit={isHi ? 'शुभ संकल्प · व्यक्तिगत ज्योतिष परामर्श' : undefined}
         title={
           isHi
-            ? 'एस्ट्रो बुलबुल जोशी के साथ परामर्श बुक करें'
-            : 'Book Your Personal Astrology Reading With Bulbul Joshi'
+            ? 'एस्ट्रो आराध्या के साथ परामर्श बुक करें'
+            : 'Book Your Personal Astrology Reading With Aaradhya'
         }
         description={
           isHi
-            ? 'सभी 7 श्रेणियों व 46 निजी सेवाओं में से अपना विषय चुनें, अपना शहर लिखें और सीधे WhatsApp पर बुलबुल जोशी जी से पुष्टि करें।'
-            : 'Choose from 7 categories and 46 private readings, add your city, and confirm directly with Bulbul Joshi on WhatsApp.'
+            ? 'सभी 7 श्रेणियों व 46 निजी सेवाओं में से अपना विषय चुनें, अपना शहर लिखें और सीधे WhatsApp पर आराध्या जी से पुष्टि करें।'
+            : 'Choose from 7 categories and 46 private readings, add your city, and confirm directly with Aaradhya on WhatsApp.'
         }
         imageSrc={ASTROLOGY_BANNER_IMAGE}
         imageAlt={
@@ -271,8 +271,8 @@ export function BookingPage() {
                     }`}
                   >
                     {isHi
-                      ? 'बुलबुल जोशी जी आपके शहर के अनुसार आरामदायक समय तय करने के लिए WhatsApp पर संपर्क करेंगी।'
-                      : 'Bulbul Joshi Ji will message you on WhatsApp to confirm a comfortable time for your city.'}
+                      ? 'आराध्या जी आपके शहर के अनुसार आरामदायक समय तय करने के लिए WhatsApp पर संपर्क करेंगी।'
+                      : 'Aaradhya Ji will message you on WhatsApp to confirm a comfortable time for your city.'}
                   </p>
 
                   <div className="pt-2 flex flex-wrap items-center justify-center gap-3.5">
@@ -558,8 +558,8 @@ export function BookingPage() {
                     <Lock className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                     <span>
                       {isHi
-                        ? 'केवल महिलाओं हेतु · 100% गोपनीय · केवल एस्ट्रो बुलबुल जोशी पढ़ती हैं · समय WhatsApp पर आपकी सुविधा से तय होगा'
-                        : 'Women-Only Sanctuary · 100% Private · Only Bulbul Joshi reads your form · Call time is arranged comfortably on WhatsApp'}
+                        ? 'केवल महिलाओं हेतु · 100% गोपनीय · केवल एस्ट्रो आराध्या पढ़ती हैं · समय WhatsApp पर आपकी सुविधा से तय होगा'
+                        : 'Women-Only Sanctuary · 100% Private · Only Aaradhya reads your form · Call time is arranged comfortably on WhatsApp'}
                     </span>
                   </p>
                 </form>
@@ -607,8 +607,8 @@ export function BookingPage() {
                     }`}
                   >
                     {isHi
-                      ? 'तुरंत जन्म विवरण भेजने या अपने शहर के अनुसार आरामदायक समय पूछने के लिए सीधे बुलबुल जोशी जी को संदेश भेजें।'
-                      : 'Send your birth details and city straight to Bulbul Joshi Ji to arrange a comfortable conversation time.'}
+                      ? 'तुरंत जन्म विवरण भेजने या अपने शहर के अनुसार आरामदायक समय पूछने के लिए सीधे आराध्या जी को संदेश भेजें।'
+                      : 'Send your birth details and city straight to Aaradhya Ji to arrange a comfortable conversation time.'}
                   </p>
                 </div>
 

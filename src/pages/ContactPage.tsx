@@ -30,11 +30,11 @@ export function ContactPage() {
 
   useDocumentTitle(
     language === 'hi'
-      ? 'संपर्क करें — एस्ट्रो बुलबुल जोशी | गोपनीय महिला ज्योतिष'
-      : 'Contact Astro Bulbul Joshi — Private Women’s Astrology',
+      ? 'संपर्क करें — एस्ट्रो आराध्या | गोपनीय महिला ज्योतिष'
+      : 'Contact Astro Aaradhya — Private Women’s Astrology',
     language === 'hi'
-      ? 'प्रेम विवाह, ब्रेकअप, कुंडली मिलान या करियर परामर्श के लिए WhatsApp या निजी संपर्क फ़ॉर्म द्वारा एस्ट्रो बुलबुल जोशी से जुड़ें।'
-      : 'Reach Astro Bulbul Joshi privately via WhatsApp or our confidential form for love marriage, breakup, Kundli match, and career consultations.',
+      ? 'प्रेम विवाह, ब्रेकअप, कुंडली मिलान या करियर परामर्श के लिए WhatsApp या निजी संपर्क फ़ॉर्म द्वारा एस्ट्रो आराध्या से जुड़ें।'
+      : 'Reach Astro Aaradhya privately via WhatsApp or our confidential form for love marriage, breakup, Kundli match, and career consultations.',
     { lang: language }
   );
 
@@ -57,7 +57,7 @@ export function ContactPage() {
 
   const whatsappInquiryUrl = buildWhatsAppUrl(
     [
-      `Namaste Bulbul Joshi Ji, Inquiry from Astro Bulbul Joshi Contact Page:`,
+      `Namaste Aaradhya Ji, Inquiry from Astro Aaradhya Contact Page:`,
       name ? `Name: ${name}` : null,
       contact ? `Phone/Email: ${contact}` : null,
       `Topic: ${selectedService.title.en}`,
@@ -74,8 +74,8 @@ export function ContactPage() {
       <section
         aria-label={
           language === 'hi'
-            ? 'एस्ट्रो बुलबुल जोशी — वैदिक मार्गदर्शन बैनर'
-            : 'Astro Bulbul Joshi — Vedic Guidance Banner'
+            ? 'एस्ट्रो आराध्या — वैदिक मार्गदर्शन बैनर'
+            : 'Astro Aaradhya — Vedic Guidance Banner'
         }
         className="relative w-full overflow-hidden border-b border-[#C89535]/25 bg-gradient-to-r from-[#FBF4E4] via-[#F2E9F7] to-[#EDE0C9]"
       >
@@ -89,17 +89,17 @@ export function ContactPage() {
           className="group block relative w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#C89535]"
         >
           <img
-            src="/images/banner-contact-guidance.webp"
+            src="/images/banner-contact-aaradhya.webp"
             alt={
               language === 'hi'
-                ? 'एस्ट्रो बुलबुल जोशी — वैदिक ज्योतिष एवं संबंध मार्गदर्शन'
-                : 'Astro Bulbul Joshi — Vedic Astrology and Relationship Guidance'
+                ? 'एस्ट्रो आराध्या — वैदिक ज्योतिष एवं संबंध मार्गदर्शन'
+                : 'Astro Aaradhya — Vedic Astrology and Relationship Guidance'
             }
             width={1600}
             height={600}
             decoding="async"
             fetchPriority="high"
-            className="block w-full h-auto aspect-[8/3] sm:h-[240px] md:h-[300px] lg:h-[360px] xl:h-[390px] sm:aspect-auto object-cover object-center select-none transition-transform duration-500 ease-out group-hover:scale-[1.01]"
+            className="block w-full h-auto aspect-[8/3] select-none transition-transform duration-500 ease-out group-hover:scale-[1.01]"
           />
         </Link>
       </section>
@@ -113,13 +113,13 @@ export function ContactPage() {
         sanskrit="संवाद · व्यक्तिगत ज्योतिष परामर्श"
         title={
           language === 'hi'
-            ? 'एस्ट्रो बुलबुल जोशी से ज्योतिष परामर्श हेतु संपर्क करें'
+            ? 'एस्ट्रो आराध्या से ज्योतिष परामर्श हेतु संपर्क करें'
             : 'Request a Kundli Reading or Love Guidance Session'
         }
         description={
           language === 'hi'
             ? 'जन्म कुंडली विश्लेषण, प्रेम विवाह, टैरो-अंकज्योतिष या सरल गृह वास्तु मार्गदर्शन के लिए अपना विवरण साझा करें अथवा सीधे WhatsApp करें।'
-            : 'Share your birth details or question below, or message Astro Bulbul Joshi directly via WhatsApp for a confidential consultation.'
+            : 'Share your birth details or question below, or message Astro Aaradhya directly via WhatsApp for a confidential consultation.'
         }
         imageSrc="/src/assets/images/astrology_tarot_numerology_1797829811116.webp"
         imageAlt={
@@ -176,8 +176,8 @@ export function ContactPage() {
                   </h2>
                   <p className="text-sm text-[#433A4B] max-w-lg mx-auto leading-[1.7]">
                     {language === 'hi'
-                      ? `धन्यवाद ${name} जी। आपके द्वारा चुनी गई सेवा के लिए बुलबुल जोशी जी शीघ्र ही ${contact} पर संपर्क करेंगी।`
-                      : `Thank you, ${name}. Your consultation request has been prepared for Astro Bulbul Joshi via ${contact}.`}
+                      ? `धन्यवाद ${name} जी। आपके द्वारा चुनी गई सेवा के लिए आराध्या जी शीघ्र ही ${contact} पर संपर्क करेंगी।`
+                      : `Thank you, ${name}. Your consultation request has been prepared for Astro Aaradhya via ${contact}.`}
                   </p>
                   <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
                     <a
@@ -345,15 +345,15 @@ export function ContactPage() {
                     <Lock className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                     <span>
                       {language === 'hi'
-                        ? 'केवल महिलाओं हेतु · 100% गोपनीय · केवल एस्ट्रो बुलबुल जोशी पढ़ती हैं · परिवार से साझा नहीं'
-                        : 'Women-Only · 100% Private · Read only by Astro Bulbul Joshi · Never shared with family'}
+                        ? 'केवल महिलाओं हेतु · 100% गोपनीय · केवल एस्ट्रो आराध्या पढ़ती हैं · परिवार से साझा नहीं'
+                        : 'Women-Only · 100% Private · Read only by Astro Aaradhya · Never shared with family'}
                     </span>
                   </p>
                 </form>
               )}
             </div>
 
-            {/* Right WhatsApp & Bulbul Joshi Desk Contact Card */}
+            {/* Right WhatsApp & Aaradhya Desk Contact Card */}
             <aside className="lg:col-span-4 space-y-5">
               <div className="editorial-card rounded-2xl p-6 bg-[#F7EFE1] space-y-4">
                 <p

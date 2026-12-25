@@ -133,8 +133,8 @@ export function RelationshipHeroSection() {
               <CelestialStarMark className="w-3 h-3 text-[#C89535] shrink-0" />
               <p className="text-[10.5px] sm:text-xs font-semibold tracking-[0.06em] sm:tracking-[0.12em] uppercase text-[#9A6E1C] leading-snug">
                 {language === 'hi'
-                  ? 'केवल महिलाओं हेतु · एस्ट्रो बुलबुल जोशी'
-                  : 'Women-Only Sanctuary · Astro Bulbul Joshi'}
+                  ? 'केवल महिलाओं हेतु · एस्ट्रो आराध्या'
+                  : 'Women-Only Sanctuary · Astro Aaradhya'}
               </p>
               <span aria-hidden="true" className="hidden sm:block h-px flex-1 max-w-[44px] bg-gradient-to-r from-[#C89535]/75 to-transparent" />
             </div>
@@ -212,8 +212,8 @@ export function RelationshipHeroSection() {
               </p>
               <p className="text-xs font-semibold text-[#9A6E1C]">
                 {language === 'hi'
-                  ? 'आपकी अपनी ज्योतिष मार्गदर्शक – Astro Bulbul Joshi।'
-                  : 'Personally guided by Astro Bulbul Joshi.'}
+                  ? 'आपकी अपनी ज्योतिष मार्गदर्शक – Astro Aaradhya।'
+                  : 'Personally guided by Astro Aaradhya.'}
               </p>
             </div>
 
@@ -298,17 +298,17 @@ export function RelationshipHeroSection() {
             <picture>
               <source
                 media="(min-width: 1024px)"
-                srcSet="/images/hero-astro-bulbul-desktop.webp"
+                srcSet="/images/hero-astro-aaradhya-desktop.webp"
                 width={1600}
                 height={600}
                 type="image/webp"
               />
               <img
-                src="/images/hero-astro-bulbul-mobile.webp"
+                src="/images/hero-astro-aaradhya-mobile.webp"
                 alt={
                   language === 'hi'
-                    ? 'ज्योतिषाचार्य एस्ट्रो बुलबुल जोशी — वैदिक राशि चक्र एवं अर्धचंद्र चित्र'
-                    : 'Astrologer Astro Bulbul Joshi portrait with golden zodiac wheel, crescent moon and olive leaves'
+                    ? 'ज्योतिषाचार्य एस्ट्रो आराध्या — वैदिक राशि चक्र एवं अर्धचंद्र चित्र'
+                    : 'Astrologer Astro Aaradhya portrait with golden zodiac wheel, crescent moon and olive leaves'
                 }
                 width={800}
                 height={520}

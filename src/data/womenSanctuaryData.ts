@@ -200,8 +200,8 @@ export const TRANSFORMATION_STORIES: readonly TransformationStoryItem[] = [
       hi: 'मैं लंदन में थी और दिल्ली में माता-पिता हमारे अंतरजातीय रिश्ते के लिए तैयार नहीं थे—मन बेहद टूट रहा था।',
     },
     guidance: {
-      en: 'Bulbul Joshi checked both charts calmly, found zero real Dosha, and advised the exact Jupiter transit month to introduce him gently.',
-      hi: 'बुलबुल जोशी जी ने शांत भाव से दोनों कुंडलियाँ देखीं और गुरु गोचर के सबसे शुभ माह में बात करने का सुझाव दिया।',
+      en: 'Aaradhya checked both charts calmly, found zero real Dosha, and advised the exact Jupiter transit month to introduce him gently.',
+      hi: 'आराध्या जी ने शांत भाव से दोनों कुंडलियाँ देखीं और गुरु गोचर के सबसे शुभ माह में बात करने का सुझाव दिया।',
     },
     outcome: {
       en: 'Both families spoke warmly within four months and fixed our engagement date without bitterness.',
@@ -225,8 +225,8 @@ export const TRANSFORMATION_STORIES: readonly TransformationStoryItem[] = [
       hi: '३ साल के रिश्ते के टूटने और ब्लॉक होने के बाद नींद उड़ गई थी। दूसरों ने महंगे टोटकों के नाम पर डराया।',
     },
     guidance: {
-      en: 'Like an elder sister, Bulbul Joshi gently explained my Moon–Ketu phase, helped me stop chasing silence, and gave simple calming habits.',
-      hi: 'बड़ी बहन की तरह बुलबुल जोशी जी ने चंद्र-केतु दशा समझाई और बिना किसी डर के आत्मसम्मान व शांति के उपाय दिए।',
+      en: 'Like an elder sister, Aaradhya gently explained my Moon–Ketu phase, helped me stop chasing silence, and gave simple calming habits.',
+      hi: 'बड़ी बहन की तरह आराध्या जी ने चंद्र-केतु दशा समझाई और बिना किसी डर के आत्मसम्मान व शांति के उपाय दिए।',
     },
     outcome: {
       en: 'Six months later I feel emotionally strong, got promoted at work, and stopped fearing love.',
@@ -275,11 +275,11 @@ export const TRANSFORMATION_STORIES: readonly TransformationStoryItem[] = [
       hi: 'पहले के एक परामर्श ने मांगलिक दोष कहकर मेरे माता-पिता को बेहद डरा दिया था।',
     },
     guidance: {
-      en: 'Bulbul Joshi prepared a crystal-clear 36-Guna and Navamsha PDF in English showing how both charts naturally balanced each other.',
-      hi: 'बुलबुल जोशी जी ने नवांश सहित स्पष्ट मिलान रिपोर्ट बनाई जिसने दिखाया कि दोनों कुंडलियाँ संतुलित हैं।',
+      en: 'Aaradhya prepared a crystal-clear 36-Guna and Navamsha PDF in English showing how both charts naturally balanced each other.',
+      hi: 'आराध्या जी ने नवांश सहित स्पष्ट मिलान रिपोर्ट बनाई जिसने दिखाया कि दोनों कुंडलियाँ संतुलित हैं।',
     },
     outcome: {
-      en: 'My parents felt completely reassured and Bulbul Joshi even guided our auspicious wedding Muhurta.',
+      en: 'My parents felt completely reassured and Aaradhya even guided our auspicious wedding Muhurta.',
       hi: 'पूरा परिवार निश्चिंत हुआ और हमारे विवाह का शुभ मुहूर्त भी उन्होंने ही निकाला।',
     },
   },
@@ -289,7 +289,7 @@ export const SAFETY_CHARTER: readonly SafetyCharterItem[] = [
   {
     id: 'female-only',
     number: '01',
-    title: { en: 'Read Only by Astro Bulbul Joshi', hi: 'केवल एस्ट्रो बुलबुल जोशी द्वारा पाठन' },
+    title: { en: 'Read Only by Astro Aaradhya', hi: 'केवल एस्ट्रो आराध्या द्वारा पाठन' },
     desc: {
       en: 'No male assistants, interns, or outsourced call centers ever see your messages, photos, or birth chart.',
       hi: 'कोई पुरुष स्टाफ, सहायक या कॉल-सेंटर कभी आपके संदेश, फ़ोटो या जन्म कुंडली नहीं देखता।',
@@ -300,7 +300,7 @@ export const SAFETY_CHARTER: readonly SafetyCharterItem[] = [
     number: '02',
     title: { en: 'Never Shared With Family or Third Parties', hi: 'परिवार या किसी अन्य से साझा नहीं' },
     desc: {
-      en: 'Your private feelings, relationship details, and phone number remain strictly between you and Bulbul Joshi.',
+      en: 'Your private feelings, relationship details, and phone number remain strictly between you and Aaradhya.',
       hi: 'आपके निजी संबंध, चैट और फ़ोन नंबर हमेशा पूरी तरह गुप्त रहते हैं।',
     },
   },
@@ -360,11 +360,11 @@ export const CATEGORIZED_FAQS: readonly CategorizedFaqItem[] = [
     category: 'privacy',
     question: {
       en: 'Is this truly run by a woman only? Will a man ever answer my call?',
-      hi: 'क्या वास्तव में केवल बुलबुल जोशी जी ही कॉल उठाती हैं? कोई पुरुष तो नहीं?',
+      hi: 'क्या वास्तव में केवल आराध्या जी ही कॉल उठाती हैं? कोई पुरुष तो नहीं?',
     },
     answer: {
-      en: 'Yes—100% female-led. Every birth chart study, WhatsApp reply, and video/audio session is handled personally by Astro Bulbul Joshi.',
-      hi: 'जी हाँ—१००% महिला-संचालित। प्रत्येक कुंडली, WhatsApp संदेश और कॉल स्वयं एस्ट्रो बुलबुल जोशी द्वारा लिया जाता है।',
+      en: 'Yes—100% female-led. Every birth chart study, WhatsApp reply, and video/audio session is handled personally by Astro Aaradhya.',
+      hi: 'जी हाँ—१००% महिला-संचालित। प्रत्येक कुंडली, WhatsApp संदेश और कॉल स्वयं एस्ट्रो आराध्या द्वारा लिया जाता है।',
     },
   },
   {
@@ -399,7 +399,7 @@ export const CATEGORIZED_FAQS: readonly CategorizedFaqItem[] = [
       hi: 'मुझे साथी का सही जन्म समय नहीं पता, फिर भी क्या मिलान संभव है?',
     },
     answer: {
-      en: 'Yes! Using birth dates (Numerology), Moon chart tendencies, and intuitive Tarot spreads, Bulbul Joshi still gives clear relationship guidance without requiring an exact minute.',
+      en: 'Yes! Using birth dates (Numerology), Moon chart tendencies, and intuitive Tarot spreads, Aaradhya still gives clear relationship guidance without requiring an exact minute.',
       hi: 'जी हाँ! जन्म तिथि (अंकज्योतिष), चंद्र भाव और टैरो कार्ड की सहायता से बिना सही समय के भी स्पष्ट मार्गदर्शन मिलता है।',
     },
   },
@@ -411,7 +411,7 @@ export const CATEGORIZED_FAQS: readonly CategorizedFaqItem[] = [
       hi: 'ब्रिटेन, अमेरिका, दुबई, कनाडा या ऑस्ट्रेलिया से परामर्श कैसे होता है?',
     },
     answer: {
-      en: 'It is effortless. Message on WhatsApp or reserve a slot with your city/timezone—Bulbul Joshi offers morning and late-evening IST slots that align neatly with GMT, GST, EST, PST, and AEST.',
+      en: 'It is effortless. Message on WhatsApp or reserve a slot with your city/timezone—Aaradhya offers morning and late-evening IST slots that align neatly with GMT, GST, EST, PST, and AEST.',
       hi: 'बहुत सरल है। अपने शहर के समय के साथ WhatsApp पर संदेश भेजें—सुबह व देर शाम के स्लॉट विदेश के समय से आसानी से मेल खाते हैं।',
     },
   },

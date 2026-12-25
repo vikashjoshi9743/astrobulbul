@@ -62,7 +62,7 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
 
   const whatsappModalUrl = buildWhatsAppUrl(
     [
-      `Namaste Bulbul Joshi Ji, Consultation Request (${activeService.title.en}):`,
+      `Namaste Aaradhya Ji, Consultation Request (${activeService.title.en}):`,
       name ? `Name: ${name}` : null,
       phone ? `Phone: ${phone}` : null,
       birthInfo ? `Birth/Shop Info: ${birthInfo}` : null,
@@ -91,7 +91,7 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
 
         <div className="pr-10">
           <p className="font-sanskrit text-xs text-[#B85A14] font-medium">
-            {language === 'hi' ? 'व्यक्तिगत संवाद · सीधा परामर्श' : 'Direct Consultation With Bulbul Joshi'}
+            {language === 'hi' ? 'व्यक्तिगत संवाद · सीधा परामर्श' : 'Direct Consultation With Aaradhya'}
           </p>
           <h2
             id="quick-consult-title"
@@ -99,7 +99,7 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
               language === 'hi' ? 'font-hindi' : 'font-editorial'
             }`}
           >
-            {language === 'hi' ? 'एस्ट्रो बुलबुल जोशी से ज्योतिष परामर्श' : 'Speak With Astro Bulbul Joshi'}
+            {language === 'hi' ? 'एस्ट्रो आराध्या से ज्योतिष परामर्श' : 'Speak With Astro Aaradhya'}
           </h2>
         </div>
 
@@ -113,8 +113,8 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
             </p>
             <p className="text-sm text-[#433A4B] leading-[1.65]">
               {language === 'hi'
-                ? `बुलबुल जोशी जी आपके नंबर (${phone}) पर शीघ्र ही मार्गदर्शन के लिए संपर्क करेंगी।`
-                : `Astro Bulbul Joshi will connect with you via ${phone} with your astrology guidance.`}
+                ? `आराध्या जी आपके नंबर (${phone}) पर शीघ्र ही मार्गदर्शन के लिए संपर्क करेंगी।`
+                : `Astro Aaradhya will connect with you via ${phone} with your astrology guidance.`}
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
               <a
@@ -261,7 +261,7 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
               <Button type="submit" variant="primary" size="md">
                 <PhoneCall className="w-4 h-4 shrink-0" aria-hidden="true" />
                 <span>
-                  {language === 'hi' ? 'बुलबुल जोशी से कॉल बुक करें' : 'Request Call With Bulbul Joshi'}
+                  {language === 'hi' ? 'आराध्या से कॉल बुक करें' : 'Request Call With Aaradhya'}
                 </span>
                 <Send className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
               </Button>

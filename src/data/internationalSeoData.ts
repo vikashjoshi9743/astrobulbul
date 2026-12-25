@@ -93,12 +93,12 @@ export const INTERNATIONAL_MARKETS: CountryMarketData[] = [
       hi: 'भारत में प्रेम विवाह व परिवार सहमति पर शांत वैदिक मार्गदर्शन दर्शाता भारतीय जोड़ा',
     },
     seoTitle: {
-      en: 'Female Vedic Astrologer in India | Astro Bulbul Joshi',
-      hi: 'भारत में महिला वैदिक ज्योतिषी — एस्ट्रो बुलबुल जोशी',
+      en: 'Female Vedic Astrologer in India | Astro Aaradhya',
+      hi: 'भारत में महिला वैदिक ज्योतिषी — एस्ट्रो आराध्या',
     },
     seoDescription: {
-      en: 'Woman-to-woman Vedic astrology online in India by Astro Bulbul Joshi. Confidential love marriage approval, Kundli match, breakup healing & career clarity.',
-      hi: 'भारत की महिलाओं हेतु एस्ट्रो बुलबुल जोशी द्वारा गोपनीय ऑनलाइन वैदिक ज्योतिष—प्रेम विवाह, गुण मिलान, ब्रेकअप स्पष्टता व करियर मार्गदर्शन।',
+      en: 'Woman-to-woman Vedic astrology online in India by Astro Aaradhya. Confidential love marriage approval, Kundli match, breakup healing & career clarity.',
+      hi: 'भारत की महिलाओं हेतु एस्ट्रो आराध्या द्वारा गोपनीय ऑनलाइन वैदिक ज्योतिष—प्रेम विवाह, गुण मिलान, ब्रेकअप स्पष्टता व करियर मार्गदर्शन।',
     },
     kicker: {
       en: 'INDIA · WOMEN-ONLY VEDIC SANCTUARY',
@@ -155,14 +155,14 @@ export const INTERNATIONAL_MARKETS: CountryMarketData[] = [
       {
         q: { en: 'Will my family or friends know that I contacted you?', hi: 'क्या मेरे परिवार को किसी प्रकार की जानकारी मिल सकती है?' },
         a: {
-          en: 'Never. We send zero spam calls or promotional messages, and your chat and birth details remain strictly confidential with Astro Bulbul Joshi.',
+          en: 'Never. We send zero spam calls or promotional messages, and your chat and birth details remain strictly confidential with Astro Aaradhya.',
           hi: 'बिल्कुल नहीं। कोई स्पैम कॉल या प्रचार संदेश नहीं भेजा जाता और आपकी चैट व जन्म विवरण पूर्णतः गोपनीय रहता है।',
         },
       },
     ],
     whatsappPrompt: {
-      en: 'Namaste Bulbul Joshi Ji, I am reaching out from India for a private women-only astrology consultation.',
-      hi: 'नमस्ते बुलबुल जोशी जी, मैं भारत से गोपनीय महिला ज्योतिष परामर्श के लिए संपर्क कर रही हूँ।',
+      en: 'Namaste Aaradhya Ji, I am reaching out from India for a private women-only astrology consultation.',
+      hi: 'नमस्ते आराध्या जी, मैं भारत से गोपनीय महिला ज्योतिष परामर्श के लिए संपर्क कर रही हूँ।',
     },
   },
   {
@@ -200,7 +200,7 @@ export const INTERNATIONAL_MARKETS: CountryMarketData[] = [
     },
     seoDescription: {
       en: 'Trusted Indian female Vedic astrologer for women in London, Birmingham & across the UK. GMT/BST call slots for love marriage, visas, career & peace.',
-      hi: 'लंदन, बर्मिंघम व पूरे UK की भारतीय महिलाओं हेतु एस्ट्रो बुलबुल जोशी से ऑनलाइन वैदिक ज्योतिष—प्रेम विवाह, वीज़ा, करियर व पारिवारिक शांति।',
+      hi: 'लंदन, बर्मिंघम व पूरे UK की भारतीय महिलाओं हेतु एस्ट्रो आराध्या से ऑनलाइन वैदिक ज्योतिष—प्रेम विवाह, वीज़ा, करियर व पारिवारिक शांति।',
     },
     kicker: {
       en: 'UNITED KINGDOM · LONDON & UK-WIDE',
@@ -212,8 +212,8 @@ export const INTERNATIONAL_MARKETS: CountryMarketData[] = [
       hi: 'UK में रह रही महिलाओं के लिए भारतीय महिला वैदिक ज्योतिषी',
     },
     intro: {
-      en: 'Living away from home in London, Birmingham, or Manchester while balancing family expectations in India can feel quietly exhausting. Speak privately with Astro Bulbul Joshi during comfortable GMT/BST hours.',
-      hi: 'लंदन, बर्मिंघम या मैनचेस्टर में रहते हुए करियर, वीज़ा और भारत में परिवार की उम्मीदों को एक साथ संभालना कठिन हो सकता है। आरामदायक UK समय में एस्ट्रो बुलबुल जोशी से गोपनीय बात करें।',
+      en: 'Living away from home in London, Birmingham, or Manchester while balancing family expectations in India can feel quietly exhausting. Speak privately with Astro Aaradhya during comfortable GMT/BST hours.',
+      hi: 'लंदन, बर्मिंघम या मैनचेस्टर में रहते हुए करियर, वीज़ा और भारत में परिवार की उम्मीदों को एक साथ संभालना कठिन हो सकता है। आरामदायक UK समय में एस्ट्रो आराध्या से गोपनीय बात करें।',
     },
     localFocusTitle: {
       en: 'Guidance Tailored for British-Indian & Student Women',
@@ -263,8 +263,8 @@ export const INTERNATIONAL_MARKETS: CountryMarketData[] = [
       },
     ],
     whatsappPrompt: {
-      en: 'Namaste Bulbul Joshi Ji, I am messaging from the UK for a private Vedic astrology reading (GMT/BST slot).',
-      hi: 'नमस्ते बुलबुल जोशी जी, मैं UK से गोपनीय ज्योतिष परामर्श (GMT/BST समय) के लिए संपर्क कर रही हूँ।',
+      en: 'Namaste Aaradhya Ji, I am messaging from the UK for a private Vedic astrology reading (GMT/BST slot).',
+      hi: 'नमस्ते आराध्या जी, मैं UK से गोपनीय ज्योतिष परामर्श (GMT/BST समय) के लिए संपर्क कर रही हूँ।',
     },
   },
   {
@@ -315,8 +315,8 @@ export const INTERNATIONAL_MARKETS: CountryMarketData[] = [
       hi: 'कनाडा में महिलाओं के लिए भारतीय महिला वैदिक ज्योतिषी',
     },
     intro: {
-      en: 'Whether you are an international student navigating uncertainty, a working professional waiting on long-term stability, or sorting through a marriage question far from family, Bulbul Joshi offers calm, private guidance tailored to Canadian hours.',
-      hi: 'चाहे आप कनाडा में छात्रा हों, करियर स्थिरता की प्रतीक्षा कर रही हों या परिवार से दूर किसी रिश्ते को लेकर परेशान हों—कनाडाई समय के अनुसार एस्ट्रो बुलबुल जोशी से शांत परामर्श लें।',
+      en: 'Whether you are an international student navigating uncertainty, a working professional waiting on long-term stability, or sorting through a marriage question far from family, Aaradhya offers calm, private guidance tailored to Canadian hours.',
+      hi: 'चाहे आप कनाडा में छात्रा हों, करियर स्थिरता की प्रतीक्षा कर रही हों या परिवार से दूर किसी रिश्ते को लेकर परेशान हों—कनाडाई समय के अनुसार एस्ट्रो आराध्या से शांत परामर्श लें।',
     },
     localFocusTitle: {
       en: 'Topics Women in Canada Ask About Most',
@@ -366,8 +366,8 @@ export const INTERNATIONAL_MARKETS: CountryMarketData[] = [
       },
     ],
     whatsappPrompt: {
-      en: 'Namaste Bulbul Joshi Ji, I am reaching out from Canada for a private consultation.',
-      hi: 'नमस्ते बुलबुल जोशी जी, मैं कनाडा से गोपनीय ज्योतिष परामर्श के लिए संपर्क कर रही हूँ।',
+      en: 'Namaste Aaradhya Ji, I am reaching out from Canada for a private consultation.',
+      hi: 'नमस्ते आराध्या जी, मैं कनाडा से गोपनीय ज्योतिष परामर्श के लिए संपर्क कर रही हूँ।',
     },
   },
   {
@@ -400,7 +400,7 @@ export const INTERNATIONAL_MARKETS: CountryMarketData[] = [
     },
     seoDescription: {
       en: 'Confidential woman-to-woman Vedic astrology for Indian women in Melbourne, Sydney, Brisbane & Perth. Comfortable AEST/AWST afternoon & evening calls.',
-      hi: 'मेलबर्न, सिडनी, ब्रिस्बेन व पर्थ की महिलाओं हेतु एस्ट्रो बुलबुल जोशी द्वारा ऑनलाइन वैदिक ज्योतिष—प्रेम विवाह, दांपत्य शांति व करियर स्पष्टता।',
+      hi: 'मेलबर्न, सिडनी, ब्रिस्बेन व पर्थ की महिलाओं हेतु एस्ट्रो आराध्या द्वारा ऑनलाइन वैदिक ज्योतिष—प्रेम विवाह, दांपत्य शांति व करियर स्पष्टता।',
     },
     kicker: {
       en: 'AUSTRALIA · MELBOURNE, SYDNEY & PERTH',
@@ -412,8 +412,8 @@ export const INTERNATIONAL_MARKETS: CountryMarketData[] = [
       hi: 'ऑस्ट्रेलिया में महिलाओं के लिए भारतीय महिला ज्योतिषी',
     },
     intro: {
-      en: 'With an easy afternoon and evening overlap across Melbourne, Sydney, Brisbane, and Perth, connecting privately with Astro Bulbul Joshi feels calm, supportive, and completely judgment-free.',
-      hi: 'मेलबर्न, सिडनी, ब्रिस्बेन और पर्थ के लिए दोपहर व शाम का सहज समय उपलब्ध है—जहाँ आप बिना किसी संकोच के एस्ट्रो बुलबुल जोशी से शांत और गोपनीय परामर्श ले सकती हैं।',
+      en: 'With an easy afternoon and evening overlap across Melbourne, Sydney, Brisbane, and Perth, connecting privately with Astro Aaradhya feels calm, supportive, and completely judgment-free.',
+      hi: 'मेलबर्न, सिडनी, ब्रिस्बेन और पर्थ के लिए दोपहर व शाम का सहज समय उपलब्ध है—जहाँ आप बिना किसी संकोच के एस्ट्रो आराध्या से शांत और गोपनीय परामर्श ले सकती हैं।',
     },
     localFocusTitle: {
       en: 'Common Readings Requested Across Australia',
@@ -463,8 +463,8 @@ export const INTERNATIONAL_MARKETS: CountryMarketData[] = [
       },
     ],
     whatsappPrompt: {
-      en: 'Namaste Bulbul Joshi Ji, I am reaching out from Australia for a private women-only astrology consultation.',
-      hi: 'नमस्ते बुलबुल जोशी जी, मैं ऑस्ट्रेलिया से गोपनीय महिला ज्योतिष परामर्श के लिए संपर्क कर रही हूँ।',
+      en: 'Namaste Aaradhya Ji, I am reaching out from Australia for a private women-only astrology consultation.',
+      hi: 'नमस्ते आराध्या जी, मैं ऑस्ट्रेलिया से गोपनीय महिला ज्योतिष परामर्श के लिए संपर्क कर रही हूँ।',
     },
   },
   {
@@ -509,7 +509,7 @@ export const INTERNATIONAL_MARKETS: CountryMarketData[] = [
     },
     seoDescription: {
       en: 'Woman-to-woman Indian Vedic astrology in the USA—New York, Bay Area, Dallas & Chicago. Private guidance on love marriage, Kundli, career & peace.',
-      hi: 'न्यूयॉर्क, बे एरिया, डलास व पूरे USA की महिलाओं हेतु एस्ट्रो बुलबुल जोशी द्वारा गोपनीय वैदिक ज्योतिष—प्रेम विवाह, कुंडली, करियर व शांति।',
+      hi: 'न्यूयॉर्क, बे एरिया, डलास व पूरे USA की महिलाओं हेतु एस्ट्रो आराध्या द्वारा गोपनीय वैदिक ज्योतिष—प्रेम विवाह, कुंडली, करियर व शांति।',
     },
     kicker: {
       en: 'UNITED STATES · COAST TO COAST',
@@ -572,8 +572,8 @@ export const INTERNATIONAL_MARKETS: CountryMarketData[] = [
       },
     ],
     whatsappPrompt: {
-      en: 'Namaste Bulbul Joshi Ji, I am reaching out from the USA for a private Vedic astrology consultation.',
-      hi: 'नमस्ते बुलबुल जोशी जी, मैं अमेरिका (USA) से गोपनीय ज्योतिष परामर्श के लिए संपर्क कर रही हूँ।',
+      en: 'Namaste Aaradhya Ji, I am reaching out from the USA for a private Vedic astrology consultation.',
+      hi: 'नमस्ते आराध्या जी, मैं अमेरिका (USA) से गोपनीय ज्योतिष परामर्श के लिए संपर्क कर रही हूँ।',
     },
   },
   {
@@ -600,7 +600,7 @@ export const INTERNATIONAL_MARKETS: CountryMarketData[] = [
     },
     seoDescription: {
       en: '100% private woman-to-woman Vedic astrology in Dubai, Abu Dhabi & Sharjah. Easy GST call slots for love marriage, married life, career & peace.',
-      hi: 'दुबई, अबू धाबी व शारजाह की महिलाओं हेतु एस्ट्रो बुलबुल जोशी द्वारा गोपनीय वैदिक ज्योतिष—प्रेम विवाह, दांपत्य शांति, करियर व मानसिक सुकून।',
+      hi: 'दुबई, अबू धाबी व शारजाह की महिलाओं हेतु एस्ट्रो आराध्या द्वारा गोपनीय वैदिक ज्योतिष—प्रेम विवाह, दांपत्य शांति, करियर व मानसिक सुकून।',
     },
     kicker: {
       en: 'UAE · DUBAI, ABU DHABI & SHARJAH',
@@ -612,8 +612,8 @@ export const INTERNATIONAL_MARKETS: CountryMarketData[] = [
       hi: 'दुबई व UAE की महिलाओं के लिए भारतीय महिला ज्योतिषी',
     },
     intro: {
-      en: 'With only a 90-minute difference from India, speaking privately with Astro Bulbul Joshi from Dubai, Abu Dhabi, or Sharjah is effortless—in calm English, Hindi, or Hinglish with complete confidentiality.',
-      hi: 'भारत से केवल डेढ़ घंटे के समय अंतर के कारण दुबई, अबू धाबी या शारजाह से एस्ट्रो बुलबुल जोशी के साथ गोपनीय परामर्श लेना बेहद सहज है—अंग्रेज़ी, हिंदी या हिंग्लिश में।',
+      en: 'With only a 90-minute difference from India, speaking privately with Astro Aaradhya from Dubai, Abu Dhabi, or Sharjah is effortless—in calm English, Hindi, or Hinglish with complete confidentiality.',
+      hi: 'भारत से केवल डेढ़ घंटे के समय अंतर के कारण दुबई, अबू धाबी या शारजाह से एस्ट्रो आराध्या के साथ गोपनीय परामर्श लेना बेहद सहज है—अंग्रेज़ी, हिंदी या हिंग्लिश में।',
     },
     localFocusTitle: {
       en: 'Common Support Areas for Women in the UAE',
@@ -663,8 +663,8 @@ export const INTERNATIONAL_MARKETS: CountryMarketData[] = [
       },
     ],
     whatsappPrompt: {
-      en: 'Namaste Bulbul Joshi Ji, I am reaching out from Dubai/UAE for a private astrology consultation.',
-      hi: 'नमस्ते बुलबुल जोशी जी, मैं दुबई/UAE से गोपनीय ज्योतिष परामर्श के लिए संपर्क कर रही हूँ।',
+      en: 'Namaste Aaradhya Ji, I am reaching out from Dubai/UAE for a private astrology consultation.',
+      hi: 'नमस्ते आराध्या जी, मैं दुबई/UAE से गोपनीय ज्योतिष परामर्श के लिए संपर्क कर रही हूँ।',
     },
   },
 ];

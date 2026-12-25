@@ -11,8 +11,8 @@ export function WhatsAppFloatButton() {
 
   const href = buildWhatsAppUrl(
     language === 'hi'
-      ? 'नमस्ते बुलबुल जोशी जी, मुझे दिव्य ब्रह्माण्ड से ज्योतिष परामर्श / कुंडली मिलान की जानकारी चाहिए।'
-      : 'Namaste Bulbul Joshi Ji, I would like astrology, love match, or Kundli guidance.'
+      ? 'नमस्ते आराध्या जी, मुझे दिव्य ब्रह्माण्ड से ज्योतिष परामर्श / कुंडली मिलान की जानकारी चाहिए।'
+      : 'Namaste Aaradhya Ji, I would like astrology, love match, or Kundli guidance.'
   );
 
   return (
@@ -20,13 +20,13 @@ export function WhatsAppFloatButton() {
       {open && (
         <div
           role="dialog"
-          aria-label={language === 'hi' ? 'बुलबुल जोशी से तुरंत जुड़ें' : 'Quick actions with Bulbul Joshi'}
+          aria-label={language === 'hi' ? 'आराध्या से तुरंत जुड़ें' : 'Quick actions with Aaradhya'}
           className="w-[270px] rounded-2xl border border-[#C89535]/50 bg-[#FFFDF9] p-4 shadow-[0_18px_40px_-14px_rgba(35,25,54,0.32)] space-y-3"
         >
           <div className="flex items-center gap-3 pb-3 border-b border-[#C89535]/20">
             <img
-              src="/images/astro-bulbul-logo.webp"
-              alt="Astro Bulbul Joshi"
+              src="/images/astro-aaradhya-logo.webp"
+              alt="Astro Aaradhya"
               width={64}
               height={64}
               loading="lazy"
@@ -102,8 +102,8 @@ export function WhatsAppFloatButton() {
         className="inline-flex items-center gap-2 min-h-[44px] sm:min-h-[46px] pl-1.5 pr-3 sm:pr-3.5 py-1.5 rounded-full bg-[#241937]/95 backdrop-blur-sm text-[#FCF7ED] hover:bg-[#352650] border border-[#C89535]/55 shadow-[0_10px_24px_-8px_rgba(36,25,55,0.45)] transition-colors whitespace-nowrap cursor-pointer"
       >
         <img
-          src="/images/astro-bulbul-logo.webp"
-          alt={language === 'hi' ? 'एस्ट्रो बुलबुल जोशी लोगो' : 'Astro Bulbul Joshi crest'}
+          src="/images/astro-aaradhya-logo.webp"
+          alt={language === 'hi' ? 'एस्ट्रो आराध्या लोगो' : 'Astro Aaradhya crest'}
           width={48}
           height={48}
           loading="lazy"

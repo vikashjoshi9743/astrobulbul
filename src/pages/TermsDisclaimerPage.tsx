@@ -53,7 +53,7 @@ const TERMS_SECTIONS = [
       hi: '4. समय परिवर्तन (Reschedule) व रद्द करने की नीति',
     },
     body: {
-      en: 'Life schedules change unexpectedly—especially across time zones. You may reschedule your confirmed appointment slot by notifying us on WhatsApp at least 4 hours prior to your scheduled call at no inconvenience. If Astro Bulbul Joshi needs to adjust a slot due to unforeseen circumstances, you will be informed promptly with priority alternatives.',
+      en: 'Life schedules change unexpectedly—especially across time zones. You may reschedule your confirmed appointment slot by notifying us on WhatsApp at least 4 hours prior to your scheduled call at no inconvenience. If Astro Aaradhya needs to adjust a slot due to unforeseen circumstances, you will be informed promptly with priority alternatives.',
       hi: 'यदि किसी कारणवश आप तय समय पर कॉल न ले सकें, तो कम से कम 4 घंटे पहले WhatsApp पर सूचित करके नया समय ले सकती हैं। किसी अपरिहार्य स्थिति में यदि हमारी ओर से समय बदलना पड़े तो आपको तुरंत सूचना व प्राथमिकता वाला नया स्लॉट दिया जाएगा।',
     },
   },
@@ -64,7 +64,7 @@ const TERMS_SECTIONS = [
       hi: '5. सामग्री एवं गोपनीयता',
     },
     body: {
-      en: 'All written text, visual design, brand artwork, and custom consultation summaries on DIVINE UNIVERSE belong to DIVINE UNIVERSE and may not be copied, scraped, or republished without written consent. Likewise, personal readings shared with you remain private between you and Astro Bulbul Joshi.',
+      en: 'All written text, visual design, brand artwork, and custom consultation summaries on DIVINE UNIVERSE belong to DIVINE UNIVERSE and may not be copied, scraped, or republished without written consent. Likewise, personal readings shared with you remain private between you and Astro Aaradhya.',
       hi: 'इस वेबसाइट की सभी सामग्री, डिज़ाइन, चित्र और परामर्श सारांश DIVINE UNIVERSE की संपत्ति हैं। बिना लिखित अनुमति इन्हें कॉपी या पुनः प्रकाशित नहीं किया जा सकता। आपकी निजी रीडिंग भी पूर्णतः गोपनीय रखी जाती है।',
     },
   },
@@ -90,7 +90,7 @@ export function TermsDisclaimerPage() {
       : 'Terms, Conditions & Astrology Disclaimer | DIVINE UNIVERSE',
     language === 'hi'
       ? 'DIVINE UNIVERSE के उपयोग की शर्तें, ज्योतिष मार्गदर्शन अस्वीकरण, समय परिवर्तन नियम और संपर्क विवरण।'
-      : 'Terms of Service, astrology guidance disclaimer, rescheduling policy, and respectful use guidelines for DIVINE UNIVERSE by Astro Bulbul Joshi.',
+      : 'Terms of Service, astrology guidance disclaimer, rescheduling policy, and respectful use guidelines for DIVINE UNIVERSE by Astro Aaradhya.',
     { lang: language }
   );
 

@@ -59,8 +59,8 @@ export function QuickProblemsMarquee() {
     const label = t(item.title);
     const waUrl = buildWhatsAppUrl(
       isHi
-        ? `नमस्ते बुलबुल जोशी जी, मुझे "${item.title.hi}" के बारे में निजी मार्गदर्शन चाहिए।`
-        : `Namaste Bulbul Joshi Ji, I would like private guidance about "${item.title.en}".`
+        ? `नमस्ते आराध्या जी, मुझे "${item.title.hi}" के बारे में निजी मार्गदर्शन चाहिए।`
+        : `Namaste Aaradhya Ji, I would like private guidance about "${item.title.en}".`
     );
 
     return (

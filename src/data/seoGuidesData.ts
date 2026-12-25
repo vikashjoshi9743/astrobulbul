@@ -48,8 +48,8 @@ export const SEO_GUIDES: SeoGuideArticle[] = [
       hi: 'मांगलिक दोष: भ्रम बनाम सच्चाई — बेटियों व परिवारों के लिए सरल मार्गदर्शन',
     },
     seoTitle: {
-      en: 'Manglik Dosha Myth vs Reality for Women | Bulbul Joshi',
-      hi: 'मांगलिक दोष: भ्रम बनाम सच्चाई | एस्ट्रो बुलबुल जोशी',
+      en: 'Manglik Dosha Myth vs Reality for Women | Astro Aaradhya',
+      hi: 'मांगलिक दोष: भ्रम बनाम सच्चाई | एस्ट्रो आराध्या',
     },
     seoDescription: {
       en: 'Understand Manglik Dosha calmly without fear. Learn how classical Navamsha checks and cancellation rules protect good relationships for women.',
@@ -265,7 +265,7 @@ export const SEO_GUIDES: SeoGuideArticle[] = [
       hi: 'ब्रेकअप के बाद संभलना: बिना झूठी उम्मीद के सच्ची स्पष्टता',
     },
     seoTitle: {
-      en: 'Healing After Breakup: Honest Clarity | Bulbul Joshi',
+      en: 'Healing After Breakup: Honest Clarity | Astro Aaradhya',
       hi: 'ब्रेकअप के बाद मन की शांति व स्पष्टता | गाइड',
     },
     seoDescription: {
@@ -336,8 +336,8 @@ export const SEO_GUIDES: SeoGuideArticle[] = [
       hi: '36 गुण मिलान: स्कोर के अलावा किन बातों पर ध्यान देना ज़रूरी है',
     },
     seoTitle: {
-      en: '36-Guna Kundli Matching Guide for Women | Bulbul Joshi',
-      hi: '36 गुण मिलान गाइड | एस्ट्रो बुलबुल जोशी',
+      en: '36-Guna Kundli Matching Guide for Women | Astro Aaradhya',
+      hi: '36 गुण मिलान गाइड | एस्ट्रो आराध्या',
     },
     seoDescription: {
       en: 'Learn what Ashtakoota 36-Guna matching measures—and why Navamsha, Venus, Moon emotional harmony, and real communication matter far more than one number.',
@@ -411,8 +411,8 @@ export const SEO_GUIDES: SeoGuideArticle[] = [
       hi: 'करियर उन्नति व जॉब बदलने का सही समय: दशम भाव को सरल भाषा में समझें',
     },
     seoTitle: {
-      en: 'Career & Job Change Timing Astrology | Bulbul Joshi',
-      hi: 'करियर व जॉब बदलने का सही समय | एस्ट्रो बुलबुल जोशी',
+      en: 'Career & Job Change Timing Astrology | Astro Aaradhya',
+      hi: 'करियर व जॉब बदलने का सही समय | एस्ट्रो आराध्या',
     },
     seoDescription: {
       en: 'Explore how Vimshottari Dasha, Saturn transits, and Jupiter support clarify job switches, promotions, business starts, and financial independence for women.',
@@ -482,8 +482,8 @@ export const SEO_GUIDES: SeoGuideArticle[] = [
       hi: 'वैवाहिक जीवन में बढ़ती दूरी? प्रतिक्रिया से पहले शांत वैदिक दृष्टिकोण',
     },
     seoTitle: {
-      en: 'Married Life Emotional Distance Guide | Bulbul Joshi',
-      hi: 'वैवाहिक जीवन में भावनात्मक दूरी गाइड | एस्ट्रो बुलबुल जोशी',
+      en: 'Married Life Emotional Distance Guide | Astro Aaradhya',
+      hi: 'वैवाहिक जीवन में भावनात्मक दूरी गाइड | एस्ट्रो आराध्या',
     },
     seoDescription: {
       en: 'A gentle, non-judgmental guide for women facing silence, misunderstandings, or emotional distance in marriage—blending calm Vedic timing with healthy boundaries.',
@@ -525,8 +525,8 @@ export const SEO_GUIDES: SeoGuideArticle[] = [
         hi: 'क्या मेरा वैवाहिक परामर्श परिवार से पूरी तरह गोपनीय रहता है?',
       },
       a: {
-        en: 'Yes. Every consultation is conducted privately woman-to-woman with Astro Bulbul Joshi only. Notes are never shared with spouses or relatives.',
-        hi: 'हाँ। प्रत्येक परामर्श पूरी तरह गोपनीय रूप से केवल एस्ट्रो बुलबुल जोशी के साथ महिला-से-महिला संवाद में होता है।',
+        en: 'Yes. Every consultation is conducted privately woman-to-woman with Astro Aaradhya only. Notes are never shared with spouses or relatives.',
+        hi: 'हाँ। प्रत्येक परामर्श पूरी तरह गोपनीय रूप से केवल एस्ट्रो आराध्या के साथ महिला-से-महिला संवाद में होता है।',
       },
     },
     relatedServicePath: `${ROUTES.services}?category=married-life`,
@@ -553,8 +553,8 @@ export const SEO_GUIDES: SeoGuideArticle[] = [
       hi: 'प्रेम विवाह और परिवार की सहमति: सही समय पर शांत संवाद कैसे करें',
     },
     seoTitle: {
-      en: 'Love Marriage Family Approval Astrology | Bulbul Joshi',
-      hi: 'प्रेम विवाह व परिवार सहमति गाइड | एस्ट्रो बुलबुल जोशी',
+      en: 'Love Marriage Family Approval Astrology | Astro Aaradhya',
+      hi: 'प्रेम विवाह व परिवार सहमति गाइड | एस्ट्रो आराध्या',
     },
     seoDescription: {
       en: 'Learn how 4th, 5th, and 7th house periods help women choose calmer, more receptive windows to discuss love marriage respectfully with parents.',

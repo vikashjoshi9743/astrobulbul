@@ -128,8 +128,8 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
 
   const whatsappUrl = buildWhatsAppUrl(
     isHi
-      ? `नमस्ते बुलबुल जोशी जी, मैं आज का फ़्री 10-मिनट पहला परिचय कॉल बुक करना चाहती हूँ।\nनाम: ${name.trim()}\nमुख्य विषय: ${t(selectedCategory.title)}\nWhatsApp नंबर: ${phone.trim()}`
-      : `Namaste Bulbul Joshi Ji, I would like to request my Free 10-Min First Clarity Intro.\nName: ${name.trim()}\nTopic: ${selectedCategory.title.en}\nWhatsApp: ${phone.trim()}`
+      ? `नमस्ते आराध्या जी, मैं आज का फ़्री 10-मिनट पहला परिचय कॉल बुक करना चाहती हूँ।\nनाम: ${name.trim()}\nमुख्य विषय: ${t(selectedCategory.title)}\nWhatsApp नंबर: ${phone.trim()}`
+      : `Namaste Aaradhya Ji, I would like to request my Free 10-Min First Clarity Intro.\nName: ${name.trim()}\nTopic: ${selectedCategory.title.en}\nWhatsApp: ${phone.trim()}`
   );
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
@@ -265,8 +265,8 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
                         }`}
                       >
                         {isHi
-                          ? 'नीचे हरे बटन पर क्लिक करके बुलबुल जोशी जी को WhatsApp पर अपना विवरण भेजें—कोई शुल्क नहीं।'
-                          : 'Tap below to send your details straight to Bulbul Joshi Ji on WhatsApp.'}
+                          ? 'नीचे हरे बटन पर क्लिक करके आराध्या जी को WhatsApp पर अपना विवरण भेजें—कोई शुल्क नहीं।'
+                          : 'Tap below to send your details straight to Aaradhya Ji on WhatsApp.'}
                       </p>
                     </div>
                     <a

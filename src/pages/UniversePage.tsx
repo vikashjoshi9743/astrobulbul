@@ -96,10 +96,10 @@ const HERITAGE_CHAPTERS = [
       hi: 'प्रेम विवाह एवं कुंडली परामर्श',
     },
     description: {
-      en: 'Connect with Astro Bulbul Joshi for Kundli matching, relationship clarity, Tarot, and practical home Vastu harmony.',
-      hi: 'प्रेम विवाह समाधान, अष्टकूट मिलान, टैरो और सरल गृह वास्तु संतुलन हेतु एस्ट्रो बुलबुल जोशी से जुड़ें।',
+      en: 'Connect with Astro Aaradhya for Kundli matching, relationship clarity, Tarot, and practical home Vastu harmony.',
+      hi: 'प्रेम विवाह समाधान, अष्टकूट मिलान, टैरो और सरल गृह वास्तु संतुलन हेतु एस्ट्रो आराध्या से जुड़ें।',
     },
-    cta: { en: 'Talk to Bulbul Joshi', hi: 'बुलबुल जोशी से बात करें' },
+    cta: { en: 'Talk to Aaradhya', hi: 'आराध्या से बात करें' },
   },
 ] as const;
 
@@ -113,7 +113,7 @@ export function UniversePage() {
       : 'Vedic Brahmand & Cosmic Heritage — DIVINE UNIVERSE',
     language === 'hi'
       ? 'प्राचीन वैदिक ब्रह्मांड विज्ञान, नवग्रह संतुलन और आत्म-शांति के मार्ग को शांत व सरल रूप में जानें।'
-      : 'Explore the heritage of Vedic cosmology, planetary harmony, and timeless spiritual wisdom curated by Astro Bulbul Joshi.',
+      : 'Explore the heritage of Vedic cosmology, planetary harmony, and timeless spiritual wisdom curated by Astro Aaradhya.',
     { lang: language }
   );
 
@@ -266,7 +266,7 @@ export function UniversePage() {
             </div>
 
             <Button to={ROUTES.services} variant="primary" size="lg">
-              <span>{language === 'hi' ? 'बुलबुल जोशी से परामर्श लें' : 'Consult Bulbul Joshi'}</span>
+              <span>{language === 'hi' ? 'आराध्या से परामर्श लें' : 'Consult Aaradhya'}</span>
               <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
             </Button>
           </div>

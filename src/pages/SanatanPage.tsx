@@ -45,8 +45,8 @@ export function SanatanPage() {
         }
         description={
           language === 'hi'
-            ? 'ज्योतिषाचार्य एस्ट्रो बुलबुल जोशी के साथ अपनी जन्म कुंडली, प्रेम विवाह, टैरो-अंकज्योतिष, वास्तु और ग्रह गोचर को सरल, सटीक और सकारात्मक रूप में समझें।'
-            : 'Explore practical Jyotish guidance with Astro Bulbul Joshi—covering Kundli analysis, Love & Marriage harmony, Tarot & Numerology, Vastu Shastra, and gentle planetary mantras.'
+            ? 'ज्योतिषाचार्य एस्ट्रो आराध्या के साथ अपनी जन्म कुंडली, प्रेम विवाह, टैरो-अंकज्योतिष, वास्तु और ग्रह गोचर को सरल, सटीक और सकारात्मक रूप में समझें।'
+            : 'Explore practical Jyotish guidance with Astro Aaradhya—covering Kundli analysis, Love & Marriage harmony, Tarot & Numerology, Vastu Shastra, and gentle planetary mantras.'
         }
         imageSrc={ASTROLOGY_BANNER_IMAGE}
         imageAlt={
@@ -89,7 +89,7 @@ export function SanatanPage() {
             subtitle={
               language === 'hi'
                 ? 'नीचे किसी भी सेवा कार्ड पर क्लिक करें और उसका विवरण, समय अवधि तथा मुख्य लाभ देखें।'
-                : 'Select any specialty below to view what is covered during your personal 1-on-1 reading with Astro Bulbul Joshi.'
+                : 'Select any specialty below to view what is covered during your personal 1-on-1 reading with Astro Aaradhya.'
             }
           />
 

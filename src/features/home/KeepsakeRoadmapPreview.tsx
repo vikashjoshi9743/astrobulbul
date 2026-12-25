@@ -223,7 +223,7 @@ export function KeepsakeRoadmapPreview() {
               subtitle={
                 isHi
                   ? 'नीचे नमूना झलक देखें—हर महिला को कॉल के बाद उसकी परिस्थिति के अनुसार निजी लिखित सारांश व सरल दैनिक आदतें मिलती हैं।'
-                  : 'No scary computer printouts or red dosha warnings. Preview the calm, personal guidance letter you receive on WhatsApp or PDF after speaking with Bulbul Joshi.'
+                  : 'No scary computer printouts or red dosha warnings. Preview the calm, personal guidance letter you receive on WhatsApp or PDF after speaking with Aaradhya.'
               }
             />
           </div>
@@ -350,8 +350,8 @@ export function KeepsakeRoadmapPreview() {
                 <a
                   href={buildWhatsAppUrl(
                     isHi
-                      ? `नमस्ते बुलबुल जोशी जी, मैंने "${t(activeTab.label)}" नमूना पत्रिका देखी है और निजी परामर्श लेना चाहती हूँ।`
-                      : `Namaste Bulbul Joshi Ji, I saw the sample ${activeTab.label.en} letter and would love a private reading.`
+                      ? `नमस्ते आराध्या जी, मैंने "${t(activeTab.label)}" नमूना पत्रिका देखी है और निजी परामर्श लेना चाहती हूँ।`
+                      : `Namaste Aaradhya Ji, I saw the sample ${activeTab.label.en} letter and would love a private reading.`
                   )}
                   target="_blank"
                   rel="noopener noreferrer"

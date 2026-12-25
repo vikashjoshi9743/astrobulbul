@@ -16,8 +16,8 @@ const SAFE_SPACE_PROMISES = [
       hi: 'केवल महिला-से-महिला संवाद',
     },
     desc: {
-      en: 'Every reading is personally conducted by Astro Bulbul Joshi. You will never be handed to male staff, strangers, or call-center agents.',
-      hi: 'प्रत्येक परामर्श स्वयं एस्ट्रो बुलबुल जोशी द्वारा लिया जाता है। किसी पुरुष स्टाफ या कॉल-सेंटर से कभी बात नहीं कराई जाती।',
+      en: 'Every reading is personally conducted by Astro Aaradhya. You will never be handed to male staff, strangers, or call-center agents.',
+      hi: 'प्रत्येक परामर्श स्वयं एस्ट्रो आराध्या द्वारा लिया जाता है। किसी पुरुष स्टाफ या कॉल-सेंटर से कभी बात नहीं कराई जाती।',
     },
   },
   {
@@ -63,8 +63,8 @@ export function WomenSafeSpaceSection() {
 
   const waUrl = buildWhatsAppUrl(
     language === 'hi'
-      ? 'नमस्ते बुलबुल जोशी जी, मैं एक निजी व गोपनीय महिला परामर्श के लिए बात करना चाहती हूँ।'
-      : 'Namaste Bulbul Joshi Ji, I am looking for a private women-only astrology reading.'
+      ? 'नमस्ते आराध्या जी, मैं एक निजी व गोपनीय महिला परामर्श के लिए बात करना चाहती हूँ।'
+      : 'Namaste Aaradhya Ji, I am looking for a private women-only astrology reading.'
   );
 
   return (
@@ -91,8 +91,8 @@ export function WomenSafeSpaceSection() {
                 }
                 subtitle={
                   language === 'hi'
-                    ? 'भारत और विदेश की ४,८००+ महिलाओं व लड़कियों ने अपने सबसे निजी निर्णयों के लिए एस्ट्रो बुलबुल जोशी पर भरोसा किया है।'
-                    : 'Over 4,800 women and girls across India and 28 countries trust Astro Bulbul Joshi with their most personal love, marriage, family, and career questions.'
+                    ? 'भारत और विदेश की ४,८००+ महिलाओं व लड़कियों ने अपने सबसे निजी निर्णयों के लिए एस्ट्रो आराध्या पर भरोसा किया है।'
+                    : 'Over 4,800 women and girls across India and 28 countries trust Astro Aaradhya with their most personal love, marriage, family, and career questions.'
                 }
               />
             </div>
@@ -151,8 +151,8 @@ export function WomenSafeSpaceSection() {
               <Lock className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
               <span>
                 {language === 'hi'
-                  ? 'आपका संदेश केवल एस्ट्रो बुलबुल जोशी पढ़ती हैं · जानकारी अनुरोध पर हटा दी जाती है'
-                  : 'Read personally by Astro Bulbul Joshi only · Deleted anytime on request'}
+                  ? 'आपका संदेश केवल एस्ट्रो आराध्या पढ़ती हैं · जानकारी अनुरोध पर हटा दी जाती है'
+                  : 'Read personally by Astro Aaradhya only · Deleted anytime on request'}
               </span>
             </p>
             <Link

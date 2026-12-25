@@ -25,8 +25,8 @@ export function Footer() {
               className="group inline-flex items-center gap-2.5 sm:gap-3 max-w-full rounded-lg focus-visible:outline-2 focus-visible:outline-[#E6C272]"
             >
               <img
-                src="/images/astro-bulbul-logo.webp"
-                alt="Astro Bulbul Joshi Logo"
+                src="/images/astro-aaradhya-logo.webp"
+                alt="Astro Aaradhya Logo"
                 width={256}
                 height={256}
                 decoding="async"
@@ -34,7 +34,7 @@ export function Footer() {
               />
               <span className="flex flex-col min-w-0 leading-tight">
                 <span className="font-editorial font-bold text-[#FCF7ED] group-hover:text-[#E6C272] transition-colors text-[14px] max-[339px]:text-[13px] sm:text-[17px] tracking-[0.06em] sm:tracking-[0.08em]">
-                  ASTRO BULBUL JOSHI
+                  ASTRO AARADHYA
                 </span>
                 <span className="mt-1 text-[10px] sm:text-[10.5px] font-medium uppercase tracking-[0.08em] sm:tracking-[0.11em] text-[#E6C272]/90 leading-[1.3]">
                   Vedic Astrology &amp; Relationship Guidance

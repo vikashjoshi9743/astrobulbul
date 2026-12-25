@@ -223,7 +223,7 @@ export const IMPACT_STATS: readonly ImpactStatItem[] = [
     id: 'privacy',
     value: '100%',
     label: { en: 'Private & Women-Only', hi: 'पूर्णतः गोपनीय मंच' },
-    sublabel: { en: 'Direct with Bulbul Joshi', hi: 'सीधे बुलबुल जोशी से संवाद' },
+    sublabel: { en: 'Direct with Aaradhya', hi: 'सीधे आराध्या से संवाद' },
   },
   {
     id: 'charts',
@@ -298,8 +298,8 @@ export const CONSULTATION_STEPS: readonly ConsultationStepItem[] = [
     sanskrit: 'सूक्ष्म गणना',
     title: { en: 'Manual Chart Study', hi: 'व्यक्तिगत कुंडली अध्ययन' },
     description: {
-      en: 'Bulbul Joshi studies your Lagna, Moon, D9 Navamsha, Dasha timeline, and planetary transits carefully before the call.',
-      hi: 'कॉल से पहले बुलबुल जोशी जी आपके लग्न, चंद्र, नवांश, दशा और वर्तमान गोचर का गहन अध्ययन करती हैं।',
+      en: 'Aaradhya studies your Lagna, Moon, D9 Navamsha, Dasha timeline, and planetary transits carefully before the call.',
+      hi: 'कॉल से पहले आराध्या जी आपके लग्न, चंद्र, नवांश, दशा और वर्तमान गोचर का गहन अध्ययन करती हैं।',
     },
   },
   {
@@ -334,8 +334,8 @@ export const CLIENT_REVIEWS: readonly ClientReviewItem[] = [
     dateLabel: { en: 'Sample Preview', hi: 'नमूना अनुभव' },
     avatar: '/src/assets/images/client_avatar_ananya_1797591110627.webp',
     quote: {
-      en: 'I booked from Southall during a confusing phase of my relationship. Bulbul Joshi explained our Venus-Jupiter timing so calmly—zero fear, just honest clarity. Both our families finally spoke peacefully.',
-      hi: 'मैंने लंदन के साउथॉल से अपने रिश्ते के उलझे समय में परामर्श लिया। बुलबुल जोशी जी ने बिना किसी डर के शुभ समय समझाया और दोनों परिवार शांत भाव से मान गए।',
+      en: 'I booked from Southall during a confusing phase of my relationship. Aaradhya explained our Venus-Jupiter timing so calmly—zero fear, just honest clarity. Both our families finally spoke peacefully.',
+      hi: 'मैंने लंदन के साउथॉल से अपने रिश्ते के उलझे समय में परामर्श लिया। आराध्या जी ने बिना किसी डर के शुभ समय समझाया और दोनों परिवार शांत भाव से मान गए।',
     },
   },
   {
@@ -379,8 +379,8 @@ export const CLIENT_REVIEWS: readonly ClientReviewItem[] = [
     dateLabel: { en: 'Sample Preview', hi: 'नमूना अनुभव' },
     avatar: '/src/assets/images/client_avatar_kavya_1797591115237.webp',
     quote: {
-      en: 'Another reading scared my parents about Manglik Dosha. Bulbul Joshi explained our Navamsha clearly in English and Punjabi-friendly warmth so our whole family in Brampton felt reassured.',
-      hi: 'पहले किसी ने मांगलिक दोष से माता-पिता को डरा दिया था। बुलबुल जोशी जी ने नवांश को सरलता से समझाया जिससे ब्रैम्पटन में पूरा परिवार निश्चिंत हुआ।',
+      en: 'Another reading scared my parents about Manglik Dosha. Aaradhya explained our Navamsha clearly in English and Punjabi-friendly warmth so our whole family in Brampton felt reassured.',
+      hi: 'पहले किसी ने मांगलिक दोष से माता-पिता को डरा दिया था। आराध्या जी ने नवांश को सरलता से समझाया जिससे ब्रैम्पटन में पूरा परिवार निश्चिंत हुआ।',
     },
   },
   {
@@ -491,8 +491,8 @@ export const CLIENT_REVIEWS: readonly ClientReviewItem[] = [
     serviceLabel: { en: 'Janma Kundli & Match', hi: 'कुंडली व मिलान' },
     dateLabel: { en: 'Sample Preview', hi: 'नमूना अनुभव' },
     quote: {
-      en: 'Booking from Kathmandu took less than two minutes on WhatsApp. Bulbul Joshi spoke warm, respectful Hindi and checked both Lagna and Navamsha thoroughly without rushing.',
-      hi: 'काठमांडू से WhatsApp पर जुड़ना बहुत सरल रहा। बुलबुल जोशी जी ने आराम से लग्न व नवांश देखकर प्रेमपूर्वक सभी बातें समझाईं।',
+      en: 'Booking from Kathmandu took less than two minutes on WhatsApp. Aaradhya spoke warm, respectful Hindi and checked both Lagna and Navamsha thoroughly without rushing.',
+      hi: 'काठमांडू से WhatsApp पर जुड़ना बहुत सरल रहा। आराध्या जी ने आराम से लग्न व नवांश देखकर प्रेमपूर्वक सभी बातें समझाईं।',
     },
   },
   {
@@ -547,8 +547,8 @@ export const CLIENT_REVIEWS: readonly ClientReviewItem[] = [
     serviceLabel: { en: 'Family & Vivah Reading', hi: 'परिवार व विवाह परामर्श' },
     dateLabel: { en: 'Sample Preview', hi: 'नमूना अनुभव' },
     quote: {
-      en: 'Even from Fiji, reaching Bulbul Joshi Ji felt warm and personal. Her gentle Hindi explanations reassured both me and my mother about my upcoming marriage plans.',
-      hi: 'फ़िजी से भी बुलबुल जोशी जी के साथ जुड़ना बहुत आत्मीय रहा। उनकी सरल हिन्दी व्याख्या से मुझे और मेरी माँ दोनों को तसल्ली मिली।',
+      en: 'Even from Fiji, reaching Aaradhya Ji felt warm and personal. Her gentle Hindi explanations reassured both me and my mother about my upcoming marriage plans.',
+      hi: 'फ़िजी से भी आराध्या जी के साथ जुड़ना बहुत आत्मीय रहा। उनकी सरल हिन्दी व्याख्या से मुझे और मेरी माँ दोनों को तसल्ली मिली।',
     },
   },
   {
@@ -631,8 +631,8 @@ export const SERVICE_FAQS: readonly FaqItem[] = [
       hi: 'क्या यह ज्योतिष परामर्श केवल महिलाओं और युवतियों के लिए है?',
     },
     answer: {
-      en: 'Yes! This sanctuary is dedicated exclusively to women and young girls. Every chart, question, and WhatsApp message is read personally by Astro Bulbul Joshi—so you can speak freely about love, marriage, family, or career in complete comfort.',
-      hi: 'जी हाँ! यह मंच विशेष रूप से महिलाओं और लड़कियों के लिए बनाया गया है। आपकी प्रत्येक बात और कुंडली स्वयं एस्ट्रो बुलबुल जोशी देखती हैं—ताकि आप बिना किसी झिझक के खुलकर मार्गदर्शन ले सकें।',
+      en: 'Yes! This sanctuary is dedicated exclusively to women and young girls. Every chart, question, and WhatsApp message is read personally by Astro Aaradhya—so you can speak freely about love, marriage, family, or career in complete comfort.',
+      hi: 'जी हाँ! यह मंच विशेष रूप से महिलाओं और लड़कियों के लिए बनाया गया है। आपकी प्रत्येक बात और कुंडली स्वयं एस्ट्रो आराध्या देखती हैं—ताकि आप बिना किसी झिझक के खुलकर मार्गदर्शन ले सकें।',
     },
   },
   {
@@ -686,8 +686,8 @@ export const SERVICE_FAQS: readonly FaqItem[] = [
       hi: 'क्या आप महंगे अनुष्ठान या डरावने उपाय बताती हैं?',
     },
     answer: {
-      en: 'Never. Bulbul Joshi believes in calm, empowering astrology. Remedies focus on gentle daily habits, mantras, colors, practical communication timing, charity, and simple home Vastu balance.',
-      hi: 'कभी नहीं। बुलबुल जोशी जी सकारात्मक और भय-मुक्त ज्योतिष में विश्वास रखती हैं। उपाय सरल मंत्र, शुभ रंग, सही समय और घर के सरल वास्तु संतुलन पर आधारित होते हैं।',
+      en: 'Never. Aaradhya believes in calm, empowering astrology. Remedies focus on gentle daily habits, mantras, colors, practical communication timing, charity, and simple home Vastu balance.',
+      hi: 'कभी नहीं। आराध्या जी सकारात्मक और भय-मुक्त ज्योतिष में विश्वास रखती हैं। उपाय सरल मंत्र, शुभ रंग, सही समय और घर के सरल वास्तु संतुलन पर आधारित होते हैं।',
     },
   },
 ] as const;

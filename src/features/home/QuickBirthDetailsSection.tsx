@@ -32,7 +32,7 @@ export function QuickBirthDetailsSection() {
 
   const whatsappUrl = buildWhatsAppUrl(
     [
-      `Namaste Bulbul Joshi Ji, I am sharing my birth details for guidance:`,
+      `Namaste Aaradhya Ji, I am sharing my birth details for guidance:`,
       submittedRef ? `Ref: ${submittedRef}` : null,
       name ? `Name: ${name}` : null,
       dob ? `DOB: ${dob}` : null,
@@ -63,12 +63,12 @@ export function QuickBirthDetailsSection() {
                   title={
                     language === 'hi'
                       ? 'अपनी जन्म तिथि, समय व प्रश्न भेजें'
-                      : 'Share Your Birth Details With Bulbul Joshi'
+                      : 'Share Your Birth Details With Aaradhya'
                   }
                   subtitle={
                     language === 'hi'
-                      ? 'भारत या विदेश—कहीं से भी अपना विवरण भेजें। यह केवल एस्ट्रो बुलबुल जोशी द्वारा पढ़ा जाता है और आप सीधे WhatsApp पर गोपनीय स्लॉट पा सकती हैं।'
-                      : 'From India or anywhere worldwide—share your birth chart privately. Only Astro Bulbul Joshi reads your details and replies with a calm consultation window.'
+                      ? 'भारत या विदेश—कहीं से भी अपना विवरण भेजें। यह केवल एस्ट्रो आराध्या द्वारा पढ़ा जाता है और आप सीधे WhatsApp पर गोपनीय स्लॉट पा सकती हैं।'
+                      : 'From India or anywhere worldwide—share your birth chart privately. Only Astro Aaradhya reads your details and replies with a calm consultation window.'
                   }
                 />
               </div>
@@ -114,8 +114,8 @@ export function QuickBirthDetailsSection() {
                   </h3>
                   <p className="text-sm text-[#433A4B] max-w-md mx-auto leading-[1.65]">
                     {language === 'hi'
-                      ? 'नीचे दिए WhatsApp बटन पर क्लिक कर एक ही टैप में अपना संपूर्ण विवरण बुलबुल जोशी जी को भेजें।'
-                      : 'Tap below to send your pre-filled birth details straight to Astro Bulbul Joshi on WhatsApp for priority scheduling.'}
+                      ? 'नीचे दिए WhatsApp बटन पर क्लिक कर एक ही टैप में अपना संपूर्ण विवरण आराध्या जी को भेजें।'
+                      : 'Tap below to send your pre-filled birth details straight to Astro Aaradhya on WhatsApp for priority scheduling.'}
                   </p>
                   <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
                     <a
@@ -269,8 +269,8 @@ export function QuickBirthDetailsSection() {
                     <Lock className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                     <span>
                       {language === 'hi'
-                        ? '100% गोपनीय · केवल एस्ट्रो बुलबुल जोशी पढ़ती हैं · कोई स्पैम कॉल नहीं · परिवार से कभी साझा नहीं'
-                        : '100% Private · Read Only by Astro Bulbul Joshi · No Spam Calls · Never Shared With Family'}
+                        ? '100% गोपनीय · केवल एस्ट्रो आराध्या पढ़ती हैं · कोई स्पैम कॉल नहीं · परिवार से कभी साझा नहीं'
+                        : '100% Private · Read Only by Astro Aaradhya · No Spam Calls · Never Shared With Family'}
                     </span>
                   </p>
                 </form>

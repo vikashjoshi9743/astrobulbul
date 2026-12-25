@@ -84,8 +84,8 @@ const TRUST_HIGHLIGHTS = [
       hi: 'केवल महिला-से-महिला गोपनीयता',
     },
     desc: {
-      en: 'Every conversation happens directly with Astro Bulbul Joshi—never handed to male staff, strangers, or promotional call centers.',
-      hi: 'हर परामर्श सीधे एस्ट्रो बुलबुल जोशी से होता है—किसी पुरुष स्टाफ या कॉल-सेंटर से कभी बात नहीं कराई जाती।',
+      en: 'Every conversation happens directly with Astro Aaradhya—never handed to male staff, strangers, or promotional call centers.',
+      hi: 'हर परामर्श सीधे एस्ट्रो आराध्या से होता है—किसी पुरुष स्टाफ या कॉल-सेंटर से कभी बात नहीं कराई जाती।',
     },
     tag: { en: '100% Private', hi: 'पूर्ण गोपनीय' },
   },
@@ -113,8 +113,8 @@ export function ClientReviewsSection({
 
   const feedbackWaUrl = buildWhatsAppUrl(
     isHi
-      ? 'नमस्ते बुलबुल जोशी जी, मैं अपने परामर्श का अनुभव साझा करना चाहती हूँ।'
-      : 'Namaste Bulbul Joshi Ji, I would like to share my honest consultation feedback.'
+      ? 'नमस्ते आराध्या जी, मैं अपने परामर्श का अनुभव साझा करना चाहती हूँ।'
+      : 'Namaste Aaradhya Ji, I would like to share my honest consultation feedback.'
   );
 
   return (
@@ -131,7 +131,7 @@ export function ClientReviewsSection({
             <SectionHeading
               sanskritLabel="गोपनीय परामर्श अनुभव · भारत एवं विदेश"
               kicker={
-                isHi ? 'हमारी परामर्श प्रतिबद्धता' : 'WHY WOMEN CHOOSE ASTRO BULBUL JOSHI'
+                isHi ? 'हमारी परामर्श प्रतिबद्धता' : 'WHY WOMEN CHOOSE ASTRO AARADHYA'
               }
               title={
                 isHi
@@ -141,7 +141,7 @@ export function ClientReviewsSection({
               subtitle={
                 isHi
                   ? 'हम किसी भी काल्पनिक या नकली समीक्षा का उपयोग नहीं करते। यहाँ जानिए कि भारत और विदेश की हर महिला को हर परामर्श में क्या अनुभव मिलता है।'
-                  : 'We believe genuine trust starts with honesty—here is what every woman and girl receives in a private session with Astro Bulbul Joshi.'
+                  : 'We believe genuine trust starts with honesty—here is what every woman and girl receives in a private session with Astro Aaradhya.'
               }
             />
           </div>

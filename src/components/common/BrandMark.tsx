@@ -103,8 +103,8 @@ export function DivineLotusLogoSvg({ className = 'w-9 h-9' }: { className?: stri
 export function BrandMark({ compact = false, iconOnly = false }: BrandMarkProps) {
   const logoImg = (cls: string) => (
     <img
-      src="/images/astro-bulbul-logo.webp"
-      alt="Astro Bulbul Joshi Logo"
+      src="/images/astro-aaradhya-logo.webp"
+      alt="Astro Aaradhya Logo"
       width={256}
       height={256}
       decoding="async"
@@ -125,12 +125,12 @@ export function BrandMark({ compact = false, iconOnly = false }: BrandMarkProps)
       )}
       {compact ? (
         <span className="font-editorial text-[11px] max-[339px]:text-[10px] max-[339px]:leading-[1.15] sm:text-[13px] font-bold tracking-[0.04em] max-[339px]:tracking-[0.01em] sm:tracking-[0.09em] text-[#231936] whitespace-nowrap max-[339px]:whitespace-normal">
-          ASTRO BULBUL JOSHI
+          ASTRO AARADHYA
         </span>
       ) : (
         <span className="flex flex-col leading-none">
           <span className="font-editorial font-bold tracking-[0.09em] text-[#231936] text-[15px] sm:text-[18px] whitespace-nowrap">
-            ASTRO BULBUL JOSHI
+            ASTRO AARADHYA
           </span>
           <span className="mt-1.5 text-[9.5px] sm:text-[10.5px] font-semibold uppercase tracking-[0.14em] text-[#9A6E1C] whitespace-nowrap">
             Vedic Astrology &amp; Relationship Guidance
