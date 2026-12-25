@@ -89,7 +89,7 @@ export function ContactPage() {
           className="group block relative w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#C89535]"
         >
           <img
-            src="/images/banner-contact.webp"
+            src="/images/banner-contact-guidance.webp"
             alt={
               language === 'hi'
                 ? 'एस्ट्रो बुलबुल जोशी — वैदिक ज्योतिष एवं संबंध मार्गदर्शन'
