@@ -44,7 +44,7 @@ interface HeroHeadlinePair {
   accent: string;
 }
 
-const HERO_ROTATION_MS = 4600;
+const HERO_ROTATION_MS = 3800;
 
 const HERO_HEADLINES: Record<'en' | 'hi', readonly HeroHeadlinePair[]> = {
   en: [
@@ -79,7 +79,6 @@ export function RelationshipHeroSection() {
   const [bannerError, setBannerError] = useState(false);
   const [avatarErrors, setAvatarErrors] = useState<Record<number, boolean>>({});
   const [headlineIndex, setHeadlineIndex] = useState(0);
-  const [isPaused, setIsPaused] = useState(false);
 
   const headlines = HERO_HEADLINES[language];
 
@@ -88,12 +87,11 @@ export function RelationshipHeroSection() {
   }, [language]);
 
   useEffect(() => {
-    if (prefersReduced || isPaused) return;
     const timer = window.setInterval(() => {
       setHeadlineIndex((prev) => (prev + 1) % headlines.length);
     }, HERO_ROTATION_MS);
     return () => window.clearInterval(timer);
-  }, [headlines.length, isPaused, prefersReduced]);
+  }, [headlines.length, headlineIndex, language]);
 
   const currentHeadline = headlines[headlineIndex];
 
@@ -142,14 +140,14 @@ export function RelationshipHeroSection() {
             </div>
 
             {/* Signature Editorial Two-Line Rotating Headline */}
-            <div
-              className="mt-3 w-full max-w-xl"
-              onMouseEnter={() => setIsPaused(true)}
-              onMouseLeave={() => setIsPaused(false)}
-              onFocus={() => setIsPaused(true)}
-              onBlur={() => setIsPaused(false)}
-            >
-              <div className="min-h-[82px] sm:min-h-[98px] lg:min-h-[112px] flex items-center">
+            <div className="mt-3 w-full max-w-xl">
+              <div
+                className={`flex items-center ${
+                  language === 'hi'
+                    ? 'min-h-[106px] sm:min-h-[124px] lg:min-h-[138px]'
+                    : 'min-h-[82px] sm:min-h-[98px] lg:min-h-[112px]'
+                }`}
+              >
                 <AnimatePresence mode="wait">
                   <motion.h1
                     key={`${language}-${headlineIndex}`}
@@ -157,10 +155,10 @@ export function RelationshipHeroSection() {
                     initial={prefersReduced ? false : { opacity: 0 }}
                     animate={{ opacity: 1 }}
                     exit={prefersReduced ? undefined : { opacity: 0, y: -6 }}
-                    transition={{ duration: 0.34, ease: [0.22, 1, 0.36, 1] }}
-                    className={`w-full tracking-[-0.02em] text-balance ${
+                    transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
+                    className={`w-full tracking-[-0.02em] text-balance overflow-visible ${
                       language === 'hi'
-                        ? 'font-sanskrit text-[clamp(1.65rem,2.95vw,2.6rem)] leading-[1.24]'
+                        ? 'font-sanskrit text-[clamp(1.6rem,2.8vw,2.45rem)] leading-[1.42] py-1'
                         : 'font-editorial text-[clamp(1.85rem,3.1vw,2.95rem)] leading-[1.08]'
                     }`}
                   >
@@ -168,7 +166,9 @@ export function RelationshipHeroSection() {
                       initial={prefersReduced ? false : { opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.42, ease: [0.16, 1, 0.3, 1] }}
-                      className="block font-semibold text-[#231936]"
+                      className={`block font-semibold text-[#231936] ${
+                        language === 'hi' ? 'leading-[1.4] pt-1 pb-0.5' : ''
+                      }`}
                     >
                       {currentHeadline.lead}
                     </motion.span>
@@ -176,10 +176,10 @@ export function RelationshipHeroSection() {
                       initial={prefersReduced ? false : { opacity: 0, y: 12 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.46, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
-                      className={`block bg-gradient-to-r from-[#8D6114] via-[#B85A14] to-[#C89535] bg-clip-text text-transparent pb-0.5 ${
+                      className={`block bg-gradient-to-r from-[#8D6114] via-[#B85A14] to-[#C89535] bg-clip-text text-transparent ${
                         language === 'hi'
-                          ? 'font-semibold mt-0.5'
-                          : 'italic font-medium'
+                          ? 'font-semibold leading-[1.45] pt-1.5 pb-2.5 -mt-0.5'
+                          : 'italic font-medium pb-1'
                       }`}
                     >
                       {currentHeadline.accent}
@@ -188,49 +188,9 @@ export function RelationshipHeroSection() {
                 </AnimatePresence>
               </div>
 
-              {/* Delicate Celestial Hairline & Interactive Progress Controls */}
-              <div className="mt-2.5 flex items-center gap-3 max-w-sm">
-                <span className="text-[11px] font-semibold tabular-nums tracking-[0.08em] text-[#9A6E1C] shrink-0">
-                  {String(headlineIndex + 1).padStart(2, '0')}
-                  <span className="text-[#C89535]/60"> / {String(headlines.length).padStart(2, '0')}</span>
-                </span>
-                <div
-                  className="flex items-center gap-1.5 flex-1"
-                  role="tablist"
-                  aria-label={language === 'hi' ? 'मुख्य संदेश चुनें' : 'Choose hero message'}
-                >
-                  {headlines.map((item, idx) => {
-                    const isActive = idx === headlineIndex;
-                    return (
-                      <button
-                        key={`${language}-dot-${item.lead}`}
-                        type="button"
-                        role="tab"
-                        aria-selected={isActive}
-                        aria-label={`${item.lead} ${item.accent}`}
-                        onClick={() => setHeadlineIndex(idx)}
-                        className="group relative flex-1 h-5 flex items-center cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#C89535] rounded"
-                      >
-                        <span className="relative block w-full h-[2px] rounded-full bg-[#C89535]/25 overflow-hidden transition-colors group-hover:bg-[#C89535]/45">
-                          {isActive && (
-                            <motion.span
-                              key={`${language}-bar-${headlineIndex}-${isPaused ? 'p' : 'r'}`}
-                              initial={{ scaleX: prefersReduced || isPaused ? 1 : 0 }}
-                              animate={{ scaleX: 1 }}
-                              transition={
-                                prefersReduced || isPaused
-                                  ? { duration: 0 }
-                                  : { duration: HERO_ROTATION_MS / 1000, ease: 'linear' }
-                              }
-                              style={{ transformOrigin: 'left center' }}
-                              className="absolute inset-0 bg-gradient-to-r from-[#9A6E1C] to-[#C89535]"
-                            />
-                          )}
-                        </span>
-                      </button>
-                    );
-                  })}
-                </div>
+              {/* Minimal Decorative Celestial Hairline (no slide count shown) */}
+              <div aria-hidden="true" className="mt-2 flex items-center gap-2.5 max-w-[160px]">
+                <span className="h-px flex-1 bg-gradient-to-r from-[#C89535]/75 via-[#C89535]/40 to-transparent" />
                 <CelestialStarMark className="w-2.5 h-2.5 text-[#C89535]/80 shrink-0" />
               </div>
             </div>
