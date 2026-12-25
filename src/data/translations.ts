@@ -60,8 +60,8 @@ export interface SiteCopy {
 
 export const SITE_COPY: SiteCopy = {
   brand: {
-    name: 'DIVINE UNIVERSE',
-    sanskritName: 'दिव्य ब्रह्माण्ड',
+    name: 'ASTRO AARADHYA',
+    sanskritName: 'एस्ट्रो आराध्या',
     tagline: {
       en: 'Woman-to-woman Vedic astrology sanctuary for love marriage, emotional clarity, career & abroad guidance across India & worldwide.',
       hi: 'प्रेम विवाह, मन की शांति, करियर व विदेश मार्गदर्शन हेतु महिलाओं व युवतियों का शांत, गोपनीय वैदिक ज्योतिष मंच।',
@@ -138,8 +138,8 @@ export const SITE_COPY: SiteCopy = {
       hi: 'ज्योतिष एवं सनातन धर्म के स्तंभ',
     },
     subtitle: {
-      en: 'Each realm of Divine Universe opens an authentic dimension of sidereal astronomy, planetary consciousness, and timeless Sanatan philosophy.',
-      hi: 'दिव्य ब्रह्मांड का प्रत्येक आयाम निरयण खगोल विज्ञान, ग्रह चेतना और शाश्वत सनातन दर्शन का प्रामाणिक द्वार खोलता है।',
+      en: 'Each realm of Astro Aaradhya opens an authentic dimension of sidereal astronomy, planetary consciousness, and timeless Sanatan philosophy.',
+      hi: 'एस्ट्रो आराध्या का प्रत्येक आयाम निरयण खगोल विज्ञान, ग्रह चेतना और शाश्वत सनातन दर्शन का प्रामाणिक द्वार खोलता है।',
     },
     exploreAction: {
       en: 'Enter Realm',
@@ -164,8 +164,8 @@ export const SITE_COPY: SiteCopy = {
       hi: 'द्विभाषी संस्करण · अंग्रेज़ी एवं हिन्दी',
     },
     copyright: {
-      en: '© 2026 DIVINE UNIVERSE. All rights reserved.',
-      hi: '© २०२६ दिव्य ब्रह्माण्ड (DIVINE UNIVERSE)। सर्वाधिकार सुरक्षित।',
+      en: '© 2026 ASTRO AARADHYA. All rights reserved.',
+      hi: '© २०२६ एस्ट्रो आराध्या (ASTRO AARADHYA)। सर्वाधिकार सुरक्षित।',
     },
     architectureNote: {
       en: 'Phase 1 Cosmic Foundation',
@@ -473,15 +473,15 @@ export const MODULE_PREVIEWS: Record<ModulePreviewSpec['key'], ModulePreviewSpec
     path: ROUTES.contact,
     sanskritTerm: 'संवाद',
     title: {
-      en: 'Connect With Divine Universe',
-      hi: 'दिव्य ब्रह्माण्ड से जुड़ें',
+      en: 'Connect With Astro Aaradhya',
+      hi: 'एस्ट्रो आराध्या से जुड़ें',
     },
     subtitle: {
       en: 'Inquiries, Collaboration & Sacred Dialogue',
       hi: 'जिज्ञासा, सहयोग एवं संवाद',
     },
     description: {
-      en: 'Dedicated space for scholars, seekers, and curious minds to reach the Divine Universe initiative as new cosmic modules unfold.',
+      en: 'Dedicated space for scholars, seekers, and curious minds to reach the Astro Aaradhya sanctuary as new cosmic modules unfold.',
       hi: 'नए ब्रह्मांडीय अनुभागों के विकास के साथ विद्वानों, साधकों और जिज्ञासु पाठकों के संवाद हेतु समर्पित स्थान।',
     },
     phaseRoadmap: {

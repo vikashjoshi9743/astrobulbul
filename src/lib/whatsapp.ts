@@ -10,8 +10,7 @@ export const ASTROLOGER_NAME = {
 
 export const WHATSAPP_DISPLAY_PHONE = '+91 79868 77465';
 export const WHATSAPP_RAW_NUMBER = '917986877465';
-// Business email not available yet — add verified business email here when ready
-export const CONTACT_EMAIL = '';
+export const CONTACT_EMAIL = 'ASTROAARADHYA@GMAIL.COM';
 export const SERVICE_REGION = {
   en: 'Haridwar, Uttarakhand, India · Online Worldwide (UK, USA, Canada, UAE, Australia)',
   hi: 'हरिद्वार, उत्तराखंड, भारत · विश्वव्यापी ऑनलाइन सेवा (UK, USA, Canada, UAE, Australia)',
@@ -19,7 +18,7 @@ export const SERVICE_REGION = {
 
 export function buildWhatsAppUrl(customMessage?: string): string {
   const defaultMsg =
-    'Namaste Aaradhya Ji, I would like a personal Vedic Astrology consultation from Divine Universe.';
+    'Namaste Aaradhya Ji, I would like a personal Vedic Astrology consultation from Astro Aaradhya.';
   const text = encodeURIComponent(customMessage?.trim() || defaultMsg);
   return `https://wa.me/${WHATSAPP_RAW_NUMBER}?text=${text}`;
 }

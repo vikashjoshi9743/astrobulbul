@@ -108,8 +108,8 @@ export function StoriesPage() {
       ? 'महिलाओं का विश्वास व अनुभव | भारत व विदेश — एस्ट्रो आराध्या'
       : 'Women’s Trust & Consultation Experience | Astro Aaradhya',
     isHi
-      ? `भारत व ${TOTAL_GLOBAL_COUNTRIES} देशों के ${TOTAL_GLOBAL_CITIES} शहरों की ४,८००+ महिलाएँ एस्ट्रो आराध्या के शांत व गोपनीय वैदिक मार्गदर्शन पर भरोसा करती हैं।`
-      : `Trusted by 4,800+ women & girls across India and ${TOTAL_GLOBAL_COUNTRIES} countries (${TOTAL_GLOBAL_CITIES} cities) for private, fear-free Vedic astrology guidance.`,
+      ? `भारत व ${TOTAL_GLOBAL_COUNTRIES} देशों के ${TOTAL_GLOBAL_CITIES} शहरों की महिलाओं हेतु एस्ट्रो आराध्या का शांत, गोपनीय व भय-मुक्त वैदिक मार्गदर्शन।`
+      : `Private, fear-free woman-to-woman Vedic astrology guidance for women & girls across India and ${TOTAL_GLOBAL_COUNTRIES} countries (${TOTAL_GLOBAL_CITIES} cities).`,
     { lang: language }
   );
 
@@ -171,8 +171,8 @@ export function StoriesPage() {
         sanskrit="अनुभव एवं विश्वास · नारी संवाद"
         title={
           isHi
-            ? 'क्यों ४,८००+ महिलाएँ एस्ट्रो आराध्या पर भरोसा करती हैं'
-            : 'Why 4,800+ Women Trust Astro Aaradhya Privately'
+            ? 'महिलाएँ एस्ट्रो आराध्या से गोपनीय मार्गदर्शन क्यों लेती हैं'
+            : 'Why Women Choose Astro Aaradhya Privately'
         }
         description={
           isHi
@@ -208,7 +208,7 @@ export function StoriesPage() {
 
       <EmotionalMessageBanner variant="stories" />
 
-      {/* Honest Metrics Strip (100% Private, 4,800+ Women Guided, 28 Countries, 113 Cities) */}
+      {/* Honest Metrics Strip (100% Private, EN & HI, 28 Countries, 113 Cities) */}
       <section className="py-10 sm:py-14 bg-[#F7EFE1] border-b border-[#C89535]/25">
         <Container>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">

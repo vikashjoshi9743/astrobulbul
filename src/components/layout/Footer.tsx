@@ -1,4 +1,4 @@
-import { MapPin, MessageCircle } from 'lucide-react';
+import { Mail, MapPin, MessageCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Container } from '@/src/components/common/Container';
 import { useLanguage } from '@/src/contexts/LanguageContext';
@@ -7,6 +7,7 @@ import { SITE_COPY } from '@/src/data/translations';
 import { ROUTES } from '@/src/lib/routes';
 import {
   buildWhatsAppUrl,
+  CONTACT_EMAIL,
   WHATSAPP_DISPLAY_PHONE,
 } from '@/src/lib/whatsapp';
 
@@ -57,6 +58,13 @@ export function Footer() {
                 <span>WhatsApp · {WHATSAPP_DISPLAY_PHONE}</span>
               </a>
             </div>
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="inline-flex items-center gap-1.5 text-xs text-[#FCF7ED]/85 hover:text-[#E6C272] transition-colors pt-1 break-all"
+            >
+              <Mail className="w-3.5 h-3.5 text-[#E6C272] shrink-0" aria-hidden="true" />
+              <span>{CONTACT_EMAIL}</span>
+            </a>
             <a
               href="https://maps.google.com/?q=Haridwar,Uttarakhand,India"
               target="_blank"

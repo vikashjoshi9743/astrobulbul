@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { Calendar, CheckCircle2, Clock, Lock, MessageCircle, PhoneCall, Send } from 'lucide-react';
+import { Calendar, CheckCircle2, Clock, Lock, Mail, MessageCircle, PhoneCall, Send } from 'lucide-react';
 import { Button } from '@/src/components/common/Button';
 import { Container } from '@/src/components/common/Container';
 import { EditorialBanner } from '@/src/components/common/EditorialBanner';
@@ -11,6 +11,7 @@ import { useDocumentTitle } from '@/src/hooks/useDocumentTitle';
 import { ROUTES } from '@/src/lib/routes';
 import {
   buildWhatsAppUrl,
+  CONTACT_EMAIL,
   SERVICE_REGION,
   WHATSAPP_DISPLAY_PHONE,
 } from '@/src/lib/whatsapp';
@@ -43,7 +44,14 @@ export function ContactPage() {
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    if (!name.trim() || !contact.trim() || !message.trim()) {
+    const cleanedContact = contact.trim();
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    const isValidEmail = emailPattern.test(cleanedContact);
+    const digitsOnly = cleanedContact.replace(/\D/g, '');
+    const isValidPhone =
+      /^[+\d\s().-]+$/.test(cleanedContact) && digitsOnly.length >= 8 && digitsOnly.length <= 15;
+
+    if (!name.trim() || !cleanedContact || !message.trim()) {
       setError(
         language === 'hi'
           ? 'कृपया अपना नाम, ईमेल/फ़ोन और संदेश भरें।'
@@ -51,22 +59,33 @@ export function ContactPage() {
       );
       return;
     }
+    if (!isValidEmail && !isValidPhone) {
+      setError(
+        language === 'hi'
+          ? 'कृपया सही ईमेल पता (जैसे name@example.com) या 8 से 15 अंकों का फ़ोन/WhatsApp नंबर लिखें।'
+          : 'Please enter a valid email address (e.g. name@example.com) or phone/WhatsApp number (8 to 15 digits).'
+      );
+      return;
+    }
     setError(null);
     setSubmitted(true);
   };
 
-  const whatsappInquiryUrl = buildWhatsAppUrl(
-    [
-      `Namaste Aaradhya Ji, Inquiry from Astro Aaradhya Contact Page:`,
-      name ? `Name: ${name}` : null,
-      contact ? `Phone/Email: ${contact}` : null,
-      `Topic: ${selectedService.title.en}`,
-      birthDetails ? `Birth Details: ${birthDetails}` : null,
-      message ? `Message: ${message}` : null,
-    ]
-      .filter(Boolean)
-      .join('\n')
+  const inquiryLines = [
+    `Namaste Aaradhya Ji, Inquiry from Astro Aaradhya Contact Page:`,
+    name ? `Name: ${name}` : null,
+    contact ? `Phone/Email: ${contact}` : null,
+    `Topic: ${selectedService.title.en}`,
+    birthDetails ? `Birth Details: ${birthDetails}` : null,
+    message ? `Message: ${message}` : null,
+  ].filter(Boolean) as string[];
+
+  const whatsappInquiryUrl = buildWhatsAppUrl(inquiryLines.join('\n'));
+  const emailDraftSubject = encodeURIComponent(
+    `Consultation Inquiry — ${selectedService.title.en}${name ? ` (${name.trim()})` : ''}`
   );
+  const emailDraftBody = encodeURIComponent(inquiryLines.join('\n'));
+  const mailtoInquiryUrl = `mailto:${CONTACT_EMAIL}?subject=${emailDraftSubject}&body=${emailDraftBody}`;
 
   return (
     <div className="bg-[#FCF7ED]">
@@ -92,8 +111,8 @@ export function ContactPage() {
             src="/images/banner-contact-aaradhya.webp"
             alt={
               language === 'hi'
-                ? 'एस्ट्रो आराध्या — वैदिक ज्योतिष एवं संबंध मार्गदर्शन'
-                : 'Astro Aaradhya — Vedic Astrology and Relationship Guidance'
+                ? 'एस्ट्रो आराध्या — अंग्रेज़ी और हिन्दी में वैदिक ज्योतिष एवं संबंध मार्गदर्शन'
+                : 'Astro Aaradhya — Vedic Guidance in English & Hindi'
             }
             width={1600}
             height={600}
@@ -171,13 +190,13 @@ export function ContactPage() {
                     }`}
                   >
                     {language === 'hi'
-                      ? 'आपका पावन संदेश प्राप्त हुआ'
-                      : 'Your Sacred Inquiry Has Been Recorded'}
+                      ? 'आपका संदेश WhatsApp या ईमेल के लिए तैयार है'
+                      : 'Your Inquiry Is Prepared to Send'}
                   </h2>
                   <p className="text-sm text-[#433A4B] max-w-lg mx-auto leading-[1.7]">
                     {language === 'hi'
-                      ? `धन्यवाद ${name} जी। आपके द्वारा चुनी गई सेवा के लिए आराध्या जी शीघ्र ही ${contact} पर संपर्क करेंगी।`
-                      : `Thank you, ${name}. Your consultation request has been prepared for Astro Aaradhya via ${contact}.`}
+                      ? `धन्यवाद ${name} जी। यह संदेश अभी वेबसाइट द्वारा भेजा या सहेजा नहीं गया है—कृपया नीचे WhatsApp या ईमेल बटन दबाकर इसे सीधे एस्ट्रो आराध्या को भेजें।`
+                      : `Thank you, ${name}. Your inquiry has not been submitted yet—please tap WhatsApp or Email below to send your prepared message directly to Astro Aaradhya.`}
                   </p>
                   <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
                     <a
@@ -188,7 +207,16 @@ export function ContactPage() {
                     >
                       <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
                       <span>
-                        {language === 'hi' ? 'WhatsApp पर तुरंत भेजें' : 'Send via WhatsApp Now'}
+                        {language === 'hi' ? 'WhatsApp पर भेजें' : 'Send via WhatsApp Now'}
+                      </span>
+                    </a>
+                    <a
+                      href={mailtoInquiryUrl}
+                      className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-full border border-[#C89535]/60 bg-[#FCF7ED] text-[#231936] hover:bg-[#F5EAD5] text-sm font-semibold transition-colors"
+                    >
+                      <Mail className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                      <span>
+                        {language === 'hi' ? 'ईमेल ड्राफ़्ट खोलें' : 'Open Email Draft'}
                       </span>
                     </a>
                     <Button
@@ -196,10 +224,9 @@ export function ContactPage() {
                       size="md"
                       onClick={() => {
                         setSubmitted(false);
-                        setMessage('');
                       }}
                     >
-                      {language === 'hi' ? 'एक और संदेश भेजें' : 'Send Another Inquiry'}
+                      {language === 'hi' ? 'संदेश संपादित करें' : 'Edit Inquiry'}
                     </Button>
                   </div>
                 </div>
@@ -326,7 +353,7 @@ export function ContactPage() {
                     <Button type="submit" variant="primary" size="lg">
                       <Send className="w-4 h-4 shrink-0" aria-hidden="true" />
                       <span>
-                        {language === 'hi' ? 'संकल्प संदेश भेजें' : 'Submit Inquiry'}
+                        {language === 'hi' ? 'संदेश तैयार करें' : 'Prepare Inquiry'}
                       </span>
                     </Button>
 
@@ -380,6 +407,15 @@ export function ContactPage() {
                   <div className="flex items-center gap-2.5">
                     <PhoneCall className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
                     <span className="font-semibold tabular-nums">{WHATSAPP_DISPLAY_PHONE}</span>
+                  </div>
+                  <div className="flex items-center gap-2.5">
+                    <Mail className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                    <a
+                      href={`mailto:${CONTACT_EMAIL}`}
+                      className="text-xs sm:text-sm font-medium hover:text-[#9A6E1C] transition-colors break-all"
+                    >
+                      {CONTACT_EMAIL}
+                    </a>
                   </div>
                   <div className="flex items-center gap-2.5">
                     <Clock className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />

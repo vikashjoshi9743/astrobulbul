@@ -91,8 +91,8 @@ export function WomenSafeSpaceSection() {
                 }
                 subtitle={
                   language === 'hi'
-                    ? 'भारत और विदेश की ४,८००+ महिलाओं व लड़कियों ने अपने सबसे निजी निर्णयों के लिए एस्ट्रो आराध्या पर भरोसा किया है।'
-                    : 'Over 4,800 women and girls across India and 28 countries trust Astro Aaradhya with their most personal love, marriage, family, and career questions.'
+                    ? 'भारत और विदेश की महिलाएँ अपने सबसे निजी प्रेम, विवाह, परिवार और करियर प्रश्नों के लिए शांत व गोपनीय मार्गदर्शन हेतु एस्ट्रो आराध्या से जुड़ती हैं।'
+                    : 'Women and girls across India and 28 countries connect with Astro Aaradhya for calm, confidential guidance on love, marriage, family, and career questions.'
                 }
               />
             </div>

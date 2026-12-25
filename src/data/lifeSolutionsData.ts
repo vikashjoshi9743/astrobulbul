@@ -23,8 +23,8 @@ export const LIVE_ANNOUNCEMENTS: readonly { id: string; tag: LocalizedText; text
     id: 'global',
     tag: { en: 'WOMEN-ONLY SAFE SPACE', hi: 'केवल महिलाओं के लिए' },
     text: {
-      en: '100% private, female-led readings by Astro Aaradhya · Trusted by 4,800+ women & girls across India, UK, USA, UAE & Canada',
-      hi: 'एस्ट्रो आराध्या द्वारा १००% गोपनीय महिला-से-महिला परामर्श · भारत, लंदन, दुबई, अमेरिका व कनाडा की ४,८००+ महिलाओं का विश्वास',
+      en: '100% private, female-led readings by Astro Aaradhya · Serving women & girls across India, UK, USA, UAE & Canada in English & Hindi',
+      hi: 'एस्ट्रो आराध्या द्वारा १००% गोपनीय महिला-से-महिला परामर्श · भारत, लंदन, दुबई, अमेरिका व कनाडा में अंग्रेज़ी व हिन्दी में उपलब्ध',
     },
   },
   {

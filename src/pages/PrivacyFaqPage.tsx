@@ -30,7 +30,7 @@ export function PrivacyFaqPage() {
 
   useDocumentTitle(
     language === 'hi'
-      ? 'महिला सुरक्षा, गोपनीयता व सामान्य प्रश्न | DIVINE UNIVERSE'
+      ? 'महिला सुरक्षा, गोपनीयता व सामान्य प्रश्न | ASTRO AARADHYA'
       : 'Women-Only Privacy Promise & FAQ | Astro Aaradhya',
     language === 'hi'
       ? 'जानें एस्ट्रो आराध्या महिलाओं की चैट, फ़ोन नंबर व प्रेम कहानी कैसे सुरक्षित रखती हैं—गोपनीयता, समय क्षेत्र और सरल उपायों के सभी उत्तर।'

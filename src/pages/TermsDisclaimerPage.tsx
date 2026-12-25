@@ -1,4 +1,4 @@
-import { AlertCircle, MessageCircle, Scale } from 'lucide-react';
+import { AlertCircle, Mail, MessageCircle, Scale } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Container } from '@/src/components/common/Container';
 import { EditorialBanner } from '@/src/components/common/EditorialBanner';
@@ -8,6 +8,7 @@ import { useDocumentTitle } from '@/src/hooks/useDocumentTitle';
 import { ROUTES } from '@/src/lib/routes';
 import {
   buildWhatsAppUrl,
+  CONTACT_EMAIL,
   SERVICE_REGION,
   WHATSAPP_DISPLAY_PHONE,
 } from '@/src/lib/whatsapp';
@@ -20,8 +21,8 @@ const TERMS_SECTIONS = [
       hi: '1. ज्योतिष मार्गदर्शन अस्वीकरण (Disclaimer)',
     },
     body: {
-      en: 'Vedic astrology, Kundli analysis, Tarot reading, numerology, and Vastu guidance offered on DIVINE UNIVERSE are spiritual and interpretive advisory services intended solely for personal reflection and clarity. They are not a substitute for licensed medical, mental health, legal, immigration, or financial advice. Every life decision remains your own personal responsibility, and specific outcomes cannot be guaranteed.',
-      hi: 'DIVINE UNIVERSE पर उपलब्ध वैदिक ज्योतिष, कुंडली, टैरो, अंकज्योतिष एवं वास्तु सेवाएँ केवल व्यक्तिगत मार्गदर्शन और आत्म-चिंतन हेतु हैं। ये किसी डॉक्टर, वकील, मानसिक स्वास्थ्य विशेषज्ञ या वित्तीय सलाहकार का विकल्प नहीं हैं। किसी भी निर्णय की ज़िम्मेदारी आपकी स्वयं की होती है और किसी निश्चित परिणाम की गारंटी नहीं दी जाती।',
+      en: 'Vedic astrology, Kundli analysis, Tarot reading, numerology, and Vastu guidance offered on ASTRO AARADHYA are spiritual and interpretive advisory services intended solely for personal reflection and clarity. They are not a substitute for licensed medical, mental health, legal, immigration, or financial advice. Every life decision remains your own personal responsibility, and specific outcomes cannot be guaranteed.',
+      hi: 'ASTRO AARADHYA पर उपलब्ध वैदिक ज्योतिष, कुंडली, टैरो, अंकज्योतिष एवं वास्तु सेवाएँ केवल व्यक्तिगत मार्गदर्शन और आत्म-चिंतन हेतु हैं। ये किसी डॉक्टर, वकील, मानसिक स्वास्थ्य विशेषज्ञ या वित्तीय सलाहकार का विकल्प नहीं हैं। किसी भी निर्णय की ज़िम्मेदारी आपकी स्वयं की होती है और किसी निश्चित परिणाम की गारंटी नहीं दी जाती।',
     },
   },
   {
@@ -42,8 +43,8 @@ const TERMS_SECTIONS = [
       hi: '3. परामर्श विवरण व समय निर्धारण',
     },
     body: {
-      en: 'DIVINE UNIVERSE does not display fixed online prices or collect automated card payments on this website. All reading scope, duration, and applicable consultation details are communicated clearly and transparently during your WhatsApp confirmation or introductory call before any session begins.',
-      hi: 'DIVINE UNIVERSE की वेबसाइट पर कोई निश्चित ऑनलाइन शुल्क नहीं दिखाया जाता और न ही कोई स्वचालित ऑनलाइन पेमेंट लिया जाता है। सत्र शुरू होने से पहले परामर्श का विवरण, समय और व्यवस्था स्पष्ट रूप से WhatsApp या कॉल पर साझा की जाती है।',
+      en: 'ASTRO AARADHYA does not display fixed online prices or collect automated card payments on this website. All reading scope, duration, and applicable consultation details are communicated clearly and transparently during your WhatsApp confirmation or introductory call before any session begins.',
+      hi: 'ASTRO AARADHYA की वेबसाइट पर कोई निश्चित ऑनलाइन शुल्क नहीं दिखाया जाता और न ही कोई स्वचालित ऑनलाइन पेमेंट लिया जाता है। सत्र शुरू होने से पहले परामर्श का विवरण, समय और व्यवस्था स्पष्ट रूप से WhatsApp या कॉल पर साझा की जाती है।',
     },
   },
   {
@@ -64,8 +65,8 @@ const TERMS_SECTIONS = [
       hi: '5. सामग्री एवं गोपनीयता',
     },
     body: {
-      en: 'All written text, visual design, brand artwork, and custom consultation summaries on DIVINE UNIVERSE belong to DIVINE UNIVERSE and may not be copied, scraped, or republished without written consent. Likewise, personal readings shared with you remain private between you and Astro Aaradhya.',
-      hi: 'इस वेबसाइट की सभी सामग्री, डिज़ाइन, चित्र और परामर्श सारांश DIVINE UNIVERSE की संपत्ति हैं। बिना लिखित अनुमति इन्हें कॉपी या पुनः प्रकाशित नहीं किया जा सकता। आपकी निजी रीडिंग भी पूर्णतः गोपनीय रखी जाती है।',
+      en: 'All written text, visual design, brand artwork, and custom consultation summaries on ASTRO AARADHYA belong to ASTRO AARADHYA and may not be copied, scraped, or republished without written consent. Likewise, personal readings shared with you remain private between you and Astro Aaradhya.',
+      hi: 'इस वेबसाइट की सभी सामग्री, डिज़ाइन, चित्र और परामर्श सारांश ASTRO AARADHYA की संपत्ति हैं। बिना लिखित अनुमति इन्हें कॉपी या पुनः प्रकाशित नहीं किया जा सकता। आपकी निजी रीडिंग भी पूर्णतः गोपनीय रखी जाती है।',
     },
   },
   {
@@ -86,11 +87,11 @@ export function TermsDisclaimerPage() {
 
   useDocumentTitle(
     language === 'hi'
-      ? 'नियम, शर्तें एवं अस्वीकरण | DIVINE UNIVERSE'
-      : 'Terms, Conditions & Astrology Disclaimer | DIVINE UNIVERSE',
+      ? 'नियम, शर्तें एवं अस्वीकरण | ASTRO AARADHYA'
+      : 'Terms, Conditions & Astrology Disclaimer | ASTRO AARADHYA',
     language === 'hi'
-      ? 'DIVINE UNIVERSE के उपयोग की शर्तें, ज्योतिष मार्गदर्शन अस्वीकरण, समय परिवर्तन नियम और संपर्क विवरण।'
-      : 'Terms of Service, astrology guidance disclaimer, rescheduling policy, and respectful use guidelines for DIVINE UNIVERSE by Astro Aaradhya.',
+      ? 'ASTRO AARADHYA के उपयोग की शर्तें, ज्योतिष मार्गदर्शन अस्वीकरण, समय परिवर्तन नियम और संपर्क विवरण।'
+      : 'Terms of Service, astrology guidance disclaimer, rescheduling policy, and respectful use guidelines for ASTRO AARADHYA.',
     { lang: language }
   );
 
@@ -169,6 +170,15 @@ export function TermsDisclaimerPage() {
                   className="font-medium tabular-nums hover:text-[#1B6B46] transition-colors"
                 >
                   WhatsApp · {WHATSAPP_DISPLAY_PHONE}
+                </a>
+              </p>
+              <p className="flex items-center gap-2.5">
+                <Mail className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                <a
+                  href={`mailto:${CONTACT_EMAIL}`}
+                  className="font-medium hover:text-[#9A6E1C] transition-colors break-all"
+                >
+                  {CONTACT_EMAIL}
                 </a>
               </p>
               <p className="text-xs sm:text-sm text-[#433A4B]">{t(SERVICE_REGION)}</p>

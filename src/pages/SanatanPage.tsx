@@ -20,8 +20,8 @@ export function SanatanPage() {
 
   useDocumentTitle(
     language === 'hi'
-      ? 'ग्रह मंत्र एवं सरल वैदिक उपाय — DIVINE UNIVERSE'
-      : 'Planetary Mantras & Gentle Remedies — DIVINE UNIVERSE',
+      ? 'ग्रह मंत्र एवं सरल वैदिक उपाय — ASTRO AARADHYA'
+      : 'Planetary Mantras & Gentle Remedies — ASTRO AARADHYA',
     language === 'hi'
       ? 'बिना किसी भय या महंगे कर्मकांड के शांत वैदिक मंत्र, ग्रह शांति उपाय और सकारात्मक दैनिक आदतें जानें।'
       : 'Explore calm planetary mantras, gentle Vedic remedies, and daily spiritual practices designed without fear or expensive rituals.',

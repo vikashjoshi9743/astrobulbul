@@ -12,7 +12,7 @@ export function NakshatraPage() {
   const [rulerFilter, setRulerFilter] = useState('all');
 
   useDocumentTitle(
-    language === 'hi' ? '२७ नक्षत्र मंडल व विवाह महत्व — DIVINE UNIVERSE' : '27 Nakshatras & Vedic Birth Stars — DIVINE UNIVERSE',
+    language === 'hi' ? '२७ नक्षत्र मंडल व विवाह महत्व — ASTRO AARADHYA' : '27 Nakshatras & Vedic Birth Stars — ASTRO AARADHYA',
     language === 'hi'
       ? 'वैदिक ज्योतिष के 27 जन्म नक्षत्रों, उनके स्वामी ग्रहों और प्रेम व विवाह अनुकूलता में उनकी भूमिका जानें।'
       : 'Discover the 27 Vedic lunar mansions (Nakshatras), ruling planets, and how birth stars shape emotional compatibility and timing.',

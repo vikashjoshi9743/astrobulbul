@@ -20,7 +20,7 @@ export function RashisPage() {
   const [filter, setFilter] = useState<FilterType>('all');
 
   useDocumentTitle(
-    language === 'hi' ? 'द्वादश राशियाँ व स्वभाव — DIVINE UNIVERSE' : '12 Vedic Rashis & Zodiac Guide — DIVINE UNIVERSE',
+    language === 'hi' ? 'द्वादश राशियाँ व स्वभाव — ASTRO AARADHYA' : '12 Vedic Rashis & Zodiac Guide — ASTRO AARADHYA',
     language === 'hi'
       ? 'मेष से मीन तक 12 वैदिक राशियों के गुण, तत्व, स्वामी ग्रह और संबंध स्वभाव को सरल हिंदी व अंग्रेज़ी में समझें।'
       : 'Explore the 12 Vedic Rashis (Mesha to Meena), ruling planets, elements, and emotional relationship traits in English & Hindi.',

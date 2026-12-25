@@ -109,8 +109,8 @@ export function UniversePage() {
 
   useDocumentTitle(
     language === 'hi'
-      ? 'वैदिक ब्रह्मांड एवं आध्यात्मिक दर्शन | DIVINE UNIVERSE'
-      : 'Vedic Brahmand & Cosmic Heritage — DIVINE UNIVERSE',
+      ? 'वैदिक ब्रह्मांड एवं आध्यात्मिक दर्शन | ASTRO AARADHYA'
+      : 'Vedic Brahmand & Cosmic Heritage — ASTRO AARADHYA',
     language === 'hi'
       ? 'प्राचीन वैदिक ब्रह्मांड विज्ञान, नवग्रह संतुलन और आत्म-शांति के मार्ग को शांत व सरल रूप में जानें।'
       : 'Explore the heritage of Vedic cosmology, planetary harmony, and timeless spiritual wisdom curated by Astro Aaradhya.',

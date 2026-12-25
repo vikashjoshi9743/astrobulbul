@@ -271,19 +271,18 @@ export function RelationshipHeroSection() {
               </div>
 
               <div className="flex flex-col gap-0.5">
-                <div className="flex items-center gap-0.5" aria-label="5 out of 5 golden star rating">
+                <div className="flex items-center gap-0.5" aria-hidden="true">
                   {Array.from({ length: 5 }).map((_, starIdx) => (
                     <Star
                       key={starIdx}
                       className="w-3.5 h-3.5 fill-[#D39321] text-[#D39321]"
-                      aria-hidden="true"
                     />
                   ))}
                 </div>
                 <p className="text-xs font-medium text-[#2F253D]">
                   {language === 'hi'
-                    ? '4,800+ महिलाओं व युवतियों का विश्वास'
-                    : 'Trusted by 4,800+ women & girls'}
+                    ? 'केवल महिलाओं हेतु गोपनीय वैदिक मार्गदर्शन'
+                    : 'Private women-only Vedic guidance'}
                 </p>
               </div>
             </div>

@@ -226,10 +226,10 @@ export const IMPACT_STATS: readonly ImpactStatItem[] = [
     sublabel: { en: 'Direct with Aaradhya', hi: 'सीधे आराध्या से संवाद' },
   },
   {
-    id: 'charts',
-    value: '4,800+',
-    label: { en: 'Women Guided', hi: 'महिलाओं का मार्गदर्शन' },
-    sublabel: { en: 'Love, Marriage & Career', hi: 'प्रेम, विवाह व करियर' },
+    id: 'languages',
+    value: 'EN & HI',
+    label: { en: 'Two Languages', hi: 'दो भाषाएँ' },
+    sublabel: { en: 'English & Hindi guidance', hi: 'अंग्रेज़ी व हिन्दी परामर्श' },
   },
   {
     id: 'countries',
@@ -611,11 +611,11 @@ export const FOUNDER_TIMELINE: readonly TimelineMilestone[] = [
   },
   {
     year: '04',
-    title: { en: '4,800+ Women Guided Privately', hi: '४,८००+ महिलाओं का व्यक्तिगत मार्गदर्शन' },
-    subtitle: { en: 'Calm, Fear-Free Guidance', hi: 'शांत व भय-मुक्त परामर्श' },
+    title: { en: 'Calm, Fear-Free Private Guidance', hi: 'शांत व भय-मुक्त निजी मार्गदर्शन' },
+    subtitle: { en: 'Women-Only Sanctuary', hi: 'केवल महिलाओं हेतु सुरक्षित मंच' },
     description: {
-      en: 'Trusted by 4,800+ women and girls for love marriage clarity, breakup healing, Kundli matching, career timing, and gentle daily remedies.',
-      hi: '४,८००+ महिलाओं व युवतियों द्वारा प्रेम विवाह, ब्रेकअप शांति, कुंडली मिलान, करियर समय व सरल दैनिक उपायों हेतु विश्वसनीय।',
+      en: 'Dedicated to clear, respectful Vedic astrology for love marriage clarity, breakup healing, Kundli matching, career timing, and gentle daily remedies.',
+      hi: 'प्रेम विवाह, ब्रेकअप शांति, कुंडली मिलान, करियर समय व सरल दैनिक उपायों हेतु स्पष्ट व सम्मानजनक वैदिक मार्गदर्शन।',
     },
   },
 ] as const;

@@ -9,7 +9,7 @@ export function PanchangPage() {
   const { language, t } = useLanguage();
 
   useDocumentTitle(
-    language === 'hi' ? 'वैदिक पंचांग एवं शुभ मुहूर्त — DIVINE UNIVERSE' : 'Vedic Panchang & Shubh Muhurta — DIVINE UNIVERSE',
+    language === 'hi' ? 'वैदिक पंचांग एवं शुभ मुहूर्त — ASTRO AARADHYA' : 'Vedic Panchang & Shubh Muhurta — ASTRO AARADHYA',
     language === 'hi'
       ? 'तिथि, वार, नक्षत्र, योग, करण और विवाह व नए कार्य हेतु शुभ मुहूर्त की सरल वैदिक जानकारी।'
       : 'Learn the five pillars of Vedic Panchang—Tithi, Vara, Nakshatra, Yoga & Karana—and how to choose peaceful Shubh Muhurta timing.',

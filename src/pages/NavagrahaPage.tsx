@@ -16,7 +16,7 @@ export function NavagrahaPage() {
     NAVAGRAHA_LIST.find((g) => g.id === selectedId) ?? NAVAGRAHA_LIST[0];
 
   useDocumentTitle(
-    language === 'hi' ? 'नवग्रह मंडल व ग्रह महत्व — DIVINE UNIVERSE' : 'Navagraha Mandala & Planet Guide — DIVINE UNIVERSE',
+    language === 'hi' ? 'नवग्रह मंडल व ग्रह महत्व — ASTRO AARADHYA' : 'Navagraha Mandala & Planet Guide — ASTRO AARADHYA',
     language === 'hi'
       ? 'वैदिक ज्योतिष के नौ ग्रहों (सूर्य से केतु) का जीवन, प्रेम, विवाह व करियर पर प्रभाव जानें—सरल भाषा में एस्ट्रो आराध्या के साथ।'
       : 'Understand the nine Vedic planets (Navagraha) and how Surya, Chandra, Guru & Shukra guide love, marriage, peace, and career.',

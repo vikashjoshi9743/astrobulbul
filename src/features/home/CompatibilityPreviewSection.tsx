@@ -90,8 +90,8 @@ export function CompatibilityPreviewSection({
 
   const whatsappMatchUrl = buildWhatsAppUrl(
     result
-      ? `Namaste Aaradhya Ji, I checked the quick compatibility preview for ${result.nameA} & ${result.nameB} (Preview: ${result.gunaScore}/36). I would like a real birth-chart Kundli matching.`
-      : 'Namaste Aaradhya Ji, I would like a real 36-Guna Kundli matching session.'
+      ? `Namaste Aaradhya Ji, I tried the fun name harmony preview for ${result.nameA} & ${result.nameB} (Fun preview: ${result.gunaScore}/36 — not a real Kundli match). I would like a real birth-chart 36-Guna Kundli matching.`
+      : 'Namaste Aaradhya Ji, I would like a real 36-Guna Kundli matching session using birth details.'
   );
 
   return (
@@ -109,8 +109,8 @@ export function CompatibilityPreviewSection({
                 <Heart className="w-3.5 h-3.5 text-[#B85A14] fill-[#B85A14]/20" aria-hidden="true" />
                 <span>
                   {language === 'hi'
-                    ? '३६ गुण मिलान · त्वरित झलक'
-                    : '36-Guna Matching · Quick Preview'}
+                    ? 'मनोरंजक नाम झलक · वास्तविक कुंडली मिलान नहीं'
+                    : 'Fun Name Preview · Not a Real Kundli Match'}
                 </span>
               </p>
               <h2
@@ -120,13 +120,13 @@ export function CompatibilityPreviewSection({
                 }`}
               >
                 {language === 'hi'
-                  ? 'अपने और साथी के नाम से त्वरित प्रेम सामंजस्य देखें'
-                  : 'A Quick Glimpse of Your Relationship Harmony'}
+                  ? 'केवल नाम से एक मनोरंजक प्रेम झलक देखें'
+                  : 'Try a Fun Name Harmony Preview'}
               </h2>
               <p className="text-sm text-[#433A4B] leading-[1.68]">
                 {language === 'hi'
-                  ? 'यह केवल त्वरित पूर्वावलोकन है। वास्तविक ३६ गुण अष्टकूट व नवांश मिलान के लिए दोनों की सही जन्म तिथि, समय व स्थान आवश्यक होता है।'
-                  : 'Enter both names for an instant preview score. For real 36-Guna Ashtakoota & Navamsha matching, exact birth details are studied personally by Aaradhya.'}
+                  ? 'यह केवल मनोरंजन के लिए नाम-आधारित मज़ेदार झलक है—यह वास्तविक वैदिक ३६ गुण अष्टकूट मिलान नहीं है। सच्चे कुंडली मिलान के लिए दोनों की सही जन्म तिथि, समय व स्थान आवश्यक होता है।'
+                  : 'This is a lighthearted, fun name-based preview for entertainment only—not a genuine Vedic 36-Guna Ashtakoota Kundli calculation. Real birth-chart matching requires exact date, time, and place of birth.'}
               </p>
               {!hideFullPageLink && (
                 <Link
@@ -150,7 +150,9 @@ export function CompatibilityPreviewSection({
                   <div className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-[#C89535]/25">
                     <div>
                       <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#B85A14]">
-                        {language === 'hi' ? 'त्वरित नाम सामंजस्य परिणाम' : 'Preview Harmony Score'}
+                        {language === 'hi'
+                          ? 'मनोरंजक नाम झलक (असली कुंडली मिलान नहीं)'
+                          : 'Fun Preview Only · Not Real Ashtakoota'}
                       </p>
                       <h3 className="mt-1 font-editorial text-xl sm:text-2xl font-semibold text-[#231936]">
                         {result.nameA}{' '}
@@ -165,7 +167,7 @@ export function CompatibilityPreviewSection({
                         <span className="text-lg text-[#9A6E1C]"> / 36</span>
                       </p>
                       <p className="mt-1 text-xs font-semibold text-[#1B6B46] tabular-nums">
-                        {result.percent}% {language === 'hi' ? 'सौहार्द संकेत' : 'Alignment'}
+                        {result.percent}% {language === 'hi' ? 'नाम झलक' : 'Fun Preview'}
                       </p>
                     </div>
                   </div>
@@ -294,15 +296,15 @@ export function CompatibilityPreviewSection({
                     >
                       <Sparkles className="w-4 h-4 text-[#E8C988] shrink-0" aria-hidden="true" />
                       <span>
-                        {language === 'hi' ? 'मैच स्कोर देखें' : 'Check Match Score'}
+                        {language === 'hi' ? 'मनोरंजक झलक देखें' : 'See Fun Preview'}
                       </span>
                       <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
                     </button>
 
                     <p className="text-[11px] text-[#6E6178]">
                       {language === 'hi'
-                        ? '* केवल त्वरित झलक। सटीक ३६ गुण मिलान हेतु जन्म तिथि व समय आवश्यक है।'
-                        : '* Quick preview only. Real 36-Guna Milan needs birth date & time.'}
+                        ? '* केवल मनोरंजक नाम झलक। यह वास्तविक वैदिक ३६ गुण मिलान नहीं है—सच्चे मिलान के लिए जन्म तिथि व समय आवश्यक है।'
+                        : '* Entertainment preview only—not a genuine 36-Guna Kundli calculation. Real matching requires birth date, time & place.'}
                     </p>
                   </div>
                 </form>

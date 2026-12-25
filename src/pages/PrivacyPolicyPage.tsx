@@ -1,4 +1,4 @@
-import { Lock, MessageCircle, ShieldCheck } from 'lucide-react';
+import { Lock, Mail, MessageCircle, ShieldCheck } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Container } from '@/src/components/common/Container';
 import { EditorialBanner } from '@/src/components/common/EditorialBanner';
@@ -7,6 +7,7 @@ import { useDocumentTitle } from '@/src/hooks/useDocumentTitle';
 import { ROUTES } from '@/src/lib/routes';
 import {
   buildWhatsAppUrl,
+  CONTACT_EMAIL,
   SERVICE_REGION,
   WHATSAPP_DISPLAY_PHONE,
 } from '@/src/lib/whatsapp';
@@ -19,8 +20,8 @@ const POLICY_SECTIONS = [
       hi: '1. परिचय एवं दायरा',
     },
     body: {
-      en: 'DIVINE UNIVERSE, led by Astro Aaradhya, provides private woman-to-woman Vedic astrology, Kundli analysis, Tarot guidance, numerology, and Vastu consultation services online for women in India and worldwide. This Privacy Policy explains how personal details shared through our website, forms, or WhatsApp are collected, protected, and deleted.',
-      hi: 'DIVINE UNIVERSE (ज्योतिषाचार्य एस्ट्रो आराध्या) भारत एवं विश्वभर की महिलाओं के लिए निजी वैदिक ज्योतिष, कुंडली विश्लेषण, टैरो, अंकज्योतिष व वास्तु परामर्श प्रदान करता है। यह गोपनीयता नीति बताती है कि आपकी जानकारी कैसे सुरक्षित रखी जाती है।',
+      en: 'ASTRO AARADHYA provides private woman-to-woman Vedic astrology, Kundli analysis, Tarot guidance, numerology, and Vastu consultation services online for women in India and worldwide. This Privacy Policy explains how personal details shared through our website, forms, or WhatsApp are collected, protected, and deleted.',
+      hi: 'ASTRO AARADHYA (एस्ट्रो आराध्या) भारत एवं विश्वभर की महिलाओं के लिए निजी वैदिक ज्योतिष, कुंडली विश्लेषण, टैरो, अंकज्योतिष व वास्तु परामर्श प्रदान करता है। यह गोपनीयता नीति बताती है कि आपकी जानकारी कैसे सुरक्षित रखी जाती है।',
     },
   },
   {
@@ -52,8 +53,8 @@ const POLICY_SECTIONS = [
       hi: '4. कुकीज़, लोकल स्टोरेज एवं विज्ञापन',
     },
     body: {
-      en: 'This website stores your preferred display language (English or Hindi) locally inside your browser so the site opens comfortably on repeat visits. If Google Ads or analytics tags are enabled on the live domain, they may use standard browser cookies to measure aggregate page visits and ad effectiveness—never to display or transmit your personal Kundli notes or private WhatsApp conversations.',
-      hi: 'यह वेबसाइट आपकी पसंदीदा भाषा (अंग्रेज़ी या हिन्दी) आपके ब्राउज़र में सहेजती है। यदि लाइव डोमेन पर Google Ads या एनालिटिक्स टैग सक्रिय होते हैं, तो वे केवल कुल विज़िट और विज्ञापन प्रदर्शन मापने के लिए मानक कुकीज़ का उपयोग कर सकते हैं—आपके निजी नोट्स या WhatsApp चैट को कभी नहीं।',
+      en: 'This website stores your preferred display language (English or Hindi) in browser session storage for the current browsing session. Website forms prepare WhatsApp or email drafts locally inside your browser and are not stored on a website database. Active analytics tags—Google Analytics 4 (G-KB1V2TRF43) and Google Tag Manager (GTM-K3RZ4JR7)—are currently loaded to measure aggregate page visits, referral sources, and click events (such as WhatsApp or booking button taps); they do not receive your private Kundli notes or WhatsApp messages. Dedicated UK/EU cookie consent controls have not yet been implemented on this site—visitors in the UK or EU who wish to restrict analytics cookies may use their browser privacy or cookie settings.',
+      hi: 'यह वेबसाइट आपके वर्तमान ब्राउज़िंग सत्र के लिए पसंदीदा भाषा (अंग्रेज़ी या हिन्दी) ब्राउज़र सेशन स्टोरेज में सहेजती है। वेबसाइट के फ़ॉर्म आपके ब्राउज़र में ही WhatsApp या ईमेल ड्राफ़्ट तैयार करते हैं और किसी वेबसाइट डेटाबेस में सहेजे नहीं जाते। कुल विज़िट, ट्रैफ़िक स्रोत और बटन क्लिक मापने के लिए Google Analytics 4 (G-KB1V2TRF43) और Google Tag Manager (GTM-K3RZ4JR7) सक्रिय हैं—इन्हें आपकी निजी कुंडली जानकारी या WhatsApp संदेश नहीं भेजे जाते। इस वेबसाइट पर अभी अलग से UK/EU कुकी सहमति बैनर लागू नहीं किया गया है; यदि आप एनालिटिक्स कुकीज़ सीमित करना चाहें तो ब्राउज़र की गोपनीयता सेटिंग्स का उपयोग कर सकती हैं।',
     },
   },
   {
@@ -96,11 +97,11 @@ export function PrivacyPolicyPage() {
 
   useDocumentTitle(
     language === 'hi'
-      ? 'गोपनीयता नीति | DIVINE UNIVERSE — एस्ट्रो आराध्या'
-      : 'Privacy Policy | DIVINE UNIVERSE — Astro Aaradhya',
+      ? 'गोपनीयता नीति | ASTRO AARADHYA — एस्ट्रो आराध्या'
+      : 'Privacy Policy | ASTRO AARADHYA',
     language === 'hi'
-      ? 'DIVINE UNIVERSE की औपचारिक गोपनीयता नीति: डेटा सुरक्षा, कुकीज़, WhatsApp गोपनीयता और डेटा हटाने के आपके अधिकार।'
-      : 'Official Privacy Policy for DIVINE UNIVERSE by Astro Aaradhya. Learn how personal details, cookies, WhatsApp chats, and deletion requests are protected.',
+      ? 'ASTRO AARADHYA की औपचारिक गोपनीयता नीति: डेटा सुरक्षा, कुकीज़, WhatsApp गोपनीयता और डेटा हटाने के आपके अधिकार।'
+      : 'Official Privacy Policy for ASTRO AARADHYA. Learn how personal details, cookies, WhatsApp chats, and deletion requests are protected.',
     { lang: language }
   );
 
@@ -117,7 +118,7 @@ export function PrivacyPolicyPage() {
         description={
           language === 'hi'
             ? 'प्रभावी तिथि: दिसंबर 2026 · महिलाओं एवं युवतियों के व्यक्तिगत डेटा, जन्म विवरण और निजी संवाद की सुरक्षा के लिए हमारी स्पष्ट नीति।'
-            : 'Effective Date: December 2026 · Clear, transparent standards explaining how DIVINE UNIVERSE protects your contact details, birth data, and private questions.'
+            : 'Effective Date: December 2026 · Clear, transparent standards explaining how ASTRO AARADHYA protects your contact details, birth data, and private questions.'
         }
         imageSrc="/src/assets/images/personal_spiritual_growth_1797848992144.webp"
         imageAlt={
@@ -186,6 +187,15 @@ export function PrivacyPolicyPage() {
                   className="font-medium tabular-nums hover:text-[#1B6B46] transition-colors"
                 >
                   WhatsApp · {WHATSAPP_DISPLAY_PHONE}
+                </a>
+              </p>
+              <p className="flex items-center gap-2.5">
+                <Mail className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                <a
+                  href={`mailto:${CONTACT_EMAIL}`}
+                  className="font-medium hover:text-[#9A6E1C] transition-colors break-all"
+                >
+                  {CONTACT_EMAIL}
                 </a>
               </p>
               <p className="flex items-center gap-2.5 text-xs sm:text-sm text-[#433A4B]">

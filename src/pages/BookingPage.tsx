@@ -90,7 +90,9 @@ export function BookingPage() {
 
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (!fullName.trim() || !phone.trim() || !city.trim()) {
+    const cleanedPhone = phone.trim();
+    const digitsOnly = cleanedPhone.replace(/\D/g, '');
+    if (!fullName.trim() || !cleanedPhone || !city.trim()) {
       setError(
         isHi
           ? 'कृपया अपना नाम, WhatsApp मोबाइल नंबर और शहर / देश लिखें।'
@@ -98,8 +100,16 @@ export function BookingPage() {
       );
       return;
     }
+    if (!/^[+\d\s().-]+$/.test(cleanedPhone) || digitsOnly.length < 8 || digitsOnly.length > 15) {
+      setError(
+        isHi
+          ? 'कृपया सही WhatsApp या फ़ोन नंबर लिखें (देश कोड सहित 8 से 15 अंक)।'
+          : 'Please enter a valid WhatsApp or phone number (8 to 15 digits, e.g. +91 98765 43210).'
+      );
+      return;
+    }
     setError(null);
-    const refId = `DU-${String(Date.now()).slice(-5)}`;
+    const refId = `AA-${String(Date.now()).slice(-5)}`;
     setBookedRef(refId);
   };
 
@@ -212,7 +222,7 @@ export function BookingPage() {
                 <div className="py-6 text-center space-y-5">
                   <CheckCircle2 className="w-14 h-14 text-[#1B6B46] mx-auto" aria-hidden="true" />
                   <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#9A6E1C] tabular-nums">
-                    {isHi ? `बुकिंग संदर्भ: ${bookedRef}` : `Booking Reference: ${bookedRef}`}
+                    {isHi ? `अनुरोध संदर्भ: ${bookedRef}` : `Draft Reference: ${bookedRef}`}
                   </p>
                   <h2
                     className={`text-2xl sm:text-3xl font-semibold text-[#231936] ${
@@ -220,8 +230,8 @@ export function BookingPage() {
                     }`}
                   >
                     {isHi
-                      ? 'आपका परामर्श अनुरोध सफलतापूर्वक दर्ज हुआ'
-                      : 'Your Consultation Request Is Received'}
+                      ? 'आपका बुकिंग विवरण WhatsApp पर भेजने के लिए तैयार है'
+                      : 'Your Booking Details Are Ready to Send on WhatsApp'}
                   </h2>
 
                   <div className="max-w-lg mx-auto rounded-xl border border-[#C89535]/35 bg-[#F7EFE1] p-5 text-left space-y-2 text-sm text-[#231936]">
@@ -266,13 +276,13 @@ export function BookingPage() {
                   </div>
 
                   <p
-                    className={`max-w-md mx-auto text-xs sm:text-sm text-[#433A4B] ${
+                    className={`max-w-lg mx-auto text-xs sm:text-sm font-medium text-[#231936] leading-[1.65] ${
                       isHi ? 'font-hindi' : ''
                     }`}
                   >
                     {isHi
-                      ? 'आराध्या जी आपके शहर के अनुसार आरामदायक समय तय करने के लिए WhatsApp पर संपर्क करेंगी।'
-                      : 'Aaradhya Ji will message you on WhatsApp to confirm a comfortable time for your city.'}
+                      ? 'आपकी बुकिंग अभी कन्फर्म नहीं हुई है। कृपया नीचे दिए बटन से अपना विवरण WhatsApp पर भेजें—एस्ट्रो आराध्या द्वारा अनुरोध स्वीकार किए जाने के बाद ही आपका समय पक्का होगा।'
+                      : 'Your booking is not confirmed yet. Tap below to send this request on WhatsApp—your slot is confirmed only after Astro Aaradhya receives and accepts it.'}
                   </p>
 
                   <div className="pt-2 flex flex-wrap items-center justify-center gap-3.5">
@@ -285,8 +295,8 @@ export function BookingPage() {
                       <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
                       <span>
                         {isHi
-                          ? 'WhatsApp पर विवरण भेजकर पुष्टि करें'
-                          : 'Confirm & Send on WhatsApp'}
+                          ? 'WhatsApp पर अनुरोध भेजें'
+                          : 'Send Request on WhatsApp'}
                       </span>
                     </a>
 
@@ -539,7 +549,7 @@ export function BookingPage() {
                     <Button type="submit" variant="primary" size="lg">
                       <Calendar className="w-4 h-4 shrink-0" aria-hidden="true" />
                       <span>
-                        {isHi ? 'परामर्श अनुरोध भेजें' : 'Confirm Appointment Request'}
+                        {isHi ? 'WhatsApp बुकिंग तैयार करें' : 'Prepare Booking for WhatsApp'}
                       </span>
                     </Button>
 

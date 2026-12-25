@@ -11,7 +11,7 @@ export function WhatsAppFloatButton() {
 
   const href = buildWhatsAppUrl(
     language === 'hi'
-      ? 'नमस्ते आराध्या जी, मुझे दिव्य ब्रह्माण्ड से ज्योतिष परामर्श / कुंडली मिलान की जानकारी चाहिए।'
+      ? 'नमस्ते आराध्या जी, मुझे एस्ट्रो आराध्या से ज्योतिष परामर्श / कुंडली मिलान की जानकारी चाहिए।'
       : 'Namaste Aaradhya Ji, I would like astrology, love match, or Kundli guidance.'
   );
 

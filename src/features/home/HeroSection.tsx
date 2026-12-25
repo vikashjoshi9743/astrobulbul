@@ -71,7 +71,7 @@ export function HeroSection() {
               <div className="flex items-start gap-2.5">
                 <Heart className="w-4 h-4 text-[#B85A14] mt-0.5 shrink-0" aria-hidden="true" />
                 <div>
-                  <p className="text-sm font-semibold text-[#231936] tabular-nums">4,800+ Women</p>
+                  <p className="text-sm font-semibold text-[#231936]">English &amp; Hindi</p>
                   <p className="text-xs text-[#6E6178]">
                     {language === 'hi' ? 'निजी परामर्श सत्र' : 'Private readings'}
                   </p>

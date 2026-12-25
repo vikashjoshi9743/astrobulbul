@@ -39,7 +39,7 @@ const ROUTES_META = [
   {
     route: '/stories',
     title: 'Women’s Guidance Topics & Journeys | Astro Aaradhya',
-    description: 'Explore how 4,800+ women across India and 28 countries seek calm, private clarity on love marriage, breakup healing, career growth & family harmony.',
+    description: 'Explore how women across India and 28 countries seek calm, private clarity on love marriage, breakup healing, career growth & family harmony.',
   },
   {
     route: '/booking',

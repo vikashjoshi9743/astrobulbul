@@ -115,7 +115,7 @@ export function Navbar() {
           {/* Brand Identity */}
           <Link
             to={ROUTES.home}
-            aria-label="DIVINE UNIVERSE Home"
+            aria-label="ASTRO AARADHYA Home"
             className="inline-flex items-center shrink-0 max-[339px]:shrink max-[339px]:min-w-0 rounded-sm focus-visible:outline-2 focus-visible:outline-[#9A6E1C]"
           >
             <span className="hidden sm:inline-flex">
