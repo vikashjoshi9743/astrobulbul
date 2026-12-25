@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Replace with your final custom domain after connecting a custom domain
-Sitemap: https://divine-universe01.vercel.app/sitemap.xml
+Sitemap: https://astrobulbul.vercel.app/sitemap.xml

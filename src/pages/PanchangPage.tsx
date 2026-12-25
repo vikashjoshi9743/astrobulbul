@@ -131,6 +131,11 @@ export function PanchangPage() {
               </strong>
               {t(todayGuide.auspiciousFocus)}
             </p>
+            <p className="mt-3 text-xs text-[#6E6178] leading-[1.55]">
+              {language === 'hi'
+                ? 'नोट: ऊपर दिखाई गई पक्ष व तिथि औसत चंद्र चक्र पर आधारित अनुमानित संदर्भ है। आपके शहर के सूर्योदय व टाइम ज़ोन के अनुसार सटीक तिथि व मुहूर्त ±1 तिथि तक बदल सकता है—शुभ कार्यों से पहले स्थानीय पंचांग या व्यक्तिगत परामर्श से पुष्टि अवश्य करें।'
+                : 'Note: The Paksha & Tithi shown above is an approximate reference based on the mean lunar cycle and may differ by ±1 Tithi depending on your city’s sunrise and timezone. Please confirm with a local Panchang or private consultation before important ceremonies.'}
+            </p>
           </div>
 
           {/* Weekly Panchang & Rahukaal Reference Table */}

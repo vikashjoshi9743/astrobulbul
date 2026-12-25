@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import { usePrefersReducedMotion } from '@/src/hooks/usePrefersReducedMotion';
 
 const EASE_CALM = [0.22, 1, 0.36, 1] as const;
@@ -25,7 +25,7 @@ export function MotionReveal({
   }
 
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0, y: yOffset }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.12 }}
@@ -33,7 +33,7 @@ export function MotionReveal({
       className={className}
     >
       {children}
-    </motion.div>
+    </m.div>
   );
 }
 
@@ -51,7 +51,7 @@ export function StaggerGrid({ children, className = '' }: StaggerGridProps) {
   }
 
   return (
-    <motion.div
+    <m.div
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 0.08 }}
@@ -66,7 +66,7 @@ export function StaggerGrid({ children, className = '' }: StaggerGridProps) {
       className={className}
     >
       {children}
-    </motion.div>
+    </m.div>
   );
 }
 
@@ -84,7 +84,7 @@ export function StaggerItem({
   }
 
   return (
-    <motion.div
+    <m.div
       variants={{
         hidden: { opacity: 0, y: 18 },
         visible: {
@@ -96,7 +96,7 @@ export function StaggerItem({
       className={className}
     >
       {children}
-    </motion.div>
+    </m.div>
   );
 }
 

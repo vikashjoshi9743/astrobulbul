@@ -126,7 +126,7 @@ export function AboutPage() {
 
   const whatsappHref = buildWhatsAppUrl(
     language === 'hi'
-      ? 'नमस्ते आराध्या जी, मैं आपकी ज्योतिष सेवाओं और परामर्श के बारे में जानना चाहती/चाहता हूँ।'
+      ? 'नमस्ते आराध्या जी, मैं आपकी ज्योतिष सेवाओं और परामर्श के बारे में जानना चाहती हूँ।'
       : 'Namaste Aaradhya Ji, I would like to learn more about your astrology consultations.'
   );
 

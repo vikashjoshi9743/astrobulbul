@@ -181,7 +181,7 @@ export const SITE_COPY: SiteCopy = {
     },
     description: {
       en: 'The celestial coordinate you sought does not reside along this ecliptic path. Return to the central sanctuary to continue your journey.',
-      hi: 'आप जिस खगोलीय पथ की खोज कर रहे हैं, वह यहाँ स्थित नहीं है। अपनी यात्रा जारी रखने के लिए मुख्य पृष्ठ पर लौटें।',
+      hi: 'आप जिस मार्ग को ढूँढ रही हैं, वह यहाँ उपलब्ध नहीं है। अपनी यात्रा जारी रखने के लिए मुख्य पृष्ठ पर लौटें।',
     },
     returnHome: {
       en: 'Return to Sanctuary',

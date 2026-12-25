@@ -9,7 +9,7 @@ if (!fs.existsSync(templatePath)) {
   process.exit(0);
 }
 
-const SITE_URL = (process.env.VITE_SITE_URL || 'https://divine-universe01.vercel.app').replace(/\/+$/, '');
+const SITE_URL = (process.env.VITE_SITE_URL || 'https://astrobulbul.vercel.app').replace(/\/+$/, '');
 const template = fs.readFileSync(templatePath, 'utf8');
 
 function escapeAttr(str) {

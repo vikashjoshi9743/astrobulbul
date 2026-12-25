@@ -5,7 +5,7 @@
  * Keeps the current temporary Vercel URL until a custom domain is purchased.
  * Override at build time via VITE_SITE_URL when moving to a custom domain.
  */
-const DEFAULT_SITE_URL = 'https://divine-universe01.vercel.app';
+const DEFAULT_SITE_URL = 'https://astrobulbul.vercel.app';
 
 const envSiteUrl =
   typeof import.meta !== 'undefined' && import.meta.env?.VITE_SITE_URL

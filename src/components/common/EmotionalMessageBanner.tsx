@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import { Container } from '@/src/components/common/Container';
 import { useLanguage } from '@/src/contexts/LanguageContext';
 import { usePrefersReducedMotion } from '@/src/hooks/usePrefersReducedMotion';
@@ -138,7 +138,7 @@ export function EmotionalMessageBanner({ variant }: EmotionalMessageBannerProps)
       className="bg-[#FCF7ED] py-4 sm:py-5"
     >
       <Container>
-        <motion.div
+        <m.div
           initial={prefersReduced ? false : { opacity: 0, y: 14 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
@@ -146,23 +146,23 @@ export function EmotionalMessageBanner({ variant }: EmotionalMessageBannerProps)
           className="relative w-full max-w-full overflow-hidden rounded-[20px] border border-[#C89535]/30 bg-gradient-to-r from-[#FBF0EC] via-[#FCF7ED] to-[#F8EBD9] px-6 py-5 md:min-h-[116px] flex flex-col items-center justify-center text-center shadow-[0_12px_30px_-20px_rgba(154,110,28,0.35)]"
         >
           {/* Left & Right Symmetrical Rangoli / Mandala Accents */}
-          <motion.div
+          <m.div
             aria-hidden="true"
             animate={prefersReduced ? undefined : { rotate: 360 }}
             transition={{ duration: 42, repeat: Infinity, ease: 'linear' }}
             className="pointer-events-none absolute -left-8 sm:-left-4 top-1/2 -translate-y-1/2 w-28 h-28 sm:w-32 sm:h-32 opacity-80"
           >
             <RangoliAccent className="w-full h-full" />
-          </motion.div>
+          </m.div>
 
-          <motion.div
+          <m.div
             aria-hidden="true"
             animate={prefersReduced ? undefined : { rotate: -360 }}
             transition={{ duration: 42, repeat: Infinity, ease: 'linear' }}
             className="pointer-events-none absolute -right-8 sm:-right-4 top-1/2 -translate-y-1/2 w-28 h-28 sm:w-32 sm:h-32 opacity-80"
           >
             <RangoliAccent className="w-full h-full" />
-          </motion.div>
+          </m.div>
 
           <p
             className={`relative z-10 max-w-3xl text-[#231936] leading-[1.28] tracking-[-0.015em] ${
@@ -182,7 +182,7 @@ export function EmotionalMessageBanner({ variant }: EmotionalMessageBannerProps)
           >
             {t(copy.subtitle)}
           </p>
-        </motion.div>
+        </m.div>
       </Container>
     </section>
   );

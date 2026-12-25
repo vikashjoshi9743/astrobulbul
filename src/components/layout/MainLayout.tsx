@@ -11,7 +11,7 @@ const FirstIntroModal = lazy(() =>
   }))
 );
 
-const INTRO_SESSION_KEY = 'divine_universe_intro_seen_v1';
+const INTRO_SESSION_KEY = 'astro_aaradhya_intro_seen_v1';
 
 interface MainLayoutProps {
   children: ReactNode;

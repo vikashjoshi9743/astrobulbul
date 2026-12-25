@@ -1,8 +1,9 @@
-import { useEffect, useState, type FormEvent } from 'react';
-import { AnimatePresence, motion } from 'framer-motion';
+import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
+import { AnimatePresence, m } from 'framer-motion';
 import { CheckCircle2, Clock, Lock, MessageCircle, Sparkles, X } from 'lucide-react';
 import { useLanguage } from '@/src/contexts/LanguageContext';
 import { MAIN_SERVICE_CATEGORIES } from '@/src/data/serviceCategoriesData';
+import { useDialogAccessibility } from '@/src/hooks/useDialogAccessibility';
 import { usePrefersReducedMotion } from '@/src/hooks/usePrefersReducedMotion';
 import {
   getDailyCutoffCountdown,
@@ -11,7 +12,12 @@ import {
 } from '@/src/lib/dailyWindow';
 import { buildWhatsAppUrl } from '@/src/lib/whatsapp';
 
-const SESSION_KEY = 'divine_universe_intro_seen_v1';
+const SESSION_KEY = 'astro_aaradhya_intro_seen_v1';
+
+function isValidPhone(raw: string): boolean {
+  const digits = raw.replace(/\D/g, '');
+  return digits.length >= 8 && digits.length <= 15;
+}
 
 function MandalaCornerArc() {
   return (
@@ -60,6 +66,7 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
   const [phone, setPhone] = useState('');
   const [error, setError] = useState<string | null>(null);
   const [submitted, setSubmitted] = useState(false);
+  const dialogRef = useRef<HTMLDivElement>(null);
 
   // Run the 1-second countdown timer ONLY while the modal is open
   useEffect(() => {
@@ -82,49 +89,20 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
     return () => window.removeEventListener(OPEN_FIRST_INTRO_EVENT, handleOpen);
   }, []);
 
-  // Gently auto-open once per session after 25s so visitors can read calmly first
-  useEffect(() => {
-    if (initialOpen) return;
-    try {
-      if (window.sessionStorage.getItem(SESSION_KEY)) return;
-    } catch {
-      return;
-    }
-    const timer = window.setTimeout(() => {
-      try {
-        window.sessionStorage.setItem(SESSION_KEY, '1');
-      } catch {
-        // Ignore storage errors
-      }
-      setOpen(true);
-    }, 25000);
-    return () => window.clearTimeout(timer);
-  }, [initialOpen]);
-
-  // Escape key closes modal cleanly
-  useEffect(() => {
-    if (!open) return;
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') {
-        setOpen(false);
-      }
-    };
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
-  }, [open]);
-
   const selectedCategory =
     MAIN_SERVICE_CATEGORIES.find((c) => c.id === categoryId) ??
     MAIN_SERVICE_CATEGORIES[0];
 
-  const handleClose = () => {
+  const handleClose = useCallback(() => {
     try {
       window.sessionStorage.setItem(SESSION_KEY, '1');
     } catch {
       // Ignore
     }
     setOpen(false);
-  };
+  }, []);
+
+  useDialogAccessibility(open, handleClose, dialogRef);
 
   const whatsappUrl = buildWhatsAppUrl(
     isHi
@@ -142,6 +120,14 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
       );
       return;
     }
+    if (!isValidPhone(phone)) {
+      setError(
+        isHi
+          ? 'कृपया देश कोड सहित सही WhatsApp नंबर लिखें (8 से 15 अंक)।'
+          : 'Please enter a valid WhatsApp number (8 to 15 digits, including country code).'
+      );
+      return;
+    }
     setError(null);
     setSubmitted(true);
   };
@@ -149,7 +135,7 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
   return (
     <AnimatePresence>
       {open && (
-        <motion.div
+        <m.div
           key="first-intro-backdrop"
           initial={prefersReduced ? false : { opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -158,11 +144,13 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
           onClick={handleClose}
           className="fixed inset-0 z-[70] flex items-center justify-center bg-[#231936]/45 backdrop-blur-[3px] p-3 sm:p-5"
         >
-          <motion.div
+          <m.div
+            ref={dialogRef}
             id="first-intro-modal"
             role="dialog"
             aria-modal="true"
             aria-labelledby="first-intro-modal-title"
+            tabIndex={-1}
             initial={prefersReduced ? false : { opacity: 0, y: 14, scale: 0.97 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={prefersReduced ? undefined : { opacity: 0, y: 10, scale: 0.98 }}
@@ -374,8 +362,8 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
                 )}
               </div>
             </div>
-          </motion.div>
-        </motion.div>
+          </m.div>
+        </m.div>
       )}
     </AnimatePresence>
   );
