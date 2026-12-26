@@ -95,11 +95,6 @@ const MICRO_TRUST_ITEMS = [
     title: { en: '100% Confidential', hi: 'पूर्णतः गोपनीय मंच' },
     desc: { en: 'Zero spam · Never shared', hi: 'कोई स्पैम नहीं · पूरी सुरक्षा' },
   },
-  {
-    icon: Globe2,
-    title: { en: 'India & 28 Countries', hi: 'भारत व २८ देश' },
-    desc: { en: 'English, Hindi & Hinglish', hi: 'अंग्रेज़ी व हिन्दी में सुविधा' },
-  },
 ] as const;
 
 export function SacredDarshanSection() {
