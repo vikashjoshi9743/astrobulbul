@@ -272,8 +272,8 @@ export function EditorialServiceTierCard({
     <article
       className={`group relative rounded-[26px] border overflow-hidden flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_20px_40px_-22px_rgba(36,25,55,0.28)] ${
         featured
-          ? 'bg-[#FFFDF9] border-[#4B2E8A]/35 shadow-[0_18px_38px_-24px_rgba(36,25,55,0.26)]'
-          : 'bg-[#FFFDF9] border-[#C89535]/30 shadow-[0_12px_28px_-22px_rgba(36,25,55,0.18)]'
+          ? 'bg-[#FFFDF9] border-[#4B2E8A]/35 border-t-[3px] border-b-[3px] border-t-[#4B2E8A] border-b-[#4B2E8A] shadow-[0_18px_38px_-24px_rgba(36,25,55,0.26)]'
+          : 'bg-[#FFFDF9] border-[#C89535]/30 hover:border-[#4B2E8A]/35 hover:border-t-[3px] hover:border-b-[3px] hover:border-t-[#4B2E8A] hover:border-b-[#4B2E8A] shadow-[0_12px_28px_-22px_rgba(36,25,55,0.18)]'
       } ${className}`}
     >
       <div className="flex flex-col flex-1">
@@ -281,15 +281,17 @@ export function EditorialServiceTierCard({
         <div className="relative">
           <div
             aria-hidden="true"
-            className={`absolute inset-x-0 top-0 h-[118px] sm:h-[126px] ${
-              featured ? 'bg-gradient-to-br from-[#241937] via-[#31214F] to-[#4B2E8A]' : 'bg-transparent'
+            className={`absolute inset-x-0 top-0 h-[118px] sm:h-[126px] transition-colors duration-200 ${
+              featured
+                ? 'bg-gradient-to-br from-[#241937] via-[#31214F] to-[#4B2E8A]'
+                : 'bg-transparent group-hover:bg-gradient-to-br group-hover:from-[#241937] group-hover:via-[#31214F] group-hover:to-[#4B2E8A]'
             }`}
           />
 
           <div className="relative z-10 px-4 pt-4 pb-1 sm:px-5 sm:pt-5">
             <h3
-              className={`text-center leading-[1.18] min-h-[42px] flex items-center justify-center gap-2 ${
-                featured ? 'text-[#FCF7ED]' : 'text-[#4E3629]'
+              className={`text-center leading-[1.18] min-h-[42px] flex items-center justify-center gap-2 transition-colors duration-200 ${
+                featured ? 'text-[#FCF7ED]' : 'text-[#4E3629] group-hover:text-[#FCF7ED]'
               } ${
                 isHindi
                   ? 'font-hindi text-[18px] sm:text-[19px] font-semibold'
@@ -299,10 +301,10 @@ export function EditorialServiceTierCard({
               {ServiceIcon && (
                 <span
                   aria-hidden="true"
-                  className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border ${
+                  className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border transition-colors duration-200 ${
                     featured
                       ? 'bg-[#FCF7ED]/18 border-[#FCF7ED]/35 text-[#FCF7ED]'
-                      : 'bg-[#F4EEF9] border-[#4B2E8A]/20 text-[#4B2E8A]'
+                      : 'bg-[#F4EEF9] border-[#4B2E8A]/20 text-[#4B2E8A] group-hover:bg-[#FCF7ED]/18 group-hover:border-[#FCF7ED]/35 group-hover:text-[#FCF7ED]'
                   }`}
                 >
                   <ServiceIcon className="w-3.5 h-3.5" />

@@ -113,7 +113,7 @@ export function Navbar() {
       }`}
     >
       <Container className="max-[359px]:px-2">
-        <div className="flex h-16 sm:h-[72px] items-center justify-between gap-2 sm:gap-4 xl:gap-6">
+        <div className="flex h-16 sm:h-[72px] items-center justify-between gap-2 sm:gap-3 xl:gap-4">
           {/* Brand Identity */}
           <Link
             to={ROUTES.home}
@@ -131,7 +131,7 @@ export function Navbar() {
           {/* Primary Desktop Navigation */}
           <nav
             aria-label={t(SITE_COPY.nav.primaryNavAria)}
-            className="hidden xl:flex items-center gap-5 2xl:gap-7"
+            className="hidden xl:flex items-center gap-3 2xl:gap-6"
           >
             {NAVIGATION_ITEMS.map((item) => {
               const isServices = item.path === ROUTES.services;
@@ -223,24 +223,24 @@ export function Navbar() {
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden md:inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-full bg-[#1B6B46] text-[#FCF7ED] hover:bg-[#155739] text-xs font-semibold whitespace-nowrap shrink-0 transition-colors"
+              className="hidden md:inline-flex items-center gap-1.5 h-9 px-3.5 rounded-full bg-[#1B6B46] text-[#FCF7ED] hover:bg-[#155739] text-xs font-medium whitespace-nowrap shrink-0 transition-colors shadow-xs"
             >
-              <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <MessageCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
               <span>WhatsApp</span>
             </a>
 
             <div
               role="group"
               aria-label={t(SITE_COPY.languageToggle.ariaLabel)}
-              className="inline-flex items-center gap-1 rounded-full border border-[#8F7448] bg-[#F5ECDA] p-1"
+              className="inline-flex items-center gap-0.5 rounded-full border border-[#C89535]/45 bg-[#F5ECDA]/80 p-0.5"
             >
               <button
                 type="button"
                 onClick={() => setLanguage('en')}
                 aria-pressed={language === 'en'}
-                className={`inline-flex items-center justify-center min-h-[44px] min-w-[44px] px-2 sm:px-3 rounded-full text-xs font-medium tracking-[0.02em] whitespace-nowrap transition-colors duration-150 cursor-pointer ${
+                className={`inline-flex items-center justify-center h-8 px-2.5 rounded-full text-xs font-medium tracking-[0.02em] whitespace-nowrap transition-colors duration-150 cursor-pointer ${
                   language === 'en'
-                    ? 'bg-[#241937] text-[#FCF7ED]'
+                    ? 'bg-[#241937] text-[#FCF7ED] shadow-xs'
                     : 'text-[#433A4B] hover:text-[#241937]'
                 }`}
               >
@@ -250,9 +250,9 @@ export function Navbar() {
                 type="button"
                 onClick={() => setLanguage('hi')}
                 aria-pressed={language === 'hi'}
-                className={`inline-flex items-center justify-center min-h-[44px] min-w-[44px] px-2 sm:px-3 rounded-full text-xs font-medium font-hindi whitespace-nowrap transition-colors duration-150 cursor-pointer ${
+                className={`inline-flex items-center justify-center h-8 px-2.5 rounded-full text-xs font-medium font-hindi whitespace-nowrap transition-colors duration-150 cursor-pointer ${
                   language === 'hi'
-                    ? 'bg-[#241937] text-[#FCF7ED]'
+                    ? 'bg-[#241937] text-[#FCF7ED] shadow-xs'
                     : 'text-[#433A4B] hover:text-[#241937]'
                 }`}
               >
