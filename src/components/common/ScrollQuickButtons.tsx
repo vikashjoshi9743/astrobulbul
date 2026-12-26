@@ -56,7 +56,7 @@ export function ScrollQuickButtons() {
     <div
       role="group"
       aria-label={isHi ? 'पेज पर ऊपर या नीचे जाएँ' : 'Quick page scroll controls'}
-      className="fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] left-[calc(1rem+env(safe-area-inset-left))] sm:bottom-[calc(1.5rem+env(safe-area-inset-bottom))] sm:left-[calc(1.5rem+env(safe-area-inset-left))] z-40 flex flex-col gap-2"
+      className="fixed bottom-[calc(4.75rem+env(safe-area-inset-bottom))] right-[calc(1rem+env(safe-area-inset-right))] sm:bottom-[calc(5.25rem+env(safe-area-inset-bottom))] sm:right-[calc(1.5rem+env(safe-area-inset-right))] z-30 flex flex-col gap-2"
     >
       <button
         type="button"

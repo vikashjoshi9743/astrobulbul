@@ -6,8 +6,6 @@ import {
   ChevronRight,
   Lock,
   MessageCircle,
-  Pause,
-  Play,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Container } from '@/src/components/common/Container';
@@ -284,7 +282,6 @@ export function ServiceProblemBannerCarousel() {
   const prefersReduced = usePrefersReducedMotion();
 
   const [activeIndex, setActiveIndex] = useState(0);
-  const [isPaused, setIsPaused] = useState(false);
   const [isHovering, setIsHovering] = useState(false);
   const touchStartX = useRef<number | null>(null);
 
@@ -300,7 +297,7 @@ export function ServiceProblemBannerCarousel() {
     setActiveIndex((prev) => (prev - 1 + total) % total);
   }, [total]);
 
-  const shouldAutoPlay = !isPaused && !isHovering && !prefersReduced;
+  const shouldAutoPlay = !isHovering && !prefersReduced;
 
   useEffect(() => {
     if (!shouldAutoPlay) return;
@@ -417,26 +414,6 @@ export function ServiceProblemBannerCarousel() {
                     className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#E6C272]/35 bg-[#FCF7ED]/8 text-[#FCF7ED] hover:bg-[#E6C272] hover:text-[#241937] transition-colors cursor-pointer"
                   >
                     <ChevronLeft className="w-4 h-4" aria-hidden="true" />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setIsPaused((p) => !p)}
-                    aria-label={
-                      isPaused
-                        ? isHi
-                          ? 'बैनर फिर से चलाएँ'
-                          : 'Resume banner rotation'
-                        : isHi
-                          ? 'बैनर रोकें'
-                          : 'Pause banner rotation'
-                    }
-                    className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#E6C272]/35 bg-[#FCF7ED]/8 text-[#FCF7ED] hover:bg-[#E6C272] hover:text-[#241937] transition-colors cursor-pointer"
-                  >
-                    {isPaused ? (
-                      <Play className="w-3.5 h-3.5" aria-hidden="true" />
-                    ) : (
-                      <Pause className="w-3.5 h-3.5" aria-hidden="true" />
-                    )}
                   </button>
                   <button
                     type="button"
