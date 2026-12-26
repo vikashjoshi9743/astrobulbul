@@ -102,26 +102,26 @@ function RangoliAccent({ className = '' }: { className?: string }) {
       aria-hidden="true"
       className={className}
     >
-      <circle cx="60" cy="60" r="52" stroke="#C89535" strokeOpacity="0.35" strokeWidth="1" strokeDasharray="3 4" />
-      <circle cx="60" cy="60" r="36" stroke="#C27D78" strokeOpacity="0.35" strokeWidth="1.2" />
-      <circle cx="60" cy="60" r="14" stroke="#C89535" strokeOpacity="0.45" strokeWidth="1.2" />
+      <circle cx="60" cy="60" r="52" stroke="#B87D14" strokeOpacity="0.78" strokeWidth="1.6" strokeDasharray="4 4" />
+      <circle cx="60" cy="60" r="36" stroke="#A84A44" strokeOpacity="0.75" strokeWidth="1.6" />
+      <circle cx="60" cy="60" r="14" stroke="#B87D14" strokeOpacity="0.88" strokeWidth="1.8" />
       <path
         d="M60 12C65 28 72 35 88 40C72 45 65 52 60 68C55 52 48 45 32 40C48 35 55 28 60 12Z"
         fill="#C89535"
-        fillOpacity="0.14"
-        stroke="#C89535"
-        strokeOpacity="0.4"
-        strokeWidth="1"
+        fillOpacity="0.32"
+        stroke="#B87D14"
+        strokeOpacity="0.85"
+        strokeWidth="1.5"
       />
       <path
         d="M60 108C55 92 48 85 32 80C48 75 55 68 60 52C65 68 72 75 88 80C72 85 65 92 60 108Z"
         fill="#C27D78"
-        fillOpacity="0.14"
-        stroke="#C27D78"
-        strokeOpacity="0.38"
-        strokeWidth="1"
+        fillOpacity="0.3"
+        stroke="#A84A44"
+        strokeOpacity="0.82"
+        strokeWidth="1.5"
       />
-      <circle cx="60" cy="60" r="3.5" fill="#C89535" fillOpacity="0.55" />
+      <circle cx="60" cy="60" r="4" fill="#B85A14" fillOpacity="0.9" />
     </svg>
   );
 }
@@ -152,7 +152,7 @@ export function EmotionalMessageBanner({ variant }: EmotionalMessageBannerProps)
               aria-hidden="true"
               animate={prefersReduced ? undefined : { rotate: 360 }}
               transition={{ duration: 42, repeat: Infinity, ease: 'linear' }}
-              className="pointer-events-none absolute -left-8 sm:-left-4 top-1/2 -translate-y-1/2 w-28 h-28 sm:w-36 sm:h-36 opacity-85"
+              className="pointer-events-none absolute -left-2 sm:left-3 top-1/2 -translate-y-1/2 w-24 h-24 sm:w-32 sm:h-32 opacity-95 drop-shadow-[0_2px_8px_rgba(184,125,20,0.28)]"
             >
               <RangoliAccent className="w-full h-full" />
             </m.div>
@@ -161,7 +161,7 @@ export function EmotionalMessageBanner({ variant }: EmotionalMessageBannerProps)
               aria-hidden="true"
               animate={prefersReduced ? undefined : { rotate: -360 }}
               transition={{ duration: 42, repeat: Infinity, ease: 'linear' }}
-              className="pointer-events-none absolute -right-8 sm:-right-4 top-1/2 -translate-y-1/2 w-28 h-28 sm:w-36 sm:h-36 opacity-85"
+              className="pointer-events-none absolute -right-2 sm:right-3 top-1/2 -translate-y-1/2 w-24 h-24 sm:w-32 sm:h-32 opacity-95 drop-shadow-[0_2px_8px_rgba(184,125,20,0.28)]"
             >
               <RangoliAccent className="w-full h-full" />
             </m.div>
