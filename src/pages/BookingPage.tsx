@@ -23,6 +23,7 @@ import {
 } from '@/src/data/serviceCategoriesData';
 import { useDocumentTitle } from '@/src/hooks/useDocumentTitle';
 import { ROUTES } from '@/src/lib/routes';
+import { getSubServiceIcon } from '@/src/lib/serviceIcons';
 import { buildWhatsAppUrl, WHATSAPP_DISPLAY_PHONE } from '@/src/lib/whatsapp';
 
 const CONSULT_MODES = [
@@ -225,7 +226,7 @@ export function BookingPage() {
                     {isHi ? `अनुरोध संदर्भ: ${bookedRef}` : `Draft Reference: ${bookedRef}`}
                   </p>
                   <h2
-                    className={`text-2xl sm:text-3xl font-semibold text-[#231936] ${
+                    className={`mx-auto w-fit max-w-full text-2xl sm:text-3xl font-semibold title-royal-gradient pb-1 ${
                       isHi ? 'font-hindi' : 'font-editorial'
                     }`}
                   >
@@ -320,7 +321,7 @@ export function BookingPage() {
                       {isHi ? 'सरल व गोपनीय बुकिंग फ़ॉर्म' : 'Simple & Private Booking Form'}
                     </p>
                     <h2
-                      className={`mt-1 text-2xl font-semibold text-[#231936] ${
+                      className={`mt-1 w-fit max-w-full text-2xl font-semibold title-royal-gradient pb-1 ${
                         isHi ? 'font-hindi' : 'font-editorial'
                       }`}
                     >
@@ -367,11 +368,31 @@ export function BookingPage() {
                         </optgroup>
                       ))}
                     </select>
-                    <p className={`text-xs text-[#6E6178] ${isHi ? 'font-hindi' : ''}`}>
-                      <strong className="font-medium text-[#9A6E1C]">
-                        {isHi ? 'चुनी गई श्रेणी: ' : 'Selected category: '}
-                      </strong>
-                      {t(selectedEntry.category.title)} · {t(selectedEntry.service.chartFocus)}
+                    <p
+                      className={`inline-flex items-center gap-2 text-xs text-[#6E6178] ${
+                        isHi ? 'font-hindi' : ''
+                      }`}
+                    >
+                      {(() => {
+                        const SelectedIcon = getSubServiceIcon(
+                          selectedEntry.service.id,
+                          selectedEntry.category.id
+                        );
+                        return (
+                          <span
+                            aria-hidden="true"
+                            className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#F4EEF9] border border-[#4B2E8A]/20 text-[#4B2E8A]"
+                          >
+                            <SelectedIcon className="w-3.5 h-3.5" />
+                          </span>
+                        );
+                      })()}
+                      <span>
+                        <strong className="font-medium text-[#9A6E1C]">
+                          {isHi ? 'चुनी गई श्रेणी: ' : 'Selected category: '}
+                        </strong>
+                        {t(selectedEntry.category.title)} · {t(selectedEntry.service.chartFocus)}
+                      </span>
                     </p>
                   </div>
 

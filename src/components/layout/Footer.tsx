@@ -25,7 +25,7 @@ export function Footer() {
   return (
     <footer
       id="site-footer"
-      className="relative z-10 overflow-hidden border-t border-[#C89535]/40 bg-[#0B132B]"
+      className="relative z-10 overflow-hidden border-t border-[#C89535]/40 bg-[#1E1430]"
     >
       <Container className="relative z-10 py-8 sm:py-10 text-[#FCF7ED]">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
@@ -206,7 +206,7 @@ export function Footer() {
               <button
                 type="button"
                 onClick={handleBackToTop}
-                className="inline-flex items-center gap-1 rounded-full border border-[#C89535]/45 bg-[#1B2542] px-3 py-1 text-xs font-medium text-[#E6C272] hover:bg-[#243156] hover:border-[#E6C272] transition-colors cursor-pointer"
+                className="inline-flex items-center gap-1 rounded-full border border-[#C89535]/45 bg-[#2E2048] px-3 py-1 text-xs font-medium text-[#E6C272] hover:bg-[#3B295B] hover:border-[#E6C272] transition-colors cursor-pointer"
               >
                 <ArrowUp className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                 <span>{language === 'hi' ? 'ऊपर जाएँ' : 'Back to Top'}</span>

@@ -1,5 +1,5 @@
 import {
-  SAMPLE_PREVIEW_REVIEWS,
+  CLIENT_REVIEWS,
   type ClientReviewItem,
   type ReviewLanguage,
 } from '@/src/data/reviewsSeedData';
@@ -20,7 +20,7 @@ export interface NewReviewInput {
  * Storage boundary for Client Reviews.
  *
  * Currently stores visitor-submitted reviews in browser `localStorage` and
- * merges them with `SAMPLE_PREVIEW_REVIEWS` so the full UI can be tested now.
+ * merges them with `CLIENT_REVIEWS` (real WhatsApp client feedback).
  *
  * To enable real global reviews visible to ALL visitors later:
  * Replace the body of `loadReviews`, `submitReview`, and `removeLocalReview`
@@ -40,9 +40,8 @@ function readLocalReviews(): ClientReviewItem[] {
         typeof item.id === 'string' &&
         typeof item.name === 'string' &&
         typeof item.comment === 'string' &&
-        typeof item.rating === 'number' &&
-        item.rating >= 1 &&
-        item.rating <= 5
+        (item.rating === undefined ||
+          (typeof item.rating === 'number' && item.rating >= 1 && item.rating <= 5))
     );
   } catch {
     return [];
@@ -60,7 +59,7 @@ function writeLocalReviews(items: ClientReviewItem[]): void {
 
 export function loadReviews(): ClientReviewItem[] {
   const local = readLocalReviews();
-  return [...local, ...SAMPLE_PREVIEW_REVIEWS];
+  return [...local, ...CLIENT_REVIEWS];
 }
 
 export function submitReview(input: NewReviewInput): ClientReviewItem {
@@ -87,5 +86,5 @@ export function submitReview(input: NewReviewInput): ClientReviewItem {
 export function removeLocalReview(id: string): ClientReviewItem[] {
   const existing = readLocalReviews().filter((item) => item.id !== id);
   writeLocalReviews(existing);
-  return [...existing, ...SAMPLE_PREVIEW_REVIEWS];
+  return [...existing, ...CLIENT_REVIEWS];
 }

@@ -117,7 +117,7 @@ export function CityLandingPage({ citySlug }: CityLandingPageProps) {
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#9A6E1C]">
               {t(city.regionLabel)}
             </p>
-            <h2 className="font-editorial text-2xl sm:text-3xl font-bold text-[#231936] leading-tight">
+            <h2 className="w-fit max-w-full font-editorial text-2xl sm:text-3xl font-bold title-royal-gradient leading-tight pb-1">
               {t(city.localFocusTitle)}
             </h2>
             <p className="text-sm sm:text-base text-[#433A4B] leading-relaxed">
@@ -208,7 +208,7 @@ export function CityLandingPage({ citySlug }: CityLandingPageProps) {
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#9A6E1C]">
                 {isHi ? 'अन्य शहर' : 'OTHER CITIES SERVED'}
               </p>
-              <h2 className="font-editorial text-2xl font-bold text-[#231936] mt-1">
+              <h2 className="w-fit max-w-full font-editorial text-2xl font-bold title-royal-gradient mt-1 pb-1">
                 {isHi ? 'प्रमुख शहर व ऑनलाइन परामर्श' : 'Explore More City Consultations'}
               </h2>
             </div>

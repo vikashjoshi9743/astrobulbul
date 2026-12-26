@@ -110,7 +110,7 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
           </p>
           <h2
             id="quick-consult-title"
-            className={`mt-1 text-xl sm:text-2xl font-semibold text-[#231936] ${
+            className={`mt-1 w-fit max-w-full text-xl sm:text-2xl font-semibold title-royal-gradient pb-0.5 ${
               language === 'hi' ? 'font-hindi' : 'font-editorial'
             }`}
           >

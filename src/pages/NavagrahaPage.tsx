@@ -124,7 +124,7 @@ export function NavagrahaPage() {
               <div className="lg:col-span-8 space-y-6">
                 <div>
                   <h2
-                    className={`text-2xl sm:text-3xl font-semibold text-[#231936] ${
+                    className={`w-fit max-w-full text-2xl sm:text-3xl font-semibold title-royal-gradient pb-1 ${
                       language === 'hi' ? 'font-hindi' : 'font-editorial'
                     }`}
                   >

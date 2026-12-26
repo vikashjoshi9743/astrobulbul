@@ -176,10 +176,10 @@ export function RelationshipHeroSection() {
                       initial={prefersReduced ? false : { opacity: 0, y: 12 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.46, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
-                      className={`block bg-gradient-to-r from-[#8D6114] via-[#B85A14] to-[#C89535] bg-clip-text text-transparent ${
+                      className={`block w-fit max-w-full title-royal-gradient ${
                         language === 'hi'
                           ? 'font-semibold leading-[1.45] pt-1.5 pb-2.5 -mt-0.5'
-                          : 'italic font-medium pb-1'
+                          : 'italic font-medium pb-1 pr-1'
                       }`}
                     >
                       {currentHeadline.accent}

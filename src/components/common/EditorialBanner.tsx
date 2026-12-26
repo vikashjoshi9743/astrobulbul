@@ -69,10 +69,10 @@ export function EditorialBanner({
             )}
 
             <h1
-              className={`mt-2 font-editorial font-semibold text-[#231936] tracking-[-0.02em] ${
+              className={`mt-2 w-fit max-w-full font-editorial font-semibold title-royal-gradient tracking-[-0.02em] pb-1 ${
                 isHindi
-                  ? 'text-[clamp(1.75rem,3.1vw,2.65rem)] leading-[1.22]'
-                  : 'text-[clamp(1.9rem,3.2vw,2.9rem)] leading-[1.12]'
+                  ? 'text-[clamp(1.75rem,3.1vw,2.65rem)] leading-[1.28] pt-0.5'
+                  : 'text-[clamp(1.9rem,3.2vw,2.9rem)] leading-[1.15]'
               }`}
             >
               {title}

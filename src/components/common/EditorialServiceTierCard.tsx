@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from 'react';
-import { Lock, Sparkles, UserCheck } from 'lucide-react';
+import { Lock, Sparkles, UserCheck, type LucideIcon } from 'lucide-react';
 
 export interface EditorialServiceBulletItem {
   label: string;
@@ -8,6 +8,7 @@ export interface EditorialServiceBulletItem {
 
 interface EditorialServiceTierCardProps {
   title: string;
+  icon?: LucideIcon;
   imageSrc: string;
   imageAlt: string;
   highlightLabel: string;
@@ -35,6 +36,7 @@ interface EditorialServiceTierCardProps {
  */
 export function EditorialServiceTierCard({
   title,
+  icon: ServiceIcon,
   imageSrc,
   imageAlt,
   highlightLabel,
@@ -53,6 +55,7 @@ export function EditorialServiceTierCard({
   className = '',
 }: EditorialServiceTierCardProps) {
   const [imgError, setImgError] = useState(false);
+  const BadgeIcon = ServiceIcon ?? Sparkles;
 
   const normalizedBullets: readonly EditorialServiceBulletItem[] =
     bulletItems ?? bullets.map((label) => ({ label }));
@@ -97,12 +100,12 @@ export function EditorialServiceTierCard({
         <span
           className={`absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-semibold shadow-sm ${
             featured
-              ? 'bg-[#7C8460] text-[#FCF7ED]'
-              : 'bg-[#FFFDF9]/95 text-[#231936] border border-[#DEC9B9]'
+              ? 'bg-[#241937] text-[#FCF7ED]'
+              : 'bg-[#FFFDF9]/95 text-[#231936] border border-[#C89535]/35'
           } ${isHindi ? 'font-hindi' : ''}`}
         >
-          <Sparkles
-            className={`w-3 h-3 shrink-0 ${featured ? 'text-[#F3DC9F]' : 'text-[#9A6E1C]'}`}
+          <BadgeIcon
+            className={`w-3 h-3 shrink-0 ${featured ? 'text-[#E6C272]' : 'text-[#4B2E8A]'}`}
             aria-hidden="true"
           />
           <span>{countBadge}</span>
@@ -117,8 +120,8 @@ export function EditorialServiceTierCard({
         hasRichContent
           ? `w-full rounded-2xl border p-3.5 sm:p-4 ${
               featured
-                ? 'bg-[#FFFDF9]/90 border-[#7C8460]/25'
-                : 'bg-[#FFFDF9]/85 border-[#DEC9B9]/75'
+                ? 'bg-[#FFFDF9]/95 border-[#4B2E8A]/20'
+                : 'bg-[#FFFDF9]/90 border-[#C89535]/28'
             }`
           : 'mt-3.5 w-full max-w-[296px]'
       }
@@ -126,7 +129,7 @@ export function EditorialServiceTierCard({
       {listLabel && (
         <p
           className={`mb-2.5 text-[10.5px] font-semibold ${
-            featured ? 'text-[#5C6444]' : 'text-[#9A6E1C]'
+            featured ? 'text-[#4B2E8A]' : 'text-[#9A6E1C]'
           } ${isHindi ? 'font-hindi' : 'uppercase tracking-[0.1em]'}`}
         >
           {listLabel}
@@ -134,7 +137,7 @@ export function EditorialServiceTierCard({
       )}
 
       <ul
-        className={`text-[13px] text-[#4E3B31] leading-[1.45] ${
+        className={`text-[13px] text-[#433A4B] leading-[1.45] ${
           wide ? 'grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-2.5' : 'space-y-2'
         } ${isHindi ? 'font-hindi' : ''}`}
       >
@@ -143,7 +146,7 @@ export function EditorialServiceTierCard({
             <span
               aria-hidden="true"
               className={`mt-[7px] w-1.5 h-1.5 rounded-full shrink-0 ${
-                featured ? 'bg-[#7C8460]' : 'bg-[#B85A14]/80'
+                featured ? 'bg-[#4B2E8A]' : 'bg-[#C89535]'
               }`}
             />
             <div className="min-w-0">
@@ -160,8 +163,8 @@ export function EditorialServiceTierCard({
 
       {footerNote && (
         <p
-          className={`mt-3 pt-2.5 border-t border-[#DEC9B9]/60 text-xs font-semibold ${
-            featured ? 'text-[#5C6444]' : 'text-[#7C8460]'
+          className={`mt-3 pt-2.5 border-t border-[#C89535]/25 text-xs font-semibold ${
+            featured ? 'text-[#4B2E8A]' : 'text-[#9A6E1C]'
           } ${wide ? 'text-left' : 'text-center'} ${isHindi ? 'font-hindi' : ''}`}
         >
           {footerNote}
@@ -173,20 +176,20 @@ export function EditorialServiceTierCard({
   if (wide) {
     return (
       <article
-        className={`group relative rounded-[26px] border overflow-hidden transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_20px_40px_-22px_rgba(78,54,41,0.28)] ${
+        className={`group relative rounded-[26px] border overflow-hidden transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_20px_40px_-22px_rgba(36,25,55,0.28)] ${
           featured
-            ? 'bg-[#FBF6F0] border-[#7C8460]/50 shadow-[0_18px_38px_-24px_rgba(78,54,41,0.24)]'
-            : 'bg-[#FBF6F0] border-[#DEC9B9] shadow-[0_12px_28px_-22px_rgba(78,54,41,0.18)]'
+            ? 'bg-[#FFFDF9] border-[#4B2E8A]/35 shadow-[0_18px_38px_-24px_rgba(36,25,55,0.26)]'
+            : 'bg-[#FFFDF9] border-[#C89535]/30 shadow-[0_12px_28px_-22px_rgba(36,25,55,0.18)]'
         } ${className}`}
       >
         <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
           <div
             className={`lg:col-span-5 p-4 sm:p-5 flex flex-col ${
-              featured ? 'bg-[#7C8460]' : 'bg-[#F3E7DD]'
+              featured ? 'bg-[#241937]' : 'bg-[#F5ECDA]'
             }`}
           >
             <h3
-              className={`mb-3 text-center lg:text-left leading-[1.2] ${
+              className={`mb-3 flex items-center justify-center lg:justify-start gap-2 leading-[1.2] ${
                 featured ? 'text-[#FCF7ED]' : 'text-[#4E3629]'
               } ${
                 isHindi
@@ -194,7 +197,19 @@ export function EditorialServiceTierCard({
                   : 'font-editorial uppercase tracking-[0.04em] text-[18px] sm:text-[20px] font-semibold'
               }`}
             >
-              {title}
+              {ServiceIcon && (
+                <span
+                  aria-hidden="true"
+                  className={`inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border ${
+                    featured
+                      ? 'bg-[#FCF7ED]/18 border-[#FCF7ED]/35 text-[#FCF7ED]'
+                      : 'bg-[#F4EEF9] border-[#4B2E8A]/20 text-[#4B2E8A]'
+                  }`}
+                >
+                  <ServiceIcon className="w-4 h-4" />
+                </span>
+              )}
+              <span>{title}</span>
             </h3>
             <div className="flex-1">{imageFrame}</div>
           </div>
@@ -232,7 +247,7 @@ export function EditorialServiceTierCard({
                 >
                   <UserCheck
                     className={`w-3.5 h-3.5 mt-0.5 shrink-0 ${
-                      featured ? 'text-[#5C6444]' : 'text-[#9A6E1C]'
+                      featured ? 'text-[#4B2E8A]' : 'text-[#9A6E1C]'
                     }`}
                     aria-hidden="true"
                   />
@@ -255,10 +270,10 @@ export function EditorialServiceTierCard({
 
   return (
     <article
-      className={`group relative rounded-[26px] border overflow-hidden flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_20px_40px_-22px_rgba(78,54,41,0.28)] ${
+      className={`group relative rounded-[26px] border overflow-hidden flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_20px_40px_-22px_rgba(36,25,55,0.28)] ${
         featured
-          ? 'bg-[#FBF6F0] border-[#7C8460]/50 shadow-[0_18px_38px_-24px_rgba(78,54,41,0.24)]'
-          : 'bg-[#FBF6F0] border-[#DEC9B9] shadow-[0_12px_28px_-22px_rgba(78,54,41,0.18)]'
+          ? 'bg-[#FFFDF9] border-[#4B2E8A]/35 shadow-[0_18px_38px_-24px_rgba(36,25,55,0.26)]'
+          : 'bg-[#FFFDF9] border-[#C89535]/30 shadow-[0_12px_28px_-22px_rgba(36,25,55,0.18)]'
       } ${className}`}
     >
       <div className="flex flex-col flex-1">
@@ -267,13 +282,13 @@ export function EditorialServiceTierCard({
           <div
             aria-hidden="true"
             className={`absolute inset-x-0 top-0 h-[118px] sm:h-[126px] ${
-              featured ? 'bg-[#7C8460]' : 'bg-transparent'
+              featured ? 'bg-gradient-to-br from-[#241937] via-[#31214F] to-[#4B2E8A]' : 'bg-transparent'
             }`}
           />
 
           <div className="relative z-10 px-4 pt-4 pb-1 sm:px-5 sm:pt-5">
             <h3
-              className={`text-center leading-[1.18] min-h-[42px] flex items-center justify-center ${
+              className={`text-center leading-[1.18] min-h-[42px] flex items-center justify-center gap-2 ${
                 featured ? 'text-[#FCF7ED]' : 'text-[#4E3629]'
               } ${
                 isHindi
@@ -281,7 +296,19 @@ export function EditorialServiceTierCard({
                   : 'font-editorial uppercase tracking-[0.04em] text-[17px] sm:text-[18px] font-semibold'
               }`}
             >
-              {title}
+              {ServiceIcon && (
+                <span
+                  aria-hidden="true"
+                  className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border ${
+                    featured
+                      ? 'bg-[#FCF7ED]/18 border-[#FCF7ED]/35 text-[#FCF7ED]'
+                      : 'bg-[#F4EEF9] border-[#4B2E8A]/20 text-[#4B2E8A]'
+                  }`}
+                >
+                  <ServiceIcon className="w-3.5 h-3.5" />
+                </span>
+              )}
+              <span>{title}</span>
             </h3>
 
             <div className="mt-3">{imageFrame}</div>
@@ -330,7 +357,7 @@ export function EditorialServiceTierCard({
             >
               <UserCheck
                 className={`w-3.5 h-3.5 mt-0.5 shrink-0 ${
-                  featured ? 'text-[#5C6444]' : 'text-[#9A6E1C]'
+                  featured ? 'text-[#4B2E8A]' : 'text-[#9A6E1C]'
                 }`}
                 aria-hidden="true"
               />

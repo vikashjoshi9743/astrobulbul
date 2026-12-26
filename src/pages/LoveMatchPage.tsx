@@ -217,7 +217,7 @@ export function LoveMatchPage() {
                 </p>
                 <h2
                   id="moolank-match-heading"
-                  className={`text-2xl sm:text-3xl font-semibold text-[#231936] leading-tight ${
+                  className={`w-fit max-w-full text-2xl sm:text-3xl font-semibold title-royal-gradient leading-tight pb-1 ${
                     language === 'hi' ? 'font-hindi' : 'font-editorial'
                   }`}
                 >
@@ -383,13 +383,6 @@ export function LoveMatchPage() {
         </Container>
       </section>
 
-      <FestivalOfferBanner
-        placement="loveMatch"
-        variant="strip"
-        withContainer
-        sectionClassName="py-5 sm:py-6 bg-[#F7EFE1] border-b border-[#C89535]/20"
-      />
-
       {/* 3. 6 Real Love & Relationship Scenarios Women Ask Most */}
       <section className="py-9 sm:py-12 lg:py-20 bg-[#FCF7ED] border-b border-[#C89535]/25">
         <Container className="space-y-10">
@@ -480,13 +473,6 @@ export function LoveMatchPage() {
           </div>
         </Container>
       </section>
-
-      <FestivalOfferBanner
-        placement="loveMatch"
-        variant="strip"
-        withContainer
-        sectionClassName="py-5 sm:py-6 bg-[#FCF7ED] border-b border-[#C89535]/20"
-      />
 
       <WomenSafeSpaceSection />
     </div>

@@ -115,7 +115,7 @@ export function CompatibilityPreviewSection({
               </p>
               <h2
                 id="compat-heading"
-                className={`text-2xl sm:text-3xl font-semibold text-[#231936] leading-tight ${
+                className={`w-fit max-w-full text-2xl sm:text-3xl font-semibold title-royal-gradient leading-tight pb-1 ${
                   language === 'hi' ? 'font-hindi' : 'font-editorial'
                 }`}
               >

@@ -177,7 +177,7 @@ export function EmotionalMessageBanner({ variant }: EmotionalMessageBannerProps)
             </div>
 
             <p
-              className={`emotional-headline-blink relative z-10 max-w-3xl text-[#231936] leading-[1.28] tracking-[-0.015em] ${
+              className={`emotional-headline-blink relative z-10 w-fit max-w-3xl title-royal-gradient leading-[1.32] tracking-[-0.015em] pb-1 px-1 ${
                 isHi
                   ? 'font-hindi text-[20px] sm:text-[24px] md:text-[27px] font-bold'
                   : 'font-editorial italic text-[21px] sm:text-[25px] md:text-[29px] font-bold'

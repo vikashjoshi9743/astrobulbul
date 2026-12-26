@@ -35,6 +35,7 @@ interface ClientReviewsSectionProps {
   limit?: number;
   background?: 'cream' | 'parchment';
   id?: string;
+  showReviewBoard?: boolean;
 }
 
 const TRUST_HIGHLIGHTS = [
@@ -149,6 +150,7 @@ export function ClientReviewsSection({
   limit,
   background = 'parchment',
   id = 'client-reviews',
+  showReviewBoard = true,
 }: ClientReviewsSectionProps) {
   const { language, t } = useLanguage();
   const isHi = language === 'hi';
@@ -185,11 +187,14 @@ export function ClientReviewsSection({
     return out;
   }, [reviews]);
 
-  const avgRating = useMemo(() => {
-    if (reviews.length === 0) return '0.0';
-    const sum = reviews.reduce((acc, r) => acc + r.rating, 0);
-    return (sum / reviews.length).toFixed(1);
+  const { ratedCount, avgRating } = useMemo(() => {
+    const rated = reviews.filter((r): r is ClientReviewItem & { rating: number } => typeof r.rating === 'number');
+    if (rated.length === 0) return { ratedCount: 0, avgRating: '0.0' };
+    const sum = rated.reduce((acc, r) => acc + r.rating, 0);
+    return { ratedCount: rated.length, avgRating: (sum / rated.length).toFixed(1) };
   }, [reviews]);
+
+  const hasSampleReviews = useMemo(() => reviews.some((r) => Boolean(r.isSample)), [reviews]);
 
   const filteredReviews = useMemo(() => {
     const base =
@@ -286,9 +291,13 @@ export function ClientReviewsSection({
                   : 'Honest Guidance Built on Privacy, Respect & Calm Clarity'
               }
               subtitle={
-                isHi
-                  ? 'यहाँ जानिए कि भारत और विदेश की हर महिला को हर परामर्श में क्या अनुभव मिलता है—और नीचे अपने 1 से 5 स्टार व विचार साझा करें।'
-                  : 'Here is what every woman receives in a private session—and below you can preview multilingual reviews and share a 1–5 star rating.'
+                showReviewBoard
+                  ? isHi
+                    ? 'यहाँ जानिए कि भारत और विदेश की महिलाओं के वास्तविक WhatsApp परामर्श अनुभव—और नीचे अपना 1 से 5 स्टार अनुभव भी साझा करें।'
+                    : 'Real client feedback shared privately on WhatsApp from India, Canada, Australia & UK—plus share your own experience below.'
+                  : isHi
+                    ? 'भारत और विदेश की हर महिला को हर परामर्श में शांत, गोपनीय और भय-मुक्त मार्गदर्शन मिलता है।'
+                    : 'What every woman can genuinely expect in a private session—warm listening, honest chart reading, and complete privacy.'
               }
             />
           </div>
@@ -360,35 +369,57 @@ export function ClientReviewsSection({
         </div>
 
         {/* Global Multilingual Reviews & 1–5 Star Rating Board */}
+        {showReviewBoard && (
         <div
           id={`${id}-board`}
           className="mt-12 sm:mt-14 pt-10 border-t border-[#C89535]/30 space-y-6"
         >
-          {/* Honest Preview Mode Notice */}
-          <div className="rounded-xl border border-[#C89535]/40 bg-[#FFFDF9] px-4 py-3 flex items-start gap-2.5 text-xs sm:text-[13px] text-[#433A4B]">
-            <Info className="w-4 h-4 text-[#9A6E1C] shrink-0 mt-0.5" aria-hidden="true" />
-            <p className={isHi ? 'font-hindi leading-[1.6]' : 'leading-[1.55]'}>
-              {isHi
-                ? 'पूर्वावलोकन मोड: लेआउट परीक्षण के लिए नीचे English, हिन्दी व ਪੰਜਾਬੀ में 10 नमूना (Sample Preview) समीक्षाएँ दिखाई गई हैं। लाइव करने से पहले इन्हें वास्तविक ग्राहक अनुभवों या Firebase Firestore डेटाबेस से बदलें।'
-                : 'Preview Mode: 10 sample reviews in English, Hindi & Punjabi are shown below for layout testing. Replace with verified client reviews or connect Firebase Firestore before live launch.'}
-            </p>
-          </div>
+          {/* Show Preview Mode Notice only if any sample entries remain */}
+          {hasSampleReviews && (
+            <div className="rounded-xl border border-[#C89535]/40 bg-[#FFFDF9] px-4 py-3 flex items-start gap-2.5 text-xs sm:text-[13px] text-[#433A4B]">
+              <Info className="w-4 h-4 text-[#9A6E1C] shrink-0 mt-0.5" aria-hidden="true" />
+              <p className={isHi ? 'font-hindi leading-[1.6]' : 'leading-[1.55]'}>
+                {isHi
+                  ? 'पूर्वावलोकन मोड: लेआउट परीक्षण के लिए नीचे नमूना (Sample Preview) समीक्षाएँ दिखाई गई हैं।'
+                  : 'Preview Mode: Sample reviews are shown below for layout testing.'}
+              </p>
+            </div>
+          )}
 
           {/* Summary Bar + Filter Tabs + Write Review Button */}
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
             <div className="flex flex-wrap items-center gap-4">
               <div className="editorial-card rounded-2xl px-4 py-3 flex items-center gap-3 bg-[#FFFDF9]">
-                <span className="font-editorial text-2xl sm:text-3xl font-bold text-[#231936] tabular-nums leading-none">
-                  {avgRating}
-                </span>
-                <div className="space-y-0.5">
-                  <StarDisplay rating={Math.round(Number(avgRating))} />
-                  <p className="text-[11px] text-[#6E6178]">
-                    {isHi
-                      ? `${reviews.length} समीक्षाएँ (पूर्वावलोकन)`
-                      : `${reviews.length} reviews (preview)`}
-                  </p>
-                </div>
+                {ratedCount > 0 ? (
+                  <>
+                    <span className="font-editorial text-2xl sm:text-3xl font-bold text-[#231936] tabular-nums leading-none">
+                      {avgRating}
+                    </span>
+                    <div className="space-y-0.5">
+                      <StarDisplay rating={Math.round(Number(avgRating))} />
+                      <p className="text-[11px] text-[#6E6178]">
+                        {isHi
+                          ? `${reviews.length} ग्राहक समीक्षाएँ (${ratedCount} स्टार रेटेड)`
+                          : `${reviews.length} reviews (${ratedCount} star-rated)`}
+                      </p>
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    <span className="font-editorial text-2xl sm:text-3xl font-bold text-[#231936] tabular-nums leading-none">
+                      {reviews.length}
+                    </span>
+                    <div className="space-y-0.5">
+                      <p className="text-xs font-semibold text-[#1B6B46] inline-flex items-center gap-1">
+                        <MessageCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                        <span>{isHi ? 'WhatsApp अनुभव' : 'WhatsApp Reviews'}</span>
+                      </p>
+                      <p className="text-[11px] text-[#6E6178]">
+                        {isHi ? 'वास्तविक ग्राहक फ़ीडबैक' : 'Real client feedback'}
+                      </p>
+                    </div>
+                  </>
+                )}
               </div>
 
               <div
@@ -678,7 +709,14 @@ export function ClientReviewsSection({
               >
                 <div className="space-y-3">
                   <div className="flex items-start justify-between gap-2">
-                    <StarDisplay rating={item.rating} />
+                    {typeof item.rating === 'number' ? (
+                      <StarDisplay rating={item.rating} />
+                    ) : (
+                      <span className="inline-flex items-center gap-1 rounded-full bg-[#F3F8F5] border border-[#1B6B46]/25 px-2.5 py-0.5 text-[11px] font-semibold text-[#1B6B46]">
+                        <MessageCircle className="w-3 h-3 shrink-0" aria-hidden="true" />
+                        <span>{isHi ? 'WhatsApp समीक्षा' : 'WhatsApp'}</span>
+                      </span>
+                    )}
                     <div className="flex items-center gap-1.5 shrink-0">
                       <span className="rounded-full bg-[#F5ECDA] border border-[#C89535]/30 px-2 py-0.5 text-[10px] font-semibold text-[#9A6E1C]">
                         {LANGUAGE_LABELS[item.language]}
@@ -687,15 +725,17 @@ export function ClientReviewsSection({
                         <span className="rounded-full bg-[#EFE7F5] border border-[#5A4B75]/25 px-2 py-0.5 text-[10px] font-semibold text-[#473861]">
                           {isHi ? 'नमूना' : 'Sample'}
                         </span>
-                      ) : (
+                      ) : item.isLocalDraft ? (
                         <span className="rounded-full bg-[#F3F8F5] border border-[#1B6B46]/30 px-2 py-0.5 text-[10px] font-semibold text-[#1B6B46]">
                           {isHi ? 'आपका ड्राफ़्ट' : 'Local Draft'}
                         </span>
-                      )}
+                      ) : null}
                     </div>
                   </div>
 
-                  <p className="text-xs font-semibold text-[#B85A14]">{item.topic}</p>
+                  {item.topic && (
+                    <p className="text-xs font-semibold text-[#B85A14]">{item.topic}</p>
+                  )}
                   <p className="text-sm text-[#352C40] leading-[1.68]">“{item.comment}”</p>
                 </div>
 
@@ -705,7 +745,8 @@ export function ClientReviewsSection({
                       {item.name}
                     </p>
                     <p className="text-[11px] text-[#6E6178] truncate">
-                      {item.city}, {item.country} · {item.createdAt}
+                      {[item.city, item.country].filter(Boolean).join(', ')}
+                      {item.createdAt ? ` · ${item.createdAt}` : ''}
                     </p>
                   </div>
 
@@ -725,6 +766,7 @@ export function ClientReviewsSection({
             ))}
           </div>
         </div>
+        )}
 
         {/* Action Buttons */}
         <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
@@ -742,7 +784,7 @@ export function ClientReviewsSection({
             </span>
           </a>
 
-          {limit && (
+          {limit && showReviewBoard && (
             <Link
               to={`${ROUTES.stories}#all-stories-reviews`}
               className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-6 py-2.5 rounded-full bg-[#241937] text-[#FCF7ED] hover:bg-[#352650] text-sm font-medium transition-colors whitespace-nowrap"

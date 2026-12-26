@@ -12,8 +12,6 @@ const FirstIntroModal = lazy(() =>
   }))
 );
 
-const INTRO_SESSION_KEY = 'astro_aaradhya_intro_seen_v1';
-
 interface MainLayoutProps {
   children: ReactNode;
 }
@@ -27,35 +25,13 @@ export function MainLayout({ children }: MainLayoutProps) {
   }, [pathname]);
 
   useEffect(() => {
-    let timer: number | undefined;
-
     const handleManualOpen = () => {
-      if (timer !== undefined) {
-        window.clearTimeout(timer);
-        timer = undefined;
-      }
       setMountIntroModal(true);
     };
     window.addEventListener(OPEN_FIRST_INTRO_EVENT, handleManualOpen);
 
-    try {
-      if (!window.sessionStorage.getItem(INTRO_SESSION_KEY)) {
-        timer = window.setTimeout(() => {
-          try {
-            window.sessionStorage.setItem(INTRO_SESSION_KEY, '1');
-          } catch {
-            // Ignore storage errors
-          }
-          setMountIntroModal(true);
-        }, 25000);
-      }
-    } catch {
-      // Ignore storage errors
-    }
-
     return () => {
       window.removeEventListener(OPEN_FIRST_INTRO_EVENT, handleManualOpen);
-      if (timer !== undefined) window.clearTimeout(timer);
     };
   }, []);
 

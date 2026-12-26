@@ -250,7 +250,7 @@ export function FestivalOfferBanner({
                   {liveBadge}
 
                   <h2
-                    className={`font-semibold text-[#231936] leading-[1.24] ${
+                    className={`w-fit max-w-full font-semibold title-royal-gradient leading-[1.28] pb-1 ${
                       compact
                         ? 'text-xl sm:text-[23px]'
                         : 'text-[22px] sm:text-[26px] lg:text-[28px]'
@@ -303,7 +303,7 @@ export function FestivalOfferBanner({
                   {liveBadge}
 
                   <h2
-                    className={`font-semibold text-[#231936] leading-[1.24] ${
+                    className={`w-fit max-w-full font-semibold title-royal-gradient leading-[1.28] pb-1 ${
                       compact
                         ? 'text-xl sm:text-[22px]'
                         : 'text-[22px] sm:text-[26px]'

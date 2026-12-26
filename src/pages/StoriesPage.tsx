@@ -229,13 +229,6 @@ export function StoriesPage() {
         </Container>
       </section>
 
-      <FestivalOfferBanner
-        placement="stories"
-        variant="strip"
-        withContainer
-        sectionClassName="py-5 sm:py-6 bg-[#FCF7ED] border-b border-[#C89535]/20"
-      />
-
       {/* How Guidance Helps Across 4 Core Concerns */}
       <section
         id="stories-section"

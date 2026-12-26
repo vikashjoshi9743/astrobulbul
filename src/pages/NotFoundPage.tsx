@@ -31,7 +31,7 @@ export function NotFoundPage() {
             {SITE_COPY.notFound.code}
           </p>
           <h1
-            className={`mt-4 text-2xl sm:text-4xl font-semibold text-[#231936] ${
+            className={`mt-4 w-fit max-w-full text-2xl sm:text-4xl font-semibold title-royal-gradient pb-1 ${
               language === 'hi' ? 'font-hindi' : 'font-editorial'
             }`}
           >

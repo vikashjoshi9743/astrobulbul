@@ -3,6 +3,7 @@ import { MessageCircle, Pause, Play, Sparkles } from 'lucide-react';
 import { Container } from '@/src/components/common/Container';
 import { useLanguage } from '@/src/contexts/LanguageContext';
 import { MAIN_SERVICE_CATEGORIES } from '@/src/data/serviceCategoriesData';
+import { getSubServiceIcon } from '@/src/lib/serviceIcons';
 import { buildWhatsAppUrl } from '@/src/lib/whatsapp';
 import type { LocalizedText } from '@/src/types/i18n';
 
@@ -57,6 +58,7 @@ export function QuickProblemsMarquee() {
 
   const renderCard = (item: TopProblemItem, keyPrefix: string, ariaHidden = false) => {
     const label = t(item.title);
+    const ItemIcon = getSubServiceIcon(item.id);
     const waUrl = buildWhatsAppUrl(
       isHi
         ? `नमस्ते आराध्या जी, मुझे "${item.title.hi}" के बारे में निजी मार्गदर्शन चाहिए।`
@@ -73,14 +75,22 @@ export function QuickProblemsMarquee() {
         aria-hidden={ariaHidden || undefined}
         className="group flex items-center gap-2.5 w-[212px] sm:w-[238px] shrink-0 rounded-2xl border border-[#C89535]/35 bg-[#FFFDF9] p-2 shadow-[0_8px_22px_-16px_rgba(36,25,55,0.28)] hover:border-[#C89535]/80 hover:-translate-y-0.5 transition-all duration-200 focus-visible:outline-2 focus-visible:outline-[#9A6E1C]"
       >
-        <img
-          src={item.photo}
-          alt={ariaHidden ? '' : t(item.photoAlt)}
-          width={64}
-          height={64}
-          decoding="async"
-          className="w-14 h-14 sm:w-16 sm:h-16 rounded-xl object-cover shrink-0 bg-[#F5ECDA]"
-        />
+        <div className="relative shrink-0">
+          <img
+            src={item.photo}
+            alt={ariaHidden ? '' : t(item.photoAlt)}
+            width={64}
+            height={64}
+            decoding="async"
+            className="w-14 h-14 sm:w-16 sm:h-16 rounded-xl object-cover bg-[#F5ECDA]"
+          />
+          <span
+            aria-hidden="true"
+            className="absolute -bottom-1 -right-1 inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#FCF7ED] border border-[#4B2E8A]/25 text-[#4B2E8A] shadow-sm"
+          >
+            <ItemIcon className="w-3.5 h-3.5" />
+          </span>
+        </div>
         <div className="min-w-0 flex-1">
           <p
             className={`text-[12.5px] sm:text-[13px] font-semibold text-[#231936] leading-[1.25] line-clamp-2 group-hover:text-[#9A6E1C] transition-colors ${

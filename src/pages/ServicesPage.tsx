@@ -30,6 +30,10 @@ import { useDocumentTitle } from '@/src/hooks/useDocumentTitle';
 import { ROUTES } from '@/src/lib/routes';
 import { buildSubServiceBullets } from '@/src/lib/serviceBullets';
 import {
+  getServiceCategoryIcon,
+  getSubServiceIcon,
+} from '@/src/lib/serviceIcons';
+import {
   BRAND_NAME,
   SCHEMA_IDS,
   SERVED_COUNTRY_CODES,
@@ -221,19 +225,19 @@ export function ServicesPage() {
       <FestivalOfferBanner
         placement="services"
         withContainer
-        sectionClassName="py-7 sm:py-9 bg-[#FCF7ED] border-b border-[#DEC9B9]"
+        sectionClassName="py-7 sm:py-9 bg-[#FCF7ED] border-b border-[#C89535]/20"
       />
 
-      {/* Category Tabs, Live Search & 7×46 Catalog on Soft Blush Reference Backdrop */}
+      {/* Category Tabs, Live Search & 7×46 Catalog on Soft Ivory Backdrop */}
       <section
         id="services-catalog"
-        className="relative overflow-hidden py-8 sm:py-10 lg:py-20 bg-[#F7EBE3] border-b border-[#DEC9B9]"
+        className="relative overflow-hidden py-8 sm:py-10 lg:py-20 bg-[#F7EFE1] border-b border-[#C89535]/25"
       >
         <svg
           aria-hidden="true"
           viewBox="0 0 180 180"
           fill="none"
-          className="pointer-events-none absolute -top-8 -right-8 w-44 h-44 text-[#DFC2B2] opacity-70"
+          className="pointer-events-none absolute -top-8 -right-8 w-44 h-44 text-[#C89535]/25 opacity-70"
         >
           <circle cx="110" cy="70" r="14" stroke="currentColor" strokeWidth="1.2" />
           <path
@@ -320,6 +324,7 @@ export function ServicesPage() {
 
               {MAIN_SERVICE_CATEGORIES.map((cat) => {
                 const isActive = activeCategory === cat.id;
+                const CatIcon = getServiceCategoryIcon(cat.id);
                 return (
                   <button
                     key={cat.id}
@@ -333,6 +338,12 @@ export function ServicesPage() {
                         : 'bg-[#FFFDF9] text-[#433A4B] border border-[#C89535]/35 hover:border-[#9A6E1C] hover:text-[#231936]'
                     } ${isHi ? 'font-hindi' : ''}`}
                   >
+                    <CatIcon
+                      className={`w-3.5 h-3.5 shrink-0 ${
+                        isActive ? 'text-[#E6C272]' : 'text-[#4B2E8A]'
+                      }`}
+                      aria-hidden="true"
+                    />
                     <span>{t(cat.shortTab)}</span>
                     <span
                       className={`text-[11px] tabular-nums ${
@@ -449,11 +460,26 @@ export function ServicesPage() {
 
                             <h2
                               id={`heading-${category.id}`}
-                              className={`text-2xl sm:text-3xl font-semibold text-[#231936] leading-tight ${
-                                isHi ? 'font-hindi' : 'font-editorial'
-                              }`}
+                              className="inline-flex items-center gap-2.5 flex-wrap"
                             >
-                              {t(category.title)}
+                              {(() => {
+                                const HeaderIcon = getServiceCategoryIcon(category.id);
+                                return (
+                                  <span
+                                    aria-hidden="true"
+                                    className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#F4EEF9] border border-[#4B2E8A]/20 text-[#4B2E8A]"
+                                  >
+                                    <HeaderIcon className="w-4.5 h-4.5" />
+                                  </span>
+                                );
+                              })()}
+                              <span
+                                className={`w-fit max-w-full text-2xl sm:text-3xl font-semibold title-royal-gradient leading-tight pb-1 ${
+                                  isHi ? 'font-hindi' : 'font-editorial'
+                                }`}
+                              >
+                                {t(category.title)}
+                              </span>
                             </h2>
 
                             <p
@@ -515,6 +541,7 @@ export function ServicesPage() {
                           <EditorialServiceTierCard
                             key={sub.id}
                             title={t(sub.title)}
+                            icon={getSubServiceIcon(sub.id, category.id)}
                             imageSrc={sub.photo}
                             imageAlt={
                               isHi
@@ -533,8 +560,8 @@ export function ServicesPage() {
                                   size="md"
                                   className={`w-full px-3 text-xs sm:text-[13px] ${
                                     isMiddleFeatured
-                                      ? '!bg-[#7C8460] !border-[#7C8460] !text-[#FCF7ED] hover:!bg-[#6A7150]'
-                                      : '!bg-[#FFFDF9] !border-[#C9B3A1] !text-[#4E3629] hover:!border-[#4E3629]'
+                                      ? '!bg-[#241937] !border-[#241937] !text-[#FCF7ED] hover:!bg-[#4B2E8A]'
+                                      : '!bg-[#FFFDF9] !border-[#C89535]/40 !text-[#231936] hover:!border-[#4B2E8A] hover:!text-[#4B2E8A]'
                                   }`}
                                 >
                                   <span>{isHi ? 'स्लॉट बुक' : 'Book Slot'}</span>
@@ -555,9 +582,6 @@ export function ServicesPage() {
                           />
                         );
                       })}
-                      {category.services.length % 3 === 2 && (
-                        <FestivalOfferBanner placement="services" variant="tile" />
-                      )}
                     </div>
                   </section>
                 );

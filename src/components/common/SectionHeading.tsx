@@ -38,7 +38,7 @@ export function SectionHeading({
         </div>
       )}
 
-      <h2 className="font-editorial text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-[-0.015em] text-[#231936] leading-[1.18]">
+      <h2 className="w-fit max-w-full font-editorial text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-[-0.015em] title-royal-gradient leading-[1.24] pb-1">
         {title}
       </h2>
 

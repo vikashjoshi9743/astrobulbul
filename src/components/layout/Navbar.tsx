@@ -19,6 +19,10 @@ import {
 } from '@/src/data/serviceCategoriesData';
 import { SITE_COPY } from '@/src/data/translations';
 import { ROUTES } from '@/src/lib/routes';
+import {
+  getServiceCategoryIcon,
+  getSubServiceIcon,
+} from '@/src/lib/serviceIcons';
 import { buildWhatsAppUrl } from '@/src/lib/whatsapp';
 
 export function Navbar() {
@@ -300,6 +304,7 @@ export function Navbar() {
 
                 {MAIN_SERVICE_CATEGORIES.map((category) => {
                   const isActive = category.id === activeCategory.id;
+                  const CatIcon = getServiceCategoryIcon(category.id);
                   return (
                     <Link
                       key={category.id}
@@ -308,13 +313,21 @@ export function Navbar() {
                       onMouseEnter={() => setActiveCatId(category.id)}
                       onFocus={() => setActiveCatId(category.id)}
                       onClick={closeAllMenus}
-                      className={`flex items-center justify-between gap-3 px-3 py-2.5 rounded-xl text-sm transition-colors ${
+                      className={`flex items-center justify-between gap-2.5 px-3 py-2.5 rounded-xl text-sm transition-colors ${
                         isActive
                           ? 'bg-[#241937] text-[#FCF7ED] font-semibold'
                           : 'text-[#231936] hover:bg-[#F5ECDA] font-medium'
                       } ${isHi ? 'font-hindi' : ''}`}
                     >
-                      <span className="truncate">{t(category.title)}</span>
+                      <span className="inline-flex items-center gap-2 min-w-0">
+                        <CatIcon
+                          className={`w-4 h-4 shrink-0 ${
+                            isActive ? 'text-[#E6C272]' : 'text-[#4B2E8A]'
+                          }`}
+                          aria-hidden="true"
+                        />
+                        <span className="truncate">{t(category.title)}</span>
+                      </span>
                       <span
                         className={`text-xs tabular-nums shrink-0 ${
                           isActive ? 'text-[#E6C272]' : 'text-[#9A6E1C]'
@@ -376,30 +389,41 @@ export function Navbar() {
 
                 {/* Sub-services Grid (Links straight to Booking with topic pre-selected) */}
                 <div className="grid grid-cols-2 lg:grid-cols-3 gap-2">
-                  {activeCategory.services.map((sub) => (
-                    <Link
-                      key={sub.id}
-                      to={`${ROUTES.booking}?service=${sub.bookingServiceId}&topic=${sub.id}`}
-                      role="menuitem"
-                      onClick={closeAllMenus}
-                      className="group rounded-xl border border-transparent hover:border-[#C89535]/35 hover:bg-[#FFFDF9] px-3 py-2.5 transition-colors"
-                    >
-                      <p
-                        className={`text-[13px] font-semibold text-[#231936] group-hover:text-[#9A6E1C] leading-snug ${
-                          isHi ? 'font-hindi' : ''
-                        }`}
+                  {activeCategory.services.map((sub) => {
+                    const SubIcon = getSubServiceIcon(sub.id, activeCategory.id);
+                    return (
+                      <Link
+                        key={sub.id}
+                        to={`${ROUTES.booking}?service=${sub.bookingServiceId}&topic=${sub.id}`}
+                        role="menuitem"
+                        onClick={closeAllMenus}
+                        className="group flex items-start gap-2.5 rounded-xl border border-transparent hover:border-[#C89535]/35 hover:bg-[#FFFDF9] px-3 py-2.5 transition-colors"
                       >
-                        {t(sub.title)}
-                      </p>
-                      <p
-                        className={`text-[11px] text-[#6E6178] mt-0.5 truncate ${
-                          isHi ? 'font-hindi' : ''
-                        }`}
-                      >
-                        {t(sub.chartFocus)}
-                      </p>
-                    </Link>
-                  ))}
+                        <span
+                          aria-hidden="true"
+                          className="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#F4EEF9] border border-[#4B2E8A]/18 text-[#4B2E8A] group-hover:bg-[#4B2E8A] group-hover:text-[#FCF7ED] transition-colors"
+                        >
+                          <SubIcon className="w-3.5 h-3.5" />
+                        </span>
+                        <div className="min-w-0">
+                          <p
+                            className={`text-[13px] font-semibold text-[#231936] group-hover:text-[#4B2E8A] leading-snug ${
+                              isHi ? 'font-hindi' : ''
+                            }`}
+                          >
+                            {t(sub.title)}
+                          </p>
+                          <p
+                            className={`text-[11px] text-[#6E6178] mt-0.5 truncate ${
+                              isHi ? 'font-hindi' : ''
+                            }`}
+                          >
+                            {t(sub.chartFocus)}
+                          </p>
+                        </div>
+                      </Link>
+                    );
+                  })}
                 </div>
 
                 {/* Bottom Quick Actions Bar */}
@@ -494,21 +518,27 @@ export function Navbar() {
 
               {mobileServicesOpen && (
                 <div className="mt-2 grid grid-cols-1 sm:grid-cols-2 gap-1.5 px-1">
-                  {MAIN_SERVICE_CATEGORIES.map((category) => (
-                    <Link
-                      key={category.id}
-                      to={`${ROUTES.services}?category=${category.id}`}
-                      onClick={closeAllMenus}
-                      className={`flex items-center justify-between gap-2 min-h-[40px] px-3 py-2 rounded-lg bg-[#FFFDF9] border border-[#C89535]/25 text-xs font-medium text-[#231936] hover:border-[#9A6E1C] transition-colors ${
-                        isHi ? 'font-hindi' : ''
-                      }`}
-                    >
-                      <span className="truncate">{t(category.title)}</span>
-                      <span className="text-[11px] font-semibold text-[#9A6E1C] tabular-nums shrink-0">
-                        {category.services.length}
-                      </span>
-                    </Link>
-                  ))}
+                  {MAIN_SERVICE_CATEGORIES.map((category) => {
+                    const MobIcon = getServiceCategoryIcon(category.id);
+                    return (
+                      <Link
+                        key={category.id}
+                        to={`${ROUTES.services}?category=${category.id}`}
+                        onClick={closeAllMenus}
+                        className={`flex items-center justify-between gap-2 min-h-[40px] px-3 py-2 rounded-lg bg-[#FFFDF9] border border-[#C89535]/25 text-xs font-medium text-[#231936] hover:border-[#9A6E1C] transition-colors ${
+                          isHi ? 'font-hindi' : ''
+                        }`}
+                      >
+                        <span className="inline-flex items-center gap-2 min-w-0">
+                          <MobIcon className="w-3.5 h-3.5 shrink-0 text-[#4B2E8A]" aria-hidden="true" />
+                          <span className="truncate">{t(category.title)}</span>
+                        </span>
+                        <span className="text-[11px] font-semibold text-[#9A6E1C] tabular-nums shrink-0">
+                          {category.services.length}
+                        </span>
+                      </Link>
+                    );
+                  })}
                 </div>
               )}
             </div>

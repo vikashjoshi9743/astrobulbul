@@ -239,13 +239,6 @@ export function AboutPage() {
         </Container>
       </section>
 
-      <FestivalOfferBanner
-        placement="about"
-        variant="strip"
-        withContainer
-        sectionClassName="py-5 sm:py-6 bg-[#FCF7ED] border-b border-[#C89535]/20"
-      />
-
       {/* 3. Founder Story & Philosophy Letter */}
       <section className="py-9 sm:py-12 lg:py-20 bg-[#FCF7ED] border-b border-[#C89535]/25">
         <Container>
@@ -281,7 +274,7 @@ export function AboutPage() {
                   {language === 'hi' ? 'मेरा उद्देश्य एवं साधना' : 'MY PURPOSE & PRACTICE'}
                 </p>
                 <h2
-                  className={`mt-1.5 text-2xl sm:text-4xl font-semibold text-[#231936] leading-tight ${
+                  className={`mt-1.5 w-fit max-w-full text-2xl sm:text-4xl font-semibold title-royal-gradient leading-tight pb-1 ${
                     language === 'hi' ? 'font-hindi' : 'font-editorial'
                   }`}
                 >

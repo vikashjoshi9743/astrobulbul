@@ -187,7 +187,7 @@ export function ContactPage() {
                     aria-hidden="true"
                   />
                   <h2
-                    className={`text-2xl font-semibold text-[#231936] ${
+                    className={`mx-auto w-fit max-w-full text-2xl font-semibold title-royal-gradient pb-1 ${
                       language === 'hi' ? 'font-hindi' : 'font-editorial'
                     }`}
                   >
@@ -442,8 +442,6 @@ export function ContactPage() {
                   <span>{language === 'hi' ? 'WhatsApp चैट खोलें' : 'Chat on WhatsApp'}</span>
                 </a>
               </div>
-
-              <FestivalOfferBanner placement="contact" variant="tile" />
             </aside>
           </div>
         </Container>
