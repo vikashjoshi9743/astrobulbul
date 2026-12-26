@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
 import { useLocation } from 'react-router-dom';
+import { ScrollQuickButtons } from '@/src/components/common/ScrollQuickButtons';
 import { WhatsAppFloatButton } from '@/src/components/common/WhatsAppFloatButton';
 import { Footer } from '@/src/components/layout/Footer';
 import { Navbar } from '@/src/components/layout/Navbar';
@@ -11,7 +12,7 @@ const FirstIntroModal = lazy(() =>
   }))
 );
 
-const INTRO_SESSION_KEY = 'divine_universe_intro_seen_v1';
+const INTRO_SESSION_KEY = 'astro_aaradhya_intro_seen_v1';
 
 interface MainLayoutProps {
   children: ReactNode;
@@ -63,6 +64,7 @@ export function MainLayout({ children }: MainLayoutProps) {
       <Navbar />
       <main className="relative z-10 flex-1 pt-16 sm:pt-[72px]">{children}</main>
       <Footer />
+      <ScrollQuickButtons />
       <WhatsAppFloatButton />
       {mountIntroModal && (
         <Suspense fallback={null}>

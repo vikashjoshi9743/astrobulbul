@@ -2,6 +2,7 @@ import { AnnouncementStrip } from '@/src/components/common/AnnouncementStrip';
 import { ClientReviewsSection } from '@/src/components/common/ClientReviewsSection';
 import { ConsultationJourneySection } from '@/src/components/common/ConsultationJourneySection';
 import { EmotionalMessageBanner } from '@/src/components/common/EmotionalMessageBanner';
+import { FestivalOfferBanner } from '@/src/components/common/FestivalOfferBanner';
 import { WomenSafeSpaceSection } from '@/src/components/common/WomenSafeSpaceSection';
 import { AstrologerConsultSection } from '@/src/features/home/AstrologerConsultSection';
 import { CompatibilityPreviewSection } from '@/src/features/home/CompatibilityPreviewSection';
@@ -33,11 +34,22 @@ export function HomePage() {
       <RelationshipHeroSection />
       <QuickProblemsMarquee />
       <LifeSolutionsSection />
+      <FestivalOfferBanner
+        placement="home"
+        withContainer
+        sectionClassName="py-8 sm:py-10 bg-[#FCF7ED] border-b border-[#C89535]/20"
+      />
       <CompatibilityPreviewSection />
       <AstrologerConsultSection />
       <ConsultationJourneySection background="cream" showGlobalRegions />
       <QuickBirthDetailsSection />
       <ClientReviewsSection limit={6} background="cream" />
+      <FestivalOfferBanner
+        placement="home"
+        variant="strip"
+        withContainer
+        sectionClassName="py-5 sm:py-6 bg-[#F7EFE1] border-y border-[#C89535]/20"
+      />
       <WomenSafeSpaceSection />
       <KeepsakeRoadmapPreview />
       <EmotionalMessageBanner variant="home" />

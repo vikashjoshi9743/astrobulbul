@@ -1,25 +1,67 @@
 import { useEffect, useState } from 'react';
-import { ArrowRight, Clock } from 'lucide-react';
+import { ArrowRight, Clock, MessageCircle, Sparkles } from 'lucide-react';
+import { useFestivalOffer } from '@/src/contexts/FestivalOffersContext';
 import { useLanguage } from '@/src/contexts/LanguageContext';
 import {
   getDailyCutoffCountdown,
   triggerFirstIntroModal,
   type DailyCutoffCountdown,
 } from '@/src/lib/dailyWindow';
+import { buildWhatsAppUrl } from '@/src/lib/whatsapp';
 
 export function AnnouncementStrip() {
-  const { language } = useLanguage();
+  const { language, t } = useLanguage();
   const isHi = language === 'hi';
+  const activeOffer = useFestivalOffer('strip');
   const [countdown, setCountdown] = useState<DailyCutoffCountdown>(() =>
     getDailyCutoffCountdown()
   );
 
   useEffect(() => {
+    if (activeOffer) return;
     const timer = window.setInterval(() => {
       setCountdown(getDailyCutoffCountdown());
     }, 1000);
     return () => window.clearInterval(timer);
-  }, []);
+  }, [activeOffer]);
+
+  if (activeOffer) {
+    const whatsappUrl = buildWhatsAppUrl(t(activeOffer.whatsappMessage));
+
+    return (
+      <div
+        role="region"
+        data-festival-offer={activeOffer.id}
+        data-festival-placement="strip"
+        aria-label={t(activeOffer.badge)}
+        className="relative z-30 w-full bg-[#241937] text-[#FCF7ED] border-b border-[#C89535]/50 min-h-[42px] px-3 py-1.5 flex flex-wrap items-center justify-center gap-x-3.5 gap-y-1.5 text-xs"
+      >
+        <div className="inline-flex items-center gap-2 text-center">
+          <span
+            aria-hidden="true"
+            className="festival-offer-dot h-2 w-2 rounded-full bg-[#E6C272] shrink-0"
+          />
+          <Sparkles className="w-3.5 h-3.5 text-[#E6C272] shrink-0" aria-hidden="true" />
+          <span className={`font-medium text-[#FCF7ED] ${isHi ? 'font-hindi' : ''}`}>
+            {t(activeOffer.stripText)}
+          </span>
+        </div>
+
+        <a
+          href={whatsappUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={`inline-flex items-center gap-1 min-h-[28px] px-3.5 py-0.5 rounded-full bg-[#E6C272] text-[#241937] hover:bg-[#F3D895] text-[11px] font-semibold transition-colors whitespace-nowrap ${
+            isHi ? 'font-hindi' : ''
+          }`}
+        >
+          <MessageCircle className="w-3 h-3 shrink-0" aria-hidden="true" />
+          <span>{t(activeOffer.stripCtaText)}</span>
+          <ArrowRight className="w-3 h-3 shrink-0" aria-hidden="true" />
+        </a>
+      </div>
+    );
+  }
 
   return (
     <div

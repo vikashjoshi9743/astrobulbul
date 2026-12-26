@@ -1,4 +1,4 @@
-import { Mail, MapPin, MessageCircle } from 'lucide-react';
+import { ArrowUp, Mail, MapPin, MessageCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Container } from '@/src/components/common/Container';
 import { useLanguage } from '@/src/contexts/LanguageContext';
@@ -15,8 +15,18 @@ export function Footer() {
   const { language, t } = useLanguage();
   const whatsappHref = buildWhatsAppUrl();
 
+  const handleBackToTop = () => {
+    const reduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, left: 0, behavior: reduced ? 'auto' : 'smooth' });
+  };
+
   return (
-    <footer className="relative z-10 overflow-hidden border-t border-[#C89535]/40 bg-[#0B132B]">
+    <footer
+      id="site-footer"
+      className="relative z-10 overflow-hidden border-t border-[#C89535]/40 bg-[#0B132B]"
+    >
       <Container className="relative z-10 py-8 sm:py-10 text-[#FCF7ED]">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
           {/* Brand, Contact & Haridwar Address Column */}
@@ -193,6 +203,14 @@ export function Footer() {
               >
                 {language === 'hi' ? 'गोपनीयता प्रश्न' : 'Privacy & FAQ'}
               </Link>
+              <button
+                type="button"
+                onClick={handleBackToTop}
+                className="inline-flex items-center gap-1 rounded-full border border-[#C89535]/45 bg-[#1B2542] px-3 py-1 text-xs font-medium text-[#E6C272] hover:bg-[#243156] hover:border-[#E6C272] transition-colors cursor-pointer"
+              >
+                <ArrowUp className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                <span>{language === 'hi' ? 'ऊपर जाएँ' : 'Back to Top'}</span>
+              </button>
             </div>
           </div>
         </div>

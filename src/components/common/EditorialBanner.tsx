@@ -54,12 +54,12 @@ export function EditorialBanner({
         <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-6 lg:gap-10">
           {/* Left Column: Golden Kicker, Deep Plum Serif Heading, Description & Actions */}
           <div className="lg:col-span-7 flex flex-col items-start">
-            <div className="flex items-center gap-3 w-full max-w-md">
+            <div className="flex items-center gap-3 w-full">
               <span aria-hidden="true" className="h-px w-8 bg-[#C89535]/75 shrink-0" />
-              <p className="text-[11px] sm:text-xs font-semibold tracking-[0.08em] text-[#9A6E1C] truncate">
+              <p className="text-[11px] sm:text-xs font-semibold tracking-[0.08em] text-[#9A6E1C] leading-snug">
                 {kicker}
               </p>
-              <span aria-hidden="true" className="h-px flex-1 max-w-[36px] bg-[#C89535]/75" />
+              <span aria-hidden="true" className="h-px flex-1 max-w-[36px] bg-[#C89535]/75 shrink-0" />
             </div>
 
             {sanskrit && isHindi && (

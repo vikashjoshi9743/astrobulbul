@@ -2,6 +2,7 @@ import { ArrowRight, BookOpen, Clock, FileCheck2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Container } from '@/src/components/common/Container';
 import { EditorialBanner } from '@/src/components/common/EditorialBanner';
+import { FestivalOfferBanner } from '@/src/components/common/FestivalOfferBanner';
 import { SectionHeading } from '@/src/components/common/SectionHeading';
 import { StructuredData } from '@/src/components/common/StructuredData';
 import { useLanguage } from '@/src/contexts/LanguageContext';
@@ -164,6 +165,13 @@ export function GuidesPage() {
           </div>
         </Container>
       </section>
+
+      <FestivalOfferBanner
+        placement="guides"
+        withContainer
+        compact
+        sectionClassName="py-8 sm:py-10 bg-[#FCF7ED] border-t border-[#C89535]/20"
+      />
 
       {/* Regional Guidance Cross-Links */}
       <section className="py-12 sm:py-14 bg-[#F7EFE1]">

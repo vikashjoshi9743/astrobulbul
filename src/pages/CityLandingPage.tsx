@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Button } from '@/src/components/common/Button';
 import { Container } from '@/src/components/common/Container';
 import { EditorialBanner } from '@/src/components/common/EditorialBanner';
+import { FestivalOfferBanner } from '@/src/components/common/FestivalOfferBanner';
 import { SectionHeading } from '@/src/components/common/SectionHeading';
 import { StructuredData } from '@/src/components/common/StructuredData';
 import { WomenSafeSpaceSection } from '@/src/components/common/WomenSafeSpaceSection';
@@ -164,6 +165,13 @@ export function CityLandingPage({ citySlug }: CityLandingPageProps) {
           </div>
         </Container>
       </section>
+
+      <FestivalOfferBanner
+        placement="locations"
+        withContainer
+        compact
+        sectionClassName="py-7 sm:py-9 bg-[#FCF7ED] border-b border-[#C89535]/20"
+      />
 
       {/* City FAQs */}
       <section className="py-10 sm:py-14 bg-[#FCF7ED] border-b border-[#C89535]/25">

@@ -1,6 +1,8 @@
 import { useEffect } from 'react';
 import { SITE_URL, toAbsoluteUrl } from '@/src/lib/siteConfig';
 
+export const DOCUMENT_TITLE_UPDATED_EVENT = 'astro-aaradhya:document-title-updated';
+
 function upsertMeta(
   selector: string,
   attrName: 'name' | 'property',
@@ -65,6 +67,11 @@ export function useDocumentTitle(
 
   useEffect(() => {
     document.title = title;
+    window.dispatchEvent(
+      new CustomEvent<{ title: string }>(DOCUMENT_TITLE_UPDATED_EVENT, {
+        detail: { title },
+      })
+    );
 
     const pathname =
       options?.canonicalPath ??

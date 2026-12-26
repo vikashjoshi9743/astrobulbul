@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { AnimatePresence, motion } from 'framer-motion';
+import { AnimatePresence, m } from 'framer-motion';
 import { ArrowRight, Star } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Container } from '@/src/components/common/Container';
@@ -109,7 +109,7 @@ export function RelationshipHeroSection() {
     >
       {/* Subtle Moving Gradient Light in Background */}
       {!prefersReduced && (
-        <motion.div
+        <m.div
           aria-hidden="true"
           animate={{
             x: [0, 24, -12, 0],
@@ -149,7 +149,7 @@ export function RelationshipHeroSection() {
                 }`}
               >
                 <AnimatePresence mode="wait">
-                  <motion.h1
+                  <m.h1
                     key={`${language}-${headlineIndex}`}
                     id="discover-universe-banner-heading"
                     initial={prefersReduced ? false : { opacity: 0 }}
@@ -162,7 +162,7 @@ export function RelationshipHeroSection() {
                         : 'font-editorial text-[clamp(1.85rem,3.1vw,2.95rem)] leading-[1.08]'
                     }`}
                   >
-                    <motion.span
+                    <m.span
                       initial={prefersReduced ? false : { opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.42, ease: [0.16, 1, 0.3, 1] }}
@@ -171,8 +171,8 @@ export function RelationshipHeroSection() {
                       }`}
                     >
                       {currentHeadline.lead}
-                    </motion.span>
-                    <motion.span
+                    </m.span>
+                    <m.span
                       initial={prefersReduced ? false : { opacity: 0, y: 12 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.46, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
@@ -183,8 +183,8 @@ export function RelationshipHeroSection() {
                       }`}
                     >
                       {currentHeadline.accent}
-                    </motion.span>
-                  </motion.h1>
+                    </m.span>
+                  </m.h1>
                 </AnimatePresence>
               </div>
 

@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { Button } from '@/src/components/common/Button';
 import { Container } from '@/src/components/common/Container';
 import { EditorialBanner } from '@/src/components/common/EditorialBanner';
+import { FestivalOfferBanner } from '@/src/components/common/FestivalOfferBanner';
 import { StructuredData } from '@/src/components/common/StructuredData';
 import { useLanguage } from '@/src/contexts/LanguageContext';
 import { getGuideBySlug, SEO_GUIDES } from '@/src/data/seoGuidesData';
@@ -161,6 +162,12 @@ export function GuideDetailPage() {
               </a>
             </div>
           </div>
+
+          <FestivalOfferBanner
+            placement="guides"
+            compact
+            className="my-2"
+          />
 
           <Link
             to={ROUTES.guides}

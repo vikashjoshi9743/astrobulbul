@@ -1,8 +1,10 @@
-import { useEffect, useState, type FormEvent } from 'react';
-import { AnimatePresence, motion } from 'framer-motion';
+import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
+import { AnimatePresence, m } from 'framer-motion';
 import { CheckCircle2, Clock, Lock, MessageCircle, Sparkles, X } from 'lucide-react';
+import { useFestivalOffer } from '@/src/contexts/FestivalOffersContext';
 import { useLanguage } from '@/src/contexts/LanguageContext';
 import { MAIN_SERVICE_CATEGORIES } from '@/src/data/serviceCategoriesData';
+import { useDialogAccessibility } from '@/src/hooks/useDialogAccessibility';
 import { usePrefersReducedMotion } from '@/src/hooks/usePrefersReducedMotion';
 import {
   getDailyCutoffCountdown,
@@ -11,7 +13,12 @@ import {
 } from '@/src/lib/dailyWindow';
 import { buildWhatsAppUrl } from '@/src/lib/whatsapp';
 
-const SESSION_KEY = 'divine_universe_intro_seen_v1';
+const SESSION_KEY = 'astro_aaradhya_intro_seen_v1';
+
+function isValidPhone(raw: string): boolean {
+  const digits = raw.replace(/\D/g, '');
+  return digits.length >= 8 && digits.length <= 15;
+}
 
 function MandalaCornerArc() {
   return (
@@ -50,6 +57,7 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
   const { language, t } = useLanguage();
   const prefersReduced = usePrefersReducedMotion();
   const isHi = language === 'hi';
+  const festivalOffer = useFestivalOffer('introModal');
 
   const [open, setOpen] = useState(initialOpen);
   const [countdown, setCountdown] = useState<DailyCutoffCountdown>(() =>
@@ -60,6 +68,7 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
   const [phone, setPhone] = useState('');
   const [error, setError] = useState<string | null>(null);
   const [submitted, setSubmitted] = useState(false);
+  const dialogRef = useRef<HTMLDivElement>(null);
 
   // Run the 1-second countdown timer ONLY while the modal is open
   useEffect(() => {
@@ -82,54 +91,29 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
     return () => window.removeEventListener(OPEN_FIRST_INTRO_EVENT, handleOpen);
   }, []);
 
-  // Gently auto-open once per session after 25s so visitors can read calmly first
-  useEffect(() => {
-    if (initialOpen) return;
-    try {
-      if (window.sessionStorage.getItem(SESSION_KEY)) return;
-    } catch {
-      return;
-    }
-    const timer = window.setTimeout(() => {
-      try {
-        window.sessionStorage.setItem(SESSION_KEY, '1');
-      } catch {
-        // Ignore storage errors
-      }
-      setOpen(true);
-    }, 25000);
-    return () => window.clearTimeout(timer);
-  }, [initialOpen]);
-
-  // Escape key closes modal cleanly
-  useEffect(() => {
-    if (!open) return;
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') {
-        setOpen(false);
-      }
-    };
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
-  }, [open]);
-
   const selectedCategory =
     MAIN_SERVICE_CATEGORIES.find((c) => c.id === categoryId) ??
     MAIN_SERVICE_CATEGORIES[0];
 
-  const handleClose = () => {
+  const handleClose = useCallback(() => {
     try {
       window.sessionStorage.setItem(SESSION_KEY, '1');
     } catch {
       // Ignore
     }
     setOpen(false);
-  };
+  }, []);
+
+  useDialogAccessibility(open, handleClose, dialogRef);
 
   const whatsappUrl = buildWhatsAppUrl(
-    isHi
-      ? `नमस्ते आराध्या जी, मैं आज का फ़्री 10-मिनट पहला परिचय कॉल बुक करना चाहती हूँ।\nनाम: ${name.trim()}\nमुख्य विषय: ${t(selectedCategory.title)}\nWhatsApp नंबर: ${phone.trim()}`
-      : `Namaste Aaradhya Ji, I would like to request my Free 10-Min First Clarity Intro.\nName: ${name.trim()}\nTopic: ${selectedCategory.title.en}\nWhatsApp: ${phone.trim()}`
+    festivalOffer
+      ? isHi
+        ? `${t(festivalOffer.whatsappMessage)}\nनाम: ${name.trim()}\nमुख्य विषय: ${t(selectedCategory.title)}\nWhatsApp नंबर: ${phone.trim()}`
+        : `${t(festivalOffer.whatsappMessage)}\nName: ${name.trim()}\nTopic: ${selectedCategory.title.en}\nWhatsApp: ${phone.trim()}`
+      : isHi
+        ? `नमस्ते आराध्या जी, मैं आज का फ़्री 10-मिनट पहला परिचय कॉल बुक करना चाहती हूँ।\nनाम: ${name.trim()}\nमुख्य विषय: ${t(selectedCategory.title)}\nWhatsApp नंबर: ${phone.trim()}`
+        : `Namaste Aaradhya Ji, I would like to request my Free 10-Min First Clarity Intro.\nName: ${name.trim()}\nTopic: ${selectedCategory.title.en}\nWhatsApp: ${phone.trim()}`
   );
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
@@ -142,6 +126,14 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
       );
       return;
     }
+    if (!isValidPhone(phone)) {
+      setError(
+        isHi
+          ? 'कृपया देश कोड सहित सही WhatsApp नंबर लिखें (8 से 15 अंक)।'
+          : 'Please enter a valid WhatsApp number (8 to 15 digits, including country code).'
+      );
+      return;
+    }
     setError(null);
     setSubmitted(true);
   };
@@ -149,7 +141,7 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
   return (
     <AnimatePresence>
       {open && (
-        <motion.div
+        <m.div
           key="first-intro-backdrop"
           initial={prefersReduced ? false : { opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -158,11 +150,13 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
           onClick={handleClose}
           className="fixed inset-0 z-[70] flex items-center justify-center bg-[#231936]/45 backdrop-blur-[3px] p-3 sm:p-5"
         >
-          <motion.div
+          <m.div
+            ref={dialogRef}
             id="first-intro-modal"
             role="dialog"
             aria-modal="true"
             aria-labelledby="first-intro-modal-title"
+            tabIndex={-1}
             initial={prefersReduced ? false : { opacity: 0, y: 14, scale: 0.97 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={prefersReduced ? undefined : { opacity: 0, y: 10, scale: 0.98 }}
@@ -191,7 +185,13 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
                     }`}
                   >
                     <Sparkles className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                    <span>{isHi ? 'केवल महिलाओं हेतु' : 'First-Time Women Visitors'}</span>
+                    <span>
+                      {festivalOffer
+                        ? t(festivalOffer.badge)
+                        : isHi
+                          ? 'केवल महिलाओं हेतु'
+                          : 'First-Time Women Visitors'}
+                    </span>
                   </p>
 
                   <h2
@@ -200,9 +200,11 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
                       isHi ? 'font-hindi' : 'font-editorial'
                     }`}
                   >
-                    {isHi
-                      ? 'फ़्री 10-मिनट पहला परिचय कॉल'
-                      : 'Free 10-Min First Clarity Intro'}
+                    {festivalOffer
+                      ? t(festivalOffer.title)
+                      : isHi
+                        ? 'फ़्री 10-मिनट पहला परिचय कॉल'
+                        : 'Free 10-Min First Clarity Intro'}
                   </h2>
 
                   <p
@@ -210,9 +212,11 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
                       isHi ? 'font-hindi' : ''
                     }`}
                   >
-                    {isHi
-                      ? '30 सेकंड में अपनी मुख्य चिंता लिखें। दैनिक बैच रात्रि 9:30 IST तक खुला है।'
-                      : 'Share your main question in 30 seconds. Daily private batch closes at 9:30 PM IST.'}
+                    {festivalOffer
+                      ? t(festivalOffer.subtitle)
+                      : isHi
+                        ? '30 सेकंड में अपनी मुख्य चिंता लिखें। दैनिक बैच रात्रि 9:30 IST तक खुला है।'
+                        : 'Share your main question in 30 seconds. Daily private batch closes at 9:30 PM IST.'}
                   </p>
                 </div>
 
@@ -255,18 +259,26 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
                           isHi ? 'font-hindi' : 'font-editorial'
                         }`}
                       >
-                        {isHi
-                          ? 'आपका फ़्री परिचय अनुरोध तैयार है'
-                          : 'Your Free Intro Request Is Ready'}
+                        {festivalOffer
+                          ? isHi
+                            ? 'आपका नव वर्ष परामर्श संदेश तैयार है'
+                            : 'Your Festival Inquiry Is Ready'
+                          : isHi
+                            ? 'आपका फ़्री परिचय अनुरोध तैयार है'
+                            : 'Your Free Intro Request Is Ready'}
                       </h3>
                       <p
                         className={`text-xs sm:text-[13px] text-[#433A4B] leading-[1.55] max-w-sm mx-auto ${
                           isHi ? 'font-hindi' : ''
                         }`}
                       >
-                        {isHi
-                          ? 'नीचे हरे बटन पर क्लिक करके आराध्या जी को WhatsApp पर अपना विवरण भेजें—कोई शुल्क नहीं।'
-                          : 'Tap below to send your details straight to Aaradhya Ji on WhatsApp.'}
+                        {festivalOffer
+                          ? isHi
+                            ? 'नीचे हरे बटन पर क्लिक करके आराध्या जी को WhatsApp पर अपना विवरण भेजें—स्लॉट अभी बुक नहीं हुआ है।'
+                            : 'Tap below to send your details on WhatsApp. Your slot is confirmed only after reply.'
+                          : isHi
+                            ? 'नीचे हरे बटन पर क्लिक करके आराध्या जी को WhatsApp पर अपना विवरण भेजें—कोई शुल्क नहीं।'
+                            : 'Tap below to send your details straight to Aaradhya Ji on WhatsApp.'}
                       </p>
                     </div>
                     <a
@@ -365,17 +377,19 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
                     >
                       <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
                       <span>
-                        {isHi
-                          ? 'फ़्री 10-मिनट परिचय प्राप्त करें'
-                          : 'Claim Free 10-Min Intro'}
+                        {festivalOffer
+                          ? t(festivalOffer.ctaText)
+                          : isHi
+                            ? 'फ़्री 10-मिनट परिचय प्राप्त करें'
+                            : 'Claim Free 10-Min Intro'}
                       </span>
                     </button>
                   </form>
                 )}
               </div>
             </div>
-          </motion.div>
-        </motion.div>
+          </m.div>
+        </m.div>
       )}
     </AnimatePresence>
   );

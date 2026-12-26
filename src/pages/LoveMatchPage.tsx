@@ -4,6 +4,7 @@ import { Button } from '@/src/components/common/Button';
 import { Container } from '@/src/components/common/Container';
 import { EditorialBanner } from '@/src/components/common/EditorialBanner';
 import { EmotionalMessageBanner } from '@/src/components/common/EmotionalMessageBanner';
+import { FestivalOfferBanner } from '@/src/components/common/FestivalOfferBanner';
 import { SectionHeading } from '@/src/components/common/SectionHeading';
 import { WomenSafeSpaceSection } from '@/src/components/common/WomenSafeSpaceSection';
 import { useLanguage } from '@/src/contexts/LanguageContext';
@@ -150,8 +151,8 @@ export function LoveMatchPage() {
         }
         description={
           language === 'hi'
-            ? 'त्वरित नाम व मूलांक मिलान देखें, और ब्रेकअप, नो-कॉन्टैक्ट, प्रेम विवाह सहमति या मांगलिक चिंता पर बिना किसी झिझक के गोपनीय मार्गदर्शन पाएँ।'
-            : 'Check your quick 36-Guna preview and Birth-Date Moolank harmony below—built privately for women seeking honest clarity on love, breakups, and marriage.'
+            ? 'मनोरंजन के लिए मज़ेदार नाम सामंजस्य प्रीव्यू देखें — यह असली 36-गुण कुंडली मिलान नहीं है। साथ ही नीचे जन्मतिथि मूलांक सामंजस्य देखें और प्रेम, ब्रेकअप या विवाह पर गोपनीय मार्गदर्शन पाएँ।'
+            : 'Try a Fun Name Harmony Preview — Not a Real Kundli Match. Also check Birth-Date Moolank harmony below, built privately for women seeking honest clarity on love, breakups, and marriage.'
         }
         imageSrc="/src/assets/images/love_marriage_emotional_1797834508760.webp"
         imageAlt={
@@ -189,6 +190,13 @@ export function LoveMatchPage() {
 
       {/* 1. Reuse Interactive 36-Guna Name Harmony Preview */}
       <CompatibilityPreviewSection hideFullPageLink />
+
+      <FestivalOfferBanner
+        placement="loveMatch"
+        withContainer
+        compact
+        sectionClassName="py-7 sm:py-9 bg-[#FCF7ED] border-b border-[#C89535]/20"
+      />
 
       {/* 2. Birth-Date Moolank (Numerology) Love Harmony Check */}
       <section
@@ -375,6 +383,13 @@ export function LoveMatchPage() {
         </Container>
       </section>
 
+      <FestivalOfferBanner
+        placement="loveMatch"
+        variant="strip"
+        withContainer
+        sectionClassName="py-5 sm:py-6 bg-[#F7EFE1] border-b border-[#C89535]/20"
+      />
+
       {/* 3. 6 Real Love & Relationship Scenarios Women Ask Most */}
       <section className="py-9 sm:py-12 lg:py-20 bg-[#FCF7ED] border-b border-[#C89535]/25">
         <Container className="space-y-10">
@@ -465,6 +480,13 @@ export function LoveMatchPage() {
           </div>
         </Container>
       </section>
+
+      <FestivalOfferBanner
+        placement="loveMatch"
+        variant="strip"
+        withContainer
+        sectionClassName="py-5 sm:py-6 bg-[#FCF7ED] border-b border-[#C89535]/20"
+      />
 
       <WomenSafeSpaceSection />
     </div>

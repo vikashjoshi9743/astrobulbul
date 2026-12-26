@@ -17,6 +17,7 @@ import { EditorialBanner } from '@/src/components/common/EditorialBanner';
 import { EditorialServiceTierCard } from '@/src/components/common/EditorialServiceTierCard';
 import { EmotionalMessageBanner } from '@/src/components/common/EmotionalMessageBanner';
 import { FaqAccordionSection } from '@/src/components/common/FaqAccordionSection';
+import { FestivalOfferBanner } from '@/src/components/common/FestivalOfferBanner';
 import { StructuredData } from '@/src/components/common/StructuredData';
 import { WomenSafeSpaceSection } from '@/src/components/common/WomenSafeSpaceSection';
 import { useLanguage } from '@/src/contexts/LanguageContext';
@@ -216,6 +217,12 @@ export function ServicesPage() {
       />
 
       <EmotionalMessageBanner variant="services" />
+
+      <FestivalOfferBanner
+        placement="services"
+        withContainer
+        sectionClassName="py-7 sm:py-9 bg-[#FCF7ED] border-b border-[#DEC9B9]"
+      />
 
       {/* Category Tabs, Live Search & 7×46 Catalog on Soft Blush Reference Backdrop */}
       <section
@@ -548,6 +555,9 @@ export function ServicesPage() {
                           />
                         );
                       })}
+                      {category.services.length % 3 === 2 && (
+                        <FestivalOfferBanner placement="services" variant="tile" />
+                      )}
                     </div>
                   </section>
                 );

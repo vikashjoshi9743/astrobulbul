@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Calendar, ChevronDown, ChevronUp, Heart, MessageCircle, ShieldCheck, Sparkles } from 'lucide-react';
 import { useLanguage } from '@/src/contexts/LanguageContext';
@@ -8,6 +8,30 @@ import { buildWhatsAppUrl } from '@/src/lib/whatsapp';
 export function WhatsAppFloatButton() {
   const { language } = useLanguage();
   const [open, setOpen] = useState(false);
+  const wrapperRef = useRef<HTMLDivElement>(null);
+  const toggleBtnRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        setOpen(false);
+        toggleBtnRef.current?.focus();
+      }
+    };
+    const handlePointerDown = (event: MouseEvent) => {
+      if (wrapperRef.current && !wrapperRef.current.contains(event.target as Node)) {
+        setOpen(false);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    document.addEventListener('mousedown', handlePointerDown);
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      document.removeEventListener('mousedown', handlePointerDown);
+    };
+  }, [open]);
 
   const href = buildWhatsAppUrl(
     language === 'hi'
@@ -16,7 +40,10 @@ export function WhatsAppFloatButton() {
   );
 
   return (
-    <div className="fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] right-[calc(1rem+env(safe-area-inset-right))] sm:bottom-[calc(1.5rem+env(safe-area-inset-bottom))] sm:right-[calc(1.5rem+env(safe-area-inset-right))] z-40 flex flex-col items-end gap-2.5">
+    <div
+      ref={wrapperRef}
+      className="fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] right-[calc(1rem+env(safe-area-inset-right))] sm:bottom-[calc(1.5rem+env(safe-area-inset-bottom))] sm:right-[calc(1.5rem+env(safe-area-inset-right))] z-40 flex flex-col items-end gap-2.5"
+    >
       {open && (
         <div
           role="dialog"
@@ -95,6 +122,7 @@ export function WhatsAppFloatButton() {
       )}
 
       <button
+        ref={toggleBtnRef}
         type="button"
         onClick={() => setOpen((prev) => !prev)}
         aria-expanded={open}

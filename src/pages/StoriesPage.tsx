@@ -4,6 +4,7 @@ import { ClientReviewsSection } from '@/src/components/common/ClientReviewsSecti
 import { Container } from '@/src/components/common/Container';
 import { EditorialBanner } from '@/src/components/common/EditorialBanner';
 import { EmotionalMessageBanner } from '@/src/components/common/EmotionalMessageBanner';
+import { FestivalOfferBanner } from '@/src/components/common/FestivalOfferBanner';
 import { SectionHeading } from '@/src/components/common/SectionHeading';
 import { WomenSafeSpaceSection } from '@/src/components/common/WomenSafeSpaceSection';
 import { useLanguage } from '@/src/contexts/LanguageContext';
@@ -228,6 +229,13 @@ export function StoriesPage() {
         </Container>
       </section>
 
+      <FestivalOfferBanner
+        placement="stories"
+        variant="strip"
+        withContainer
+        sectionClassName="py-5 sm:py-6 bg-[#FCF7ED] border-b border-[#C89535]/20"
+      />
+
       {/* How Guidance Helps Across 4 Core Concerns */}
       <section
         id="stories-section"
@@ -344,6 +352,13 @@ export function StoriesPage() {
           </div>
         </Container>
       </section>
+
+      <FestivalOfferBanner
+        placement="stories"
+        withContainer
+        compact
+        sectionClassName="py-8 sm:py-10 bg-[#FCF7ED] border-t border-[#C89535]/20"
+      />
 
       <WomenSafeSpaceSection />
       <ClientReviewsSection background="cream" id="all-stories-reviews" />

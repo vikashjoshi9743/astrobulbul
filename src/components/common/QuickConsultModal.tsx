@@ -1,9 +1,15 @@
-import { useEffect, useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { CheckCircle2, Lock, MessageCircle, PhoneCall, Send, X } from 'lucide-react';
 import { Button } from '@/src/components/common/Button';
 import { useLanguage } from '@/src/contexts/LanguageContext';
 import { ASTROLOGER_SERVICES, type AstrologerServiceItem } from '@/src/data/panchangServicesData';
+import { useDialogAccessibility } from '@/src/hooks/useDialogAccessibility';
 import { buildWhatsAppUrl } from '@/src/lib/whatsapp';
+
+function isValidPhone(raw: string): boolean {
+  const digits = raw.replace(/\D/g, '');
+  return digits.length >= 8 && digits.length <= 15;
+}
 
 interface QuickConsultModalProps {
   open: boolean;
@@ -24,6 +30,8 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
   const [error, setError] = useState<string | null>(null);
   const [submitted, setSubmitted] = useState(false);
 
+  const dialogRef = useRef<HTMLDivElement>(null);
+
   useEffect(() => {
     if (service) {
       setSelectedServiceId(service.id);
@@ -32,14 +40,7 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
     setError(null);
   }, [service, open]);
 
-  useEffect(() => {
-    if (!open) return;
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
-    };
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
-  }, [open, onClose]);
+  useDialogAccessibility(open, onClose, dialogRef);
 
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -48,6 +49,14 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
         language === 'hi'
           ? 'कृपया नाम, फ़ोन/व्हाट्सएप नंबर और अपना प्रश्न लिखें।'
           : 'Please enter your name, phone/WhatsApp number, and your question.'
+      );
+      return;
+    }
+    if (!isValidPhone(phone)) {
+      setError(
+        language === 'hi'
+          ? 'कृपया देश कोड सहित सही फ़ोन/WhatsApp नंबर लिखें (8 से 15 अंक)।'
+          : 'Please enter a valid phone/WhatsApp number (8 to 15 digits, including country code).'
       );
       return;
     }
@@ -74,12 +83,18 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
 
   return (
     <div
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="quick-consult-title"
+      onClick={onClose}
       className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#231936]/55"
     >
-      <div className="relative w-full max-w-lg rounded-2xl border border-[#C89535]/40 bg-[#FCF7ED] p-6 sm:p-7 shadow-2xl max-h-[90vh] overflow-y-auto">
+      <div
+        ref={dialogRef}
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="quick-consult-title"
+        tabIndex={-1}
+        onClick={(e) => e.stopPropagation()}
+        className="relative w-full max-w-lg rounded-2xl border border-[#C89535]/40 bg-[#FCF7ED] p-6 sm:p-7 shadow-2xl max-h-[90vh] overflow-y-auto"
+      >
         <button
           type="button"
           onClick={onClose}
@@ -108,13 +123,13 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
             <CheckCircle2 className="w-12 h-12 text-[#9A6E1C] mx-auto" aria-hidden="true" />
             <p className="text-base font-medium text-[#231936]">
               {language === 'hi'
-                ? `धन्यवाद ${name} जी! आपका परामर्श अनुरोध दर्ज हो गया है।`
-                : `Thank you, ${name}! Your consultation request is ready.`}
+                ? `${name} जी, आपका विवरण WhatsApp पर भेजने के लिए तैयार है।`
+                : `${name}, your details are ready to send on WhatsApp.`}
             </p>
             <p className="text-sm text-[#433A4B] leading-[1.65]">
               {language === 'hi'
-                ? `आराध्या जी आपके नंबर (${phone}) पर शीघ्र ही मार्गदर्शन के लिए संपर्क करेंगी।`
-                : `Astro Aaradhya will connect with you via ${phone} with your astrology guidance.`}
+                ? `जब तक आप नीचे बटन से WhatsApp संदेश नहीं भेजतीं, अनुरोध सबमिट या कन्फ़र्म नहीं माना जाएगा।`
+                : `Your request is not submitted or confirmed until you send the prepared message on WhatsApp below.`}
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
               <a
@@ -190,7 +205,9 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
                 </label>
                 <input
                   id="modal-phone"
-                  type="text"
+                  type="tel"
+                  inputMode="tel"
+                  autoComplete="tel"
                   required
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
@@ -261,7 +278,7 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
               <Button type="submit" variant="primary" size="md">
                 <PhoneCall className="w-4 h-4 shrink-0" aria-hidden="true" />
                 <span>
-                  {language === 'hi' ? 'आराध्या से कॉल बुक करें' : 'Request Call With Aaradhya'}
+                  {language === 'hi' ? 'संदेश तैयार करें' : 'Prepare WhatsApp Request'}
                 </span>
                 <Send className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
               </Button>
