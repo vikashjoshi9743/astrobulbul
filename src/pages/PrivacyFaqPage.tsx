@@ -133,13 +133,13 @@ export function PrivacyFaqPage() {
             {SAFETY_CHARTER.map((rule) => (
               <article key={rule.id} className="editorial-card rounded-2xl p-6 space-y-3 bg-[#FFFDF9]">
                 <div className="flex items-center justify-between">
-                  <span className="font-editorial text-2xl font-semibold text-[#9A6E1C] tabular-nums">
+                  <span className="font-editorial text-2xl font-semibold text-[#7B5613] tabular-nums">
                     {rule.number}
                   </span>
                   <ShieldCheck className="w-5 h-5 text-[#1B6B46]" aria-hidden="true" />
                 </div>
                 <h3
-                  className={`text-lg font-semibold text-[#231936] leading-snug ${
+                  className={`text-lg font-semibold text-[#241937] leading-snug ${
                     language === 'hi' ? 'font-hindi' : 'font-editorial'
                   }`}
                 >
@@ -165,7 +165,7 @@ export function PrivacyFaqPage() {
                   : 'Comfortable Call Windows Worldwide'
               }
             />
-            <p className="inline-flex items-center gap-1.5 text-xs font-medium text-[#9A6E1C]">
+            <p className="inline-flex items-center gap-1.5 text-xs font-medium text-[#7B5613]">
               <Globe2 className="w-4 h-4 shrink-0" aria-hidden="true" />
               <span>{language === 'hi' ? 'वीडियो · ऑडियो · वॉइस नोट' : 'Video · Audio · Voice Note'}</span>
             </p>
@@ -177,8 +177,8 @@ export function PrivacyFaqPage() {
                 key={item.tz}
                 className="editorial-card rounded-2xl p-5 bg-[#FFFDF9] space-y-1.5 text-center"
               >
-                <p className="text-sm font-semibold text-[#231936]">{t(item.region)}</p>
-                <p className="text-xs font-semibold text-[#B85A14] tabular-nums">{item.tz}</p>
+                <p className="text-sm font-semibold text-[#241937]">{t(item.region)}</p>
+                <p className="text-xs font-semibold text-[#9E4B0F] tabular-nums">{item.tz}</p>
                 <p className="text-xs text-[#433A4B] tabular-nums pt-1 border-t border-[#C89535]/20">
                   {item.slot}
                 </p>
@@ -217,7 +217,7 @@ export function PrivacyFaqPage() {
                   className={`min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap cursor-pointer transition-colors ${
                     active
                       ? 'bg-[#241937] text-[#FCF7ED]'
-                      : 'bg-[#FFFDF9] text-[#433A4B] border border-[#C89535]/35 hover:text-[#231936]'
+                      : 'bg-[#FFFDF9] text-[#433A4B] border border-[#8F7448] hover:text-[#241937]'
                   }`}
                 >
                   {t(tab)}
@@ -238,14 +238,14 @@ export function PrivacyFaqPage() {
                     className="w-full px-6 py-4 flex items-center justify-between gap-4 text-left cursor-pointer hover:bg-[#FCF7ED]/60 transition-colors"
                   >
                     <span
-                      className={`text-sm sm:text-base font-semibold text-[#231936] ${
+                      className={`text-sm sm:text-base font-semibold text-[#241937] ${
                         language === 'hi' ? 'font-hindi' : 'font-editorial'
                       }`}
                     >
                       {t(faq.question)}
                     </span>
                     <ChevronDown
-                      className={`w-4 h-4 text-[#9A6E1C] shrink-0 transition-transform duration-150 ${
+                      className={`w-4 h-4 text-[#7B5613] shrink-0 transition-transform duration-150 ${
                         isOpen ? 'rotate-180' : ''
                       }`}
                       aria-hidden="true"

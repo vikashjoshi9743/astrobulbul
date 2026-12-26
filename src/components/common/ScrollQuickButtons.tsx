@@ -5,7 +5,7 @@ import { useLanguage } from '@/src/contexts/LanguageContext';
 export function ScrollQuickButtons() {
   const { language } = useLanguage();
   const isHi = language === 'hi';
-  const [atTop, setAtTop] = useState(true);
+  const [visible, setVisible] = useState(false);
   const [atBottom, setAtBottom] = useState(false);
 
   useEffect(() => {
@@ -15,7 +15,7 @@ export function ScrollQuickButtons() {
         0,
         document.documentElement.scrollHeight - window.innerHeight
       );
-      setAtTop(y < 200);
+      setVisible(y > 180);
       setAtBottom(maxScroll - y < 160);
     };
 
@@ -27,6 +27,10 @@ export function ScrollQuickButtons() {
       window.removeEventListener('resize', updateScrollState);
     };
   }, []);
+
+  if (!visible) {
+    return null;
+  }
 
   const prefersReduced = () =>
     typeof window !== 'undefined' &&
@@ -61,16 +65,11 @@ export function ScrollQuickButtons() {
       <button
         type="button"
         onClick={scrollToTop}
-        disabled={atTop}
         aria-label={isHi ? 'सबसे ऊपर जाएँ' : 'Scroll to top'}
         title={isHi ? 'सबसे ऊपर जाएँ' : 'Scroll to top'}
-        className={`inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-full border border-[#C89535]/60 bg-[#241937]/92 backdrop-blur-sm text-[#E6C272] shadow-[0_8px_20px_-8px_rgba(36,25,55,0.45)] transition-all cursor-pointer ${
-          atTop
-            ? 'opacity-40 cursor-default pointer-events-none'
-            : 'hover:bg-[#352650] hover:border-[#E6C272] hover:-translate-y-0.5 opacity-100'
-        }`}
+        className="inline-flex items-center justify-center w-11 h-11 rounded-full border border-[#C89535]/60 bg-[#241937]/92 backdrop-blur-sm text-[#E6C272] elevation-e2 transition-all cursor-pointer hover:bg-[#352650] hover:border-[#E6C272] hover:-translate-y-0.5"
       >
-        <ArrowUp className="w-4 h-4 sm:w-5 sm:h-5" aria-hidden="true" />
+        <ArrowUp className="w-5 h-5" aria-hidden="true" />
       </button>
 
       <button
@@ -79,13 +78,13 @@ export function ScrollQuickButtons() {
         disabled={atBottom}
         aria-label={isHi ? 'सबसे नीचे फ़ुटर पर जाएँ' : 'Scroll to footer'}
         title={isHi ? 'फ़ुटर पर जाएँ' : 'Scroll to footer'}
-        className={`inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-full border border-[#C89535]/60 bg-[#241937]/92 backdrop-blur-sm text-[#E6C272] shadow-[0_8px_20px_-8px_rgba(36,25,55,0.45)] transition-all cursor-pointer ${
+        className={`inline-flex items-center justify-center w-11 h-11 rounded-full border border-[#C89535]/60 bg-[#241937]/92 backdrop-blur-sm text-[#E6C272] elevation-e2 transition-all cursor-pointer ${
           atBottom
             ? 'opacity-40 cursor-default pointer-events-none'
-            : 'hover:bg-[#352650] hover:border-[#E6C272] hover:translate-y-0.5 opacity-100'
+            : 'hover:bg-[#352650] hover:border-[#E6C272] hover:-translate-y-0.5 opacity-100'
         }`}
       >
-        <ArrowDown className="w-4 h-4 sm:w-5 sm:h-5" aria-hidden="true" />
+        <ArrowDown className="w-5 h-5" aria-hidden="true" />
       </button>
     </div>
   );

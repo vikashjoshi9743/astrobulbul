@@ -105,7 +105,7 @@ export function RelationshipHeroSection() {
   return (
     <section
       aria-labelledby="discover-universe-banner-heading"
-      className="relative overflow-hidden bg-[#FCF7ED] text-[#221933] border-b border-[#C89535]/35"
+      className="relative overflow-hidden bg-[#FCF7ED] text-[#241937] border-b border-[#8F7448]"
     >
       {/* Subtle Moving Gradient Light in Background */}
       {!prefersReduced && (
@@ -129,9 +129,9 @@ export function RelationshipHeroSection() {
       <Container className="relative z-10 py-8 sm:py-10 lg:py-8 px-6 sm:px-10 lg:min-h-[430px] xl:min-h-[460px] flex items-center">
         <div className="w-full lg:w-[49%] xl:w-[47%]">
           <div className="flex flex-col items-start">
-            <div className="flex items-center gap-2 sm:gap-2.5 w-full max-w-md">
+            <div className="flex items-center gap-2 w-full max-w-md">
               <CelestialStarMark className="w-3 h-3 text-[#C89535] shrink-0" />
-              <p className="text-[10.5px] sm:text-xs font-semibold tracking-[0.06em] sm:tracking-[0.12em] uppercase text-[#9A6E1C] leading-snug">
+              <p className="text-xs font-semibold tracking-[0.06em] sm:tracking-[0.12em] uppercase text-[#7B5613] leading-[1.2]">
                 {language === 'hi'
                   ? 'केवल महिलाओं हेतु · एस्ट्रो आराध्या'
                   : 'Women-Only Sanctuary · Astro Aaradhya'}
@@ -166,7 +166,7 @@ export function RelationshipHeroSection() {
                       initial={prefersReduced ? false : { opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.42, ease: [0.16, 1, 0.3, 1] }}
-                      className={`block font-semibold text-[#231936] ${
+                      className={`block font-semibold text-[#241937] ${
                         language === 'hi' ? 'leading-[1.4] pt-1 pb-0.5' : ''
                       }`}
                     >
@@ -196,11 +196,11 @@ export function RelationshipHeroSection() {
             </div>
 
             <div
-              className={`mt-2 space-y-1.5 text-[13.5px] sm:text-[14.5px] text-[#433A4B] max-w-md leading-[1.55] ${
+              className={`mt-4 space-y-2 text-base text-[#433A4B] max-w-md leading-[1.5] ${
                 language === 'hi' ? 'font-hindi' : ''
               }`}
             >
-              <p className="font-semibold text-[#231936]">
+              <p className="font-semibold text-[#241937]">
                 {language === 'hi'
                   ? 'प्यार को समझें। जीवन बदलें। मन की शांति पाएं।'
                   : 'Understand Love. Transform Your Life. Find Inner Peace.'}
@@ -210,17 +210,17 @@ export function RelationshipHeroSection() {
                   ? 'महिलाओं के लिए एक विशेष और निजी वैदिक ज्योतिष परामर्श सेवा, जहाँ प्रेम, विवाह, रिश्तों, करियर और जीवन की महत्वपूर्ण चुनौतियों के लिए व्यक्तिगत, गोपनीय और संवेदनशील मार्गदर्शन मिलता है।'
                   : "A special and private Vedic astrology consultation service for women, offering personal, confidential and compassionate guidance to help you navigate love, marriage, relationships, career and life's important challenges."}
               </p>
-              <p className="text-xs font-semibold text-[#9A6E1C]">
+              <p className="text-sm font-semibold text-[#7B5613]">
                 {language === 'hi'
                   ? 'आपकी अपनी ज्योतिष मार्गदर्शक – Astro Aaradhya।'
                   : 'Personally guided by Astro Aaradhya.'}
               </p>
             </div>
 
-            <div className="mt-5 flex flex-wrap items-center gap-3 w-full sm:w-auto">
+            <div className="mt-6 flex flex-wrap items-center gap-3 w-full sm:w-auto">
               <Link
                 to={ROUTES.booking}
-                className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 sm:px-6 py-2.5 rounded-full bg-[#241937] text-[#FCF7ED] hover:bg-[#352650] text-sm font-medium shadow-[0_10px_24px_-10px_rgba(36,25,55,0.45)] transition-colors whitespace-nowrap shrink-0"
+                className="inline-flex items-center justify-center gap-2 min-h-[44px] px-6 py-2 rounded-full bg-[#241937] text-[#FCF7ED] hover:bg-[#352650] text-sm font-medium elevation-e2 transition-colors whitespace-nowrap shrink-0"
               >
                 <span>
                   {language === 'hi' ? 'परामर्श बुक करें' : 'Book a Reading'}
@@ -231,14 +231,14 @@ export function RelationshipHeroSection() {
               <button
                 type="button"
                 onClick={scrollToProfile}
-                className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-5 py-2.5 rounded-full border border-[#C89535] bg-[#FCF7ED] text-[#241937] hover:bg-[#F5EAD5] text-sm font-medium transition-colors cursor-pointer whitespace-nowrap shrink-0"
+                className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2 rounded-full border border-[#8F7448] bg-[#FCF7ED] text-[#241937] hover:bg-[#F5EAD5] text-sm font-medium transition-colors cursor-pointer whitespace-nowrap shrink-0"
               >
                 <span>{language === 'hi' ? 'सेवाएँ देखें' : 'View Readings'}</span>
                 <GoldenLotusIcon className="w-4 h-4 shrink-0" />
               </button>
             </div>
 
-            <div className="mt-5 flex flex-wrap items-center gap-3.5">
+            <div className="mt-6 flex flex-wrap items-center gap-4">
               <div className="flex items-center" aria-label="Trusted clients">
                 {DEVOTEE_AVATARS.map((avatar, idx) => (
                   <div
@@ -279,7 +279,7 @@ export function RelationshipHeroSection() {
                     />
                   ))}
                 </div>
-                <p className="text-xs font-medium text-[#2F253D]">
+                <p className="text-xs font-medium text-[#241937]">
                   {language === 'hi'
                     ? 'केवल महिलाओं हेतु गोपनीय वैदिक मार्गदर्शन'
                     : 'Private women-only Vedic guidance'}

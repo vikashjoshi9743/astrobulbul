@@ -339,7 +339,7 @@ export function ServiceProblemBannerCarousel() {
           onBlur={() => setIsHovering(false)}
           onTouchStart={handleTouchStart}
           onTouchEnd={handleTouchEnd}
-          className="relative overflow-hidden rounded-3xl border border-[#C89535]/35 bg-[#241937] shadow-[0_22px_50px_-28px_rgba(36,25,55,0.55)]"
+          className="relative overflow-hidden rounded-3xl border border-[#8F7448] bg-[#241937] elevation-e3"
         >
           <div className="grid grid-cols-1 lg:grid-cols-12 lg:min-h-[370px] items-stretch">
             {/* Left: Warm Emotional Copy on Deep Plum Royal Surface */}
@@ -367,7 +367,7 @@ export function ServiceProblemBannerCarousel() {
                   </div>
 
                   <h2
-                    className={`text-2xl sm:text-3xl lg:text-[2.15rem] font-semibold text-[#FCF7ED] leading-[1.24] text-balance max-w-xl ${
+                    className={`text-2xl sm:text-3xl lg:text-[2.15rem] font-semibold text-[#FCF7ED] leading-[1.2] text-balance max-w-xl ${
                       isHi ? 'font-hindi leading-[1.35]' : 'font-editorial'
                     }`}
                   >
@@ -375,7 +375,7 @@ export function ServiceProblemBannerCarousel() {
                   </h2>
 
                   <p
-                    className={`text-sm sm:text-[15px] text-[#EDE3F6]/90 leading-[1.68] max-w-xl ${
+                    className={`text-sm sm:text-base text-[#EDE3F6]/90 leading-[1.5] max-w-xl ${
                       isHi ? 'font-hindi' : ''
                     }`}
                   >
@@ -386,12 +386,12 @@ export function ServiceProblemBannerCarousel() {
 
               {/* CTAs + Controls */}
               <div className="mt-6 pt-5 border-t border-[#E6C272]/20 flex flex-wrap items-center justify-between gap-4">
-                <div className="flex flex-wrap items-center gap-2.5">
+                <div className="flex flex-wrap items-center gap-3">
                   <a
                     href={buildWhatsAppUrl(t(activeSlide.waMessage))}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-full bg-[#1B6B46] text-[#FCF7ED] hover:bg-[#155739] text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap"
+                    className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2 rounded-full bg-[#1B6B46] text-[#FCF7ED] hover:bg-[#155739] text-sm font-semibold transition-colors whitespace-nowrap"
                   >
                     <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
                     <span>{isHi ? 'WhatsApp पर बात करें' : 'Talk on WhatsApp'}</span>
@@ -399,29 +399,29 @@ export function ServiceProblemBannerCarousel() {
 
                   <Link
                     to={activeSlide.exploreTo}
-                    className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-5 py-2.5 rounded-full border border-[#E6C272]/55 bg-[#FCF7ED]/10 text-[#FCF7ED] hover:bg-[#FCF7ED] hover:text-[#241937] text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap"
+                    className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2 rounded-full border border-[#E6C272]/55 bg-[#FCF7ED]/10 text-[#FCF7ED] hover:bg-[#FCF7ED] hover:text-[#241937] text-sm font-semibold transition-colors whitespace-nowrap"
                   >
                     <span>{t(activeSlide.exploreLabel)}</span>
                     <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
                   </Link>
                 </div>
 
-                <div className="flex items-center gap-1.5">
+                <div className="flex items-center gap-2">
                   <button
                     type="button"
                     onClick={goPrev}
                     aria-label={isHi ? 'पिछला बैनर' : 'Previous banner'}
-                    className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#E6C272]/35 bg-[#FCF7ED]/8 text-[#FCF7ED] hover:bg-[#E6C272] hover:text-[#241937] transition-colors cursor-pointer"
+                    className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#E6C272]/45 bg-[#FCF7ED]/10 text-[#FCF7ED] hover:bg-[#E6C272] hover:text-[#241937] transition-colors cursor-pointer"
                   >
-                    <ChevronLeft className="w-4 h-4" aria-hidden="true" />
+                    <ChevronLeft className="w-5 h-5" aria-hidden="true" />
                   </button>
                   <button
                     type="button"
                     onClick={goNext}
                     aria-label={isHi ? 'अगला बैनर' : 'Next banner'}
-                    className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#E6C272]/35 bg-[#FCF7ED]/8 text-[#FCF7ED] hover:bg-[#E6C272] hover:text-[#241937] transition-colors cursor-pointer"
+                    className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#E6C272]/45 bg-[#FCF7ED]/10 text-[#FCF7ED] hover:bg-[#E6C272] hover:text-[#241937] transition-colors cursor-pointer"
                   >
-                    <ChevronRight className="w-4 h-4" aria-hidden="true" />
+                    <ChevronRight className="w-5 h-5" aria-hidden="true" />
                   </button>
                 </div>
               </div>
@@ -434,12 +434,14 @@ export function ServiceProblemBannerCarousel() {
                   key={activeSlide.imageSrc}
                   src={activeSlide.imageSrc}
                   alt={t(activeSlide.imageAlt)}
+                  width={1200}
+                  height={896}
                   initial={prefersReduced ? false : { opacity: 0, scale: 1.04 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={prefersReduced ? undefined : { opacity: 0 }}
                   transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
                   className="absolute inset-0 h-full w-full object-cover object-top select-none"
-                  loading="eager"
+                  loading="lazy"
                   decoding="async"
                 />
               </AnimatePresence>
@@ -497,10 +499,10 @@ export function ServiceProblemBannerCarousel() {
                 role="tab"
                 aria-selected={active}
                 onClick={() => setActiveIndex(idx)}
-                className={`inline-flex items-center gap-1.5 min-h-[38px] px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-all whitespace-nowrap shrink-0 cursor-pointer ${
+                className={`inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-full text-xs font-semibold border transition-all whitespace-nowrap shrink-0 cursor-pointer ${
                   active
-                    ? 'bg-[#241937] text-[#FCF7ED] border-[#241937] shadow-sm'
-                    : 'bg-[#FFFDF9] text-[#433A4B] border-[#C89535]/30 hover:border-[#4B2E8A] hover:text-[#4B2E8A]'
+                    ? 'bg-[#241937] text-[#FCF7ED] border-[#241937] elevation-e1'
+                    : 'bg-[#FFFDF9] text-[#433A4B] border-[#8F7448] hover:border-[#4B2E8A] hover:text-[#4B2E8A]'
                 } ${isHi ? 'font-hindi' : ''}`}
               >
                 <Icon

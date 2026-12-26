@@ -52,17 +52,17 @@ export function ConsultationJourneySection({
             >
               <div>
                 <div className="flex items-center justify-between gap-2 pb-3 border-b border-[#C89535]/20">
-                  <span className="font-editorial text-2xl font-semibold text-[#9A6E1C] tabular-nums">
+                  <span className="font-editorial text-2xl font-semibold text-[#7B5613] tabular-nums">
                     {item.step}
                   </span>
                   {language === 'hi' && (
-                    <span className="font-sanskrit text-xs font-medium text-[#B85A14]">
+                    <span className="font-sanskrit text-xs font-medium text-[#9E4B0F]">
                       {item.sanskrit}
                     </span>
                   )}
                 </div>
                 <h3
-                  className={`mt-4 text-lg font-semibold text-[#231936] ${
+                  className={`mt-4 text-lg font-semibold text-[#241937] ${
                     language === 'hi' ? 'font-hindi' : 'font-editorial'
                   }`}
                 >
@@ -85,8 +85,8 @@ export function ConsultationJourneySection({
           <div className="editorial-card rounded-2xl p-6 sm:p-8 bg-[#F7EFE1]/85">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-[#C89535]/25">
               <div className="space-y-1">
-                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#9A6E1C] inline-flex items-center gap-1.5">
-                  <Globe2 className="w-4 h-4 text-[#B85A14]" aria-hidden="true" />
+                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#7B5613] inline-flex items-center gap-1.5">
+                  <Globe2 className="w-4 h-4 text-[#9E4B0F]" aria-hidden="true" />
                   <span>
                     {language === 'hi'
                       ? `भारत एवं विश्वभर के ${TOTAL_GLOBAL_COUNTRIES} देश`
@@ -94,7 +94,7 @@ export function ConsultationJourneySection({
                   </span>
                 </p>
                 <h3
-                  className={`text-xl sm:text-2xl font-semibold text-[#231936] ${
+                  className={`text-xl sm:text-2xl font-semibold text-[#241937] ${
                     language === 'hi' ? 'font-hindi' : 'font-editorial'
                   }`}
                 >
@@ -117,14 +117,14 @@ export function ConsultationJourneySection({
                   className="rounded-xl border border-[#C89535]/25 bg-[#FFFDF9] p-4 space-y-1.5"
                 >
                   <div className="flex items-baseline justify-between gap-2">
-                    <h4 className="text-sm font-semibold text-[#231936]">
+                    <h4 className="text-sm font-semibold text-[#241937]">
                       {t(region.country)}
                     </h4>
-                    <span className="text-xs font-semibold text-[#9A6E1C] tabular-nums">
+                    <span className="text-xs font-semibold text-[#7B5613] tabular-nums">
                       {region.clientsCount}
                     </span>
                   </div>
-                  <p className="text-[11px] font-medium text-[#B85A14] tabular-nums">
+                  <p className="text-[11px] font-medium text-[#9E4B0F] tabular-nums">
                     {region.timezone}
                   </p>
                   <p className="text-xs text-[#6E6178] leading-[1.55]">

@@ -218,10 +218,10 @@ export function StoriesPage() {
                 key={stat.id}
                 className="editorial-card rounded-2xl p-5 sm:p-6 flex flex-col justify-center text-center space-y-1"
               >
-                <p className="font-editorial text-3xl sm:text-4xl font-semibold text-[#231936] tabular-nums">
+                <p className="font-editorial text-3xl sm:text-4xl font-semibold text-[#241937] tabular-nums">
                   {stat.value}
                 </p>
-                <p className="text-sm font-semibold text-[#9A6E1C]">{t(stat.label)}</p>
+                <p className="text-sm font-semibold text-[#7B5613]">{t(stat.label)}</p>
                 <p className="text-xs text-[#6E6178]">{t(stat.sublabel)}</p>
               </div>
             ))}
@@ -258,7 +258,7 @@ export function StoriesPage() {
               >
                 <div className="space-y-4">
                   <div className="flex items-center justify-between gap-3">
-                    <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-[#B85A14]">
+                    <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-[#9E4B0F]">
                       <HeartHandshake className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                       <span>{t(item.tag)}</span>
                     </span>
@@ -266,7 +266,7 @@ export function StoriesPage() {
                   </div>
 
                   <h3
-                    className={`text-xl sm:text-2xl font-semibold text-[#231936] leading-snug ${
+                    className={`text-xl sm:text-2xl font-semibold text-[#241937] leading-snug ${
                       isHi ? 'font-hindi' : 'font-editorial'
                     }`}
                   >
@@ -275,13 +275,13 @@ export function StoriesPage() {
 
                   <div className="space-y-3 pt-1 text-xs sm:text-sm leading-[1.68]">
                     <div className="rounded-xl bg-[#F7EFE1] p-3.5">
-                      <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#9A6E1C] mb-1">
+                      <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#7B5613] mb-1">
                         {isHi ? 'सामान्य चिंता' : 'What Brings Women In'}
                       </p>
                       <p className="text-[#433A4B]">{t(item.concern)}</p>
                     </div>
                     <div className="rounded-xl bg-[#FCF7ED] border border-[#C89535]/20 p-3.5">
-                      <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#B85A14] mb-1">
+                      <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#9E4B0F] mb-1">
                         {isHi ? 'आराध्या का तरीका' : 'Aaradhya’s Approach'}
                       </p>
                       <p className="text-[#352C40]">{t(item.approach)}</p>
@@ -290,7 +290,7 @@ export function StoriesPage() {
                       <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#1B6B46] mb-1">
                         {isHi ? 'आप क्या लेकर लौटती हैं' : 'What You Walk Away With'}
                       </p>
-                      <p className="text-[#231936] font-medium">{t(item.outcome)}</p>
+                      <p className="text-[#241937] font-medium">{t(item.outcome)}</p>
                     </div>
                   </div>
                 </div>
@@ -315,11 +315,11 @@ export function StoriesPage() {
           {/* Share Verified Experience Callout */}
           <div className="editorial-card rounded-2xl p-6 sm:p-8 bg-[#F7EFE1]/90 flex flex-col md:flex-row md:items-center justify-between gap-5">
             <div className="space-y-1.5 max-w-2xl">
-              <p className="text-xs font-semibold uppercase tracking-[0.1em] text-[#9A6E1C]">
+              <p className="text-xs font-semibold uppercase tracking-[0.1em] text-[#7B5613]">
                 {isHi ? 'केवल वास्तविक अनुभव' : 'REAL EXPERIENCES ONLY'}
               </p>
               <h3
-                className={`text-xl sm:text-2xl font-semibold text-[#231936] ${
+                className={`text-xl sm:text-2xl font-semibold text-[#241937] ${
                   isHi ? 'font-hindi' : 'font-editorial'
                 }`}
               >

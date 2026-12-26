@@ -74,7 +74,7 @@ export function WomenSafeSpaceSection() {
       className="py-8 sm:py-10 bg-[#F7EFE1] border-b border-[#C89535]/25"
     >
       <Container>
-        <div className="editorial-card rounded-2xl p-6 sm:p-8 lg:p-10 bg-[#FFFDF9] border-[#C89535]/40 space-y-8">
+        <div className="editorial-card rounded-2xl p-6 sm:p-8 lg:p-10 bg-[#FFFDF9] border-[#8F7448] space-y-8">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div id="safe-space-heading">
               <SectionHeading
@@ -124,11 +124,11 @@ export function WomenSafeSpaceSection() {
                   key={item.id}
                   className="rounded-2xl border border-[#C89535]/28 bg-[#FCF7ED] p-5 space-y-3"
                 >
-                  <div className="w-10 h-10 rounded-full bg-[#F5ECDA] border border-[#C89535]/35 flex items-center justify-center">
-                    <Icon className="w-5 h-5 text-[#9A6E1C]" aria-hidden="true" />
+                  <div className="w-10 h-10 rounded-full bg-[#F5ECDA] border border-[#8F7448] flex items-center justify-center">
+                    <Icon className="w-5 h-5 text-[#7B5613]" aria-hidden="true" />
                   </div>
                   <h3
-                    className={`text-base sm:text-lg font-semibold text-[#231936] leading-snug ${
+                    className={`text-base sm:text-lg font-semibold text-[#241937] leading-snug ${
                       language === 'hi' ? 'font-hindi' : 'font-editorial'
                     }`}
                   >
@@ -157,7 +157,7 @@ export function WomenSafeSpaceSection() {
             </p>
             <Link
               to={ROUTES.privacyFaq}
-              className="inline-flex items-center min-h-[36px] py-1.5 font-semibold text-[#9A6E1C] hover:text-[#231936] underline-offset-4 hover:underline whitespace-nowrap"
+              className="inline-flex items-center min-h-[36px] py-1.5 font-semibold text-[#7B5613] hover:text-[#241937] underline-offset-4 hover:underline whitespace-nowrap"
             >
               {language === 'hi' ? 'गोपनीयता वादा व प्रश्न →' : 'Read Full Privacy Promise →'}
             </Link>

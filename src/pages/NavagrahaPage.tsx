@@ -69,26 +69,26 @@ export function NavagrahaPage() {
                   className={`group flex flex-col items-center justify-center min-h-[92px] rounded-2xl p-3 border transition-colors cursor-pointer ${
                     isSelected
                       ? 'bg-[#241937] border-[#241937] text-[#FCF7ED] shadow-[0_12px_28px_-12px_rgba(36,25,55,0.45)]'
-                      : 'bg-[#FFFDF9] border-[#C89535]/30 hover:border-[#C89535] text-[#231936]'
+                      : 'bg-[#FFFDF9] border-[#C89535]/30 hover:border-[#C89535] text-[#241937]'
                   }`}
                 >
                   <span
                     aria-hidden="true"
-                    className="h-5 w-5 rounded-full border border-[#C89535]/40 shrink-0"
+                    className="h-5 w-5 rounded-full border border-[#8F7448] shrink-0"
                     style={{
                       background: `radial-gradient(circle at 35% 35%, #FFFFFF, ${graha.colorHex})`,
                     }}
                   />
                   <span
                     className={`mt-2 font-sanskrit text-xs font-medium ${
-                      isSelected ? 'text-[#E8C988]' : 'text-[#B85A14]'
+                      isSelected ? 'text-[#E8C988]' : 'text-[#9E4B0F]'
                     }`}
                   >
                     {graha.sanskrit}
                   </span>
                   <span
                     className={`mt-0.5 text-[11px] sm:text-xs font-medium text-center leading-tight ${
-                      isSelected ? 'text-[#FCF7ED]' : 'text-[#231936]'
+                      isSelected ? 'text-[#FCF7ED]' : 'text-[#241937]'
                     }`}
                   >
                     {t(graha.name).split(' ')[0]}
@@ -106,13 +106,13 @@ export function NavagrahaPage() {
                 <div className="relative flex items-center justify-center h-40 w-40 sm:h-44 sm:w-44 rounded-full border border-dashed border-[#C89535]/55 bg-[#FCF7ED]">
                   <div
                     aria-hidden="true"
-                    className="h-24 w-24 sm:h-28 sm:w-28 rounded-full shadow-lg border border-[#C89535]/40"
+                    className="h-24 w-24 sm:h-28 sm:w-28 rounded-full shadow-lg border border-[#8F7448]"
                     style={{
                       background: `radial-gradient(circle at 32% 30%, #FFF9EE 0%, ${activeGraha.colorHex} 68%, #241937 100%)`,
                     }}
                   />
                 </div>
-                <p className="mt-4 font-sanskrit text-xl font-medium text-[#B85A14]">
+                <p className="mt-4 font-sanskrit text-xl font-medium text-[#9E4B0F]">
                   {activeGraha.sanskrit}
                 </p>
                 <p className="mt-1 text-xs font-medium text-[#433A4B]">
@@ -142,42 +142,42 @@ export function NavagrahaPage() {
                 {/* Metadata Grid */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-[#C89535]/20 text-sm">
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9A6E1C]">
+                    <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#7B5613]">
                       {language === 'hi' ? 'अधिष्ठाता देवता' : 'Presiding Deity'}
                     </p>
-                    <p className="mt-1 font-medium text-[#231936]">{t(activeGraha.deity)}</p>
+                    <p className="mt-1 font-medium text-[#241937]">{t(activeGraha.deity)}</p>
                   </div>
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9A6E1C]">
+                    <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#7B5613]">
                       {language === 'hi' ? 'शुभ वार' : 'Sacred Weekday'}
                     </p>
-                    <p className="mt-1 font-medium text-[#231936]">{t(activeGraha.day)}</p>
+                    <p className="mt-1 font-medium text-[#241937]">{t(activeGraha.day)}</p>
                   </div>
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9A6E1C]">
+                    <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#7B5613]">
                       {language === 'hi' ? 'ग्रह रत्न' : 'Vedic Gemstone'}
                     </p>
-                    <p className="mt-1 font-medium text-[#231936]">{t(activeGraha.gemstone)}</p>
+                    <p className="mt-1 font-medium text-[#241937]">{t(activeGraha.gemstone)}</p>
                   </div>
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9A6E1C]">
+                    <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#7B5613]">
                       {language === 'hi' ? 'तत्व (महाभूत)' : 'Elemental Nature'}
                     </p>
-                    <p className="mt-1 font-medium text-[#231936]">{t(activeGraha.element)}</p>
+                    <p className="mt-1 font-medium text-[#241937]">{t(activeGraha.element)}</p>
                   </div>
                 </div>
 
                 {/* Beeja Mantra & Upaya */}
                 <div className="rounded-xl border border-[#C89535]/30 bg-[#F7EFE1] p-5 space-y-3">
-                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#9A6E1C]">
-                    <Sparkles className="w-3.5 h-3.5 text-[#B85A14]" aria-hidden="true" />
+                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#7B5613]">
+                    <Sparkles className="w-3.5 h-3.5 text-[#9E4B0F]" aria-hidden="true" />
                     <span>{language === 'hi' ? 'वैदिक बीज मंत्र' : 'Vedic Beeja Mantra'}</span>
                   </div>
-                  <p className="font-sanskrit text-base sm:text-lg font-medium text-[#231936] leading-relaxed">
+                  <p className="font-sanskrit text-base sm:text-lg font-medium text-[#241937] leading-relaxed">
                     {activeGraha.beejaMantra}
                   </p>
                   <p className="pt-2 border-t border-[#C89535]/20 text-xs sm:text-sm text-[#433A4B]">
-                    <strong className="text-[#9A6E1C] font-semibold">
+                    <strong className="text-[#7B5613] font-semibold">
                       {language === 'hi' ? 'शांति उपाय: ' : 'Traditional Remedy: '}
                     </strong>
                     {t(activeGraha.remedy)}

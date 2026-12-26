@@ -222,7 +222,7 @@ export function BookingPage() {
               {bookedRef ? (
                 <div className="py-6 text-center space-y-5">
                   <CheckCircle2 className="w-14 h-14 text-[#1B6B46] mx-auto" aria-hidden="true" />
-                  <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#9A6E1C] tabular-nums">
+                  <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#7B5613] tabular-nums">
                     {isHi ? `अनुरोध संदर्भ: ${bookedRef}` : `Draft Reference: ${bookedRef}`}
                   </p>
                   <h2
@@ -235,41 +235,41 @@ export function BookingPage() {
                       : 'Your Booking Details Are Ready to Send on WhatsApp'}
                   </h2>
 
-                  <div className="max-w-lg mx-auto rounded-xl border border-[#C89535]/35 bg-[#F7EFE1] p-5 text-left space-y-2 text-sm text-[#231936]">
+                  <div className="max-w-lg mx-auto rounded-xl border border-[#8F7448] bg-[#F7EFE1] p-5 text-left space-y-2 text-sm text-[#241937]">
                     <p className={isHi ? 'font-hindi' : ''}>
-                      <strong className="text-[#9A6E1C]">
+                      <strong className="text-[#7B5613]">
                         {isHi ? 'श्रेणी: ' : 'Category: '}
                       </strong>
                       {t(selectedEntry.category.title)}
                     </p>
                     <p className={isHi ? 'font-hindi' : ''}>
-                      <strong className="text-[#9A6E1C]">
+                      <strong className="text-[#7B5613]">
                         {isHi ? 'सेवा: ' : 'Reading: '}
                       </strong>
                       {t(selectedEntry.service.title)}
                     </p>
                     <p className={isHi ? 'font-hindi' : ''}>
-                      <strong className="text-[#9A6E1C]">
+                      <strong className="text-[#7B5613]">
                         {isHi ? 'माध्यम: ' : 'Mode: '}
                       </strong>
                       {t(selectedMode)}
                     </p>
                     <p className={isHi ? 'font-hindi' : ''}>
-                      <strong className="text-[#9A6E1C]">
+                      <strong className="text-[#7B5613]">
                         {isHi ? 'शहर / देश: ' : 'City / Country: '}
                       </strong>
                       {city}
                     </p>
                     {date && (
                       <p>
-                        <strong className="text-[#9A6E1C]">
+                        <strong className="text-[#7B5613]">
                           {isHi ? 'पसंदीदा तिथि: ' : 'Preferred Date: '}
                         </strong>
                         <span className="tabular-nums">{date}</span>
                       </p>
                     )}
                     <p>
-                      <strong className="text-[#9A6E1C]">
+                      <strong className="text-[#7B5613]">
                         {isHi ? 'संपर्क: ' : 'Contact: '}
                       </strong>
                       {fullName} ({phone})
@@ -277,7 +277,7 @@ export function BookingPage() {
                   </div>
 
                   <p
-                    className={`max-w-lg mx-auto text-xs sm:text-sm font-medium text-[#231936] leading-[1.65] ${
+                    className={`max-w-lg mx-auto text-xs sm:text-sm font-medium text-[#241937] leading-[1.65] ${
                       isHi ? 'font-hindi' : ''
                     }`}
                   >
@@ -314,7 +314,7 @@ export function BookingPage() {
                 <form onSubmit={handleSubmit} noValidate className="space-y-6">
                   <div>
                     <p
-                      className={`text-xs font-semibold uppercase tracking-[0.1em] text-[#B85A14] ${
+                      className={`text-xs font-semibold uppercase tracking-[0.1em] text-[#9E4B0F] ${
                         isHi ? 'font-hindi' : ''
                       }`}
                     >
@@ -332,7 +332,7 @@ export function BookingPage() {
                   {error && (
                     <div
                       role="alert"
-                      className="rounded-xl border border-[#B85A14]/45 bg-[#F5ECDA] px-4 py-3 text-sm font-medium text-[#231936]"
+                      className="rounded-xl border border-[#9E4B0F]/45 bg-[#F5ECDA] px-4 py-3 text-sm font-medium text-[#241937]"
                     >
                       {error}
                     </div>
@@ -342,7 +342,7 @@ export function BookingPage() {
                   <div className="space-y-2">
                     <label
                       htmlFor="booking-service"
-                      className={`block text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] ${
+                      className={`block text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613] ${
                         isHi ? 'font-hindi' : ''
                       }`}
                     >
@@ -354,7 +354,7 @@ export function BookingPage() {
                       id="booking-service"
                       value={topicId}
                       onChange={(e) => setTopicId(e.target.value)}
-                      className={`w-full min-h-[46px] rounded-xl border border-[#C89535]/40 bg-[#FCF7ED] px-4 text-base sm:text-sm font-medium text-[#231936] focus:border-[#241937] focus:outline-none ${
+                      className={`w-full min-h-[46px] rounded-xl border border-[#8F7448] bg-[#FCF7ED] px-4 text-base sm:text-sm font-medium text-[#241937] focus:border-[#241937] focus:outline-none ${
                         isHi ? 'font-hindi' : ''
                       }`}
                     >
@@ -388,7 +388,7 @@ export function BookingPage() {
                         );
                       })()}
                       <span>
-                        <strong className="font-medium text-[#9A6E1C]">
+                        <strong className="font-medium text-[#7B5613]">
                           {isHi ? 'चुनी गई श्रेणी: ' : 'Selected category: '}
                         </strong>
                         {t(selectedEntry.category.title)} · {t(selectedEntry.service.chartFocus)}
@@ -399,7 +399,7 @@ export function BookingPage() {
                   {/* Consultation Mode Pills */}
                   <div>
                     <p
-                      className={`text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-2 ${
+                      className={`text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-2 ${
                         isHi ? 'font-hindi' : ''
                       }`}
                     >
@@ -417,7 +417,7 @@ export function BookingPage() {
                             className={`min-h-[44px] px-4 py-2.5 rounded-xl border text-left text-xs sm:text-sm font-medium transition-colors cursor-pointer ${
                               active
                                 ? 'bg-[#241937] text-[#FCF7ED] border-[#241937]'
-                                : 'bg-[#FFFDF9] text-[#231936] border-[#C89535]/35 hover:bg-[#F5EAD5]'
+                                : 'bg-[#FFFDF9] text-[#241937] border-[#8F7448] hover:bg-[#F5EAD5]'
                             } ${isHi ? 'font-hindi' : ''}`}
                           >
                             {t(m)}
@@ -432,7 +432,7 @@ export function BookingPage() {
                     <div>
                       <label
                         htmlFor="booking-city"
-                        className={`inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-2 ${
+                        className={`inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-2 ${
                           isHi ? 'font-hindi' : ''
                         }`}
                       >
@@ -452,14 +452,14 @@ export function BookingPage() {
                             ? 'जैसे: हरिद्वार, भारत या लंदन, UK'
                             : 'e.g., Haridwar, India or London, UK'
                         }
-                        className="w-full min-h-[44px] rounded-xl border border-[#C89535]/40 bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
+                        className="w-full min-h-[44px] rounded-xl border border-[#8F7448] bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
                       />
                     </div>
 
                     <div>
                       <label
                         htmlFor="booking-date"
-                        className={`block text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-2 ${
+                        className={`block text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-2 ${
                           isHi ? 'font-hindi' : ''
                         }`}
                       >
@@ -470,7 +470,7 @@ export function BookingPage() {
                         type="date"
                         value={date}
                         onChange={(e) => setDate(e.target.value)}
-                        className="w-full min-h-[44px] rounded-xl border border-[#C89535]/40 bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#231936] focus:border-[#241937] focus:outline-none"
+                        className="w-full min-h-[44px] rounded-xl border border-[#8F7448] bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#241937] focus:border-[#241937] focus:outline-none"
                       />
                     </div>
                   </div>
@@ -480,7 +480,7 @@ export function BookingPage() {
                     <div>
                       <label
                         htmlFor="booking-name"
-                        className={`block text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-2 ${
+                        className={`block text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-2 ${
                           isHi ? 'font-hindi' : ''
                         }`}
                       >
@@ -493,14 +493,14 @@ export function BookingPage() {
                         value={fullName}
                         onChange={(e) => setFullName(e.target.value)}
                         placeholder={isHi ? 'जैसे: प्रिया शर्मा' : 'e.g., Priya Sharma'}
-                        className="w-full min-h-[44px] rounded-xl border border-[#C89535]/40 bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
+                        className="w-full min-h-[44px] rounded-xl border border-[#8F7448] bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
                       />
                     </div>
 
                     <div>
                       <label
                         htmlFor="booking-phone"
-                        className={`block text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-2 ${
+                        className={`block text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-2 ${
                           isHi ? 'font-hindi' : ''
                         }`}
                       >
@@ -513,7 +513,7 @@ export function BookingPage() {
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         placeholder="+91 98..."
-                        className="w-full min-h-[44px] rounded-xl border border-[#C89535]/40 bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
+                        className="w-full min-h-[44px] rounded-xl border border-[#8F7448] bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
                       />
                     </div>
                   </div>
@@ -521,7 +521,7 @@ export function BookingPage() {
                   <div>
                     <label
                       htmlFor="booking-birth"
-                      className={`block text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-2 ${
+                      className={`block text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-2 ${
                         isHi ? 'font-hindi' : ''
                       }`}
                     >
@@ -539,14 +539,14 @@ export function BookingPage() {
                           ? 'उदा. 18 जून 1996, सुबह 07:10, हरिद्वार'
                           : 'e.g., 18 June 1996, 07:10 AM, Haridwar'
                       }
-                      className="w-full min-h-[44px] rounded-xl border border-[#C89535]/40 bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
+                      className="w-full min-h-[44px] rounded-xl border border-[#8F7448] bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
                     />
                   </div>
 
                   <div>
                     <label
                       htmlFor="booking-notes"
-                      className={`block text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-2 ${
+                      className={`block text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-2 ${
                         isHi ? 'font-hindi' : ''
                       }`}
                     >
@@ -562,7 +562,7 @@ export function BookingPage() {
                           ? 'प्रेम, विवाह, वैवाहिक शांति, परिवार या करियर से जुड़े अपने प्रश्न लिखें...'
                           : 'Share your question about love, marriage, family harmony, career, or personal growth...'
                       }
-                      className="w-full rounded-xl border border-[#C89535]/40 bg-[#FCF7ED] p-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
+                      className="w-full rounded-xl border border-[#8F7448] bg-[#FCF7ED] p-4 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
                     />
                   </div>
 
@@ -619,14 +619,14 @@ export function BookingPage() {
 
                 <div>
                   <p
-                    className={`text-xs font-semibold uppercase tracking-[0.08em] text-[#B85A14] ${
+                    className={`text-xs font-semibold uppercase tracking-[0.08em] text-[#9E4B0F] ${
                       isHi ? 'font-hindi' : ''
                     }`}
                   >
                     {isHi ? 'तत्काल WhatsApp सहायता' : 'Direct Consultation Desk'}
                   </p>
                   <h3
-                    className={`mt-1 text-xl font-semibold text-[#231936] ${
+                    className={`mt-1 text-xl font-semibold text-[#241937] ${
                       isHi ? 'font-hindi' : 'font-editorial'
                     }`}
                   >
@@ -643,13 +643,13 @@ export function BookingPage() {
                   </p>
                 </div>
 
-                <div className="pt-2 space-y-2.5 text-xs sm:text-sm text-[#231936]">
+                <div className="pt-2 space-y-2.5 text-xs sm:text-sm text-[#241937]">
                   <div className="flex items-center gap-2.5">
-                    <PhoneCall className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                    <PhoneCall className="w-4 h-4 text-[#7B5613] shrink-0" aria-hidden="true" />
                     <span className="font-semibold tabular-nums">{WHATSAPP_DISPLAY_PHONE}</span>
                   </div>
                   <div className="flex items-center gap-2.5">
-                    <Clock className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                    <Clock className="w-4 h-4 text-[#7B5613] shrink-0" aria-hidden="true" />
                     <span className={isHi ? 'font-hindi' : ''}>
                       {isHi
                         ? 'समय WhatsApp पर आपसी सुविधा से तय किया जाता है'
@@ -670,7 +670,7 @@ export function BookingPage() {
               </div>
 
               <div className="editorial-card rounded-2xl p-6 space-y-3">
-                <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#9A6E1C]">
+                <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#7B5613]">
                   <Sparkles className="w-4 h-4 shrink-0" aria-hidden="true" />
                   <span>{isHi ? 'सभी सेवाएँ देखें' : 'Explore Offerings'}</span>
                 </div>

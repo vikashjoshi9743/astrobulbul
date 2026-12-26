@@ -71,7 +71,7 @@ export function NakshatraPage() {
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div className="relative w-full md:max-w-sm">
               <Search
-                className="w-4 h-4 text-[#9A6E1C] absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none"
+                className="w-4 h-4 text-[#7B5613] absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none"
                 aria-hidden="true"
               />
               <input
@@ -82,7 +82,7 @@ export function NakshatraPage() {
                   language === 'hi' ? 'नक्षत्र या देवता खोजें...' : 'Search Nakshatra or deity...'
                 }
                 aria-label={language === 'hi' ? 'नक्षत्र खोजें' : 'Search Nakshatra'}
-                className="w-full min-h-[44px] rounded-full border border-[#C89535]/45 bg-[#FFFDF9] pl-11 pr-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
+                className="w-full min-h-[44px] rounded-full border border-[#8F7448] bg-[#FFFDF9] pl-11 pr-4 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
               />
             </div>
 
@@ -96,7 +96,7 @@ export function NakshatraPage() {
                   className={`min-h-[38px] px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
                     rulerFilter === r
                       ? 'bg-[#241937] text-[#FCF7ED] border border-[#241937]'
-                      : 'bg-[#FFFDF9] text-[#231936] border border-[#C89535]/35 hover:bg-[#F5EAD5]'
+                      : 'bg-[#FFFDF9] text-[#241937] border border-[#8F7448] hover:bg-[#F5EAD5]'
                   }`}
                 >
                   {r === 'all' ? (language === 'hi' ? 'सभी' : 'All') : r}
@@ -121,17 +121,17 @@ export function NakshatraPage() {
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 text-xs">
-                      <span className="font-sanskrit font-semibold text-[#B85A14] tabular-nums">
+                      <span className="font-sanskrit font-semibold text-[#9E4B0F] tabular-nums">
                         #{String(nak.number).padStart(2, '0')} · {nak.sanskrit}
                       </span>
-                      <span className="inline-flex items-center gap-1 font-medium text-[#9A6E1C]">
+                      <span className="inline-flex items-center gap-1 font-medium text-[#7B5613]">
                         <Star className="w-3.5 h-3.5 fill-[#C89535] text-[#C89535]" aria-hidden="true" />
                         {t(nak.ruler)}
                       </span>
                     </div>
 
                     <h2
-                      className={`mt-2.5 text-lg sm:text-xl font-semibold text-[#231936] ${
+                      className={`mt-2.5 text-lg sm:text-xl font-semibold text-[#241937] ${
                         language === 'hi' ? 'font-hindi' : 'font-editorial'
                       }`}
                     >
@@ -152,9 +152,9 @@ export function NakshatraPage() {
                   <div className="mt-4 pt-3.5 border-t border-[#C89535]/20 flex flex-wrap items-center justify-between gap-2 text-xs">
                     <span className="text-[#6E6178]">
                       {language === 'hi' ? 'देवता: ' : 'Deity: '}
-                      <span className="font-medium text-[#231936]">{t(nak.deity)}</span>
+                      <span className="font-medium text-[#241937]">{t(nak.deity)}</span>
                     </span>
-                    <span className="font-medium text-[#9A6E1C]">{t(nak.symbol)}</span>
+                    <span className="font-medium text-[#7B5613]">{t(nak.symbol)}</span>
                   </div>
                 </article>
               ))}

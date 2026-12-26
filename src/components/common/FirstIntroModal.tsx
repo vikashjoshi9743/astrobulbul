@@ -148,7 +148,7 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
           exit={prefersReduced ? undefined : { opacity: 0 }}
           transition={{ duration: 0.22 }}
           onClick={handleClose}
-          className="fixed inset-0 z-[70] flex items-center justify-center bg-[#231936]/45 backdrop-blur-[3px] p-3 sm:p-5"
+          className="fixed inset-0 z-[70] flex items-center justify-center bg-[#241937]/45 backdrop-blur-[3px] p-3 sm:p-5"
         >
           <m.div
             ref={dialogRef}
@@ -168,7 +168,7 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
               type="button"
               onClick={handleClose}
               aria-label={isHi ? 'बंद करें' : 'Close popup'}
-              className="absolute top-3 right-3 z-20 w-8 h-8 rounded-full border border-[#C89535]/40 bg-[#FFFDF9]/95 text-[#231936] hover:border-[#241937] hover:bg-[#F5ECDA] inline-flex items-center justify-center cursor-pointer transition-colors shadow-sm"
+              className="absolute top-3 right-3 z-20 w-8 h-8 rounded-full border border-[#8F7448] bg-[#FFFDF9]/95 text-[#241937] hover:border-[#241937] hover:bg-[#F5ECDA] inline-flex items-center justify-center cursor-pointer transition-colors shadow-sm"
             >
               <X className="w-4 h-4" aria-hidden="true" />
             </button>
@@ -255,7 +255,7 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
                     />
                     <div className="space-y-1">
                       <h3
-                        className={`text-lg font-semibold text-[#231936] ${
+                        className={`text-lg font-semibold text-[#241937] ${
                           isHi ? 'font-hindi' : 'font-editorial'
                         }`}
                       >
@@ -298,7 +298,7 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
                     {error && (
                       <div
                         role="alert"
-                        className="rounded-lg border border-[#B85A14]/45 bg-[#F5ECDA] px-3 py-2 text-xs font-medium text-[#231936]"
+                        className="rounded-lg border border-[#9E4B0F]/45 bg-[#F5ECDA] px-3 py-2 text-xs font-medium text-[#241937]"
                       >
                         {error}
                       </div>
@@ -308,7 +308,7 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
                       <div>
                         <label
                           htmlFor="intro-name"
-                          className={`block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-1 ${
+                          className={`block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-1 ${
                             isHi ? 'font-hindi normal-case tracking-normal text-xs' : ''
                           }`}
                         >
@@ -321,14 +321,14 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
                           value={name}
                           onChange={(e) => setName(e.target.value)}
                           placeholder={isHi ? 'जैसे: प्रिया' : 'e.g., Priya'}
-                          className="w-full h-10 rounded-lg border border-[#C89535]/40 bg-[#FFFDF9] px-3 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none transition-colors"
+                          className="w-full h-10 rounded-lg border border-[#8F7448] bg-[#FFFDF9] px-3 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none transition-colors"
                         />
                       </div>
 
                       <div>
                         <label
                           htmlFor="intro-phone"
-                          className={`block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-1 ${
+                          className={`block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-1 ${
                             isHi ? 'font-hindi normal-case tracking-normal text-xs' : ''
                           }`}
                         >
@@ -341,7 +341,7 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
                           value={phone}
                           onChange={(e) => setPhone(e.target.value)}
                           placeholder="+91 / +44 / +1 ..."
-                          className="w-full h-10 rounded-lg border border-[#C89535]/40 bg-[#FFFDF9] px-3 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none transition-colors"
+                          className="w-full h-10 rounded-lg border border-[#8F7448] bg-[#FFFDF9] px-3 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none transition-colors"
                         />
                       </div>
                     </div>
@@ -349,7 +349,7 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
                     <div>
                       <label
                         htmlFor="intro-topic"
-                        className={`block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-1 ${
+                        className={`block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-1 ${
                           isHi ? 'font-hindi normal-case tracking-normal text-xs' : ''
                         }`}
                       >
@@ -359,7 +359,7 @@ export function FirstIntroModal({ initialOpen = false }: FirstIntroModalProps) {
                         id="intro-topic"
                         value={categoryId}
                         onChange={(e) => setCategoryId(e.target.value)}
-                        className={`w-full h-10 rounded-lg border border-[#C89535]/40 bg-[#FFFDF9] px-3 text-base sm:text-sm text-[#231936] focus:border-[#241937] focus:outline-none transition-colors ${
+                        className={`w-full h-10 rounded-lg border border-[#8F7448] bg-[#FFFDF9] px-3 text-base sm:text-sm text-[#241937] focus:border-[#241937] focus:outline-none transition-colors ${
                           isHi ? 'font-hindi' : ''
                         }`}
                       >

@@ -204,11 +204,11 @@ export function LoveMatchPage() {
         className="py-8 sm:py-10 bg-[#F7EFE1] border-b border-[#C89535]/25"
       >
         <Container>
-          <div className="editorial-card rounded-2xl p-6 sm:p-8 lg:p-10 bg-[#FFFDF9] border-[#C89535]/40">
+          <div className="editorial-card rounded-2xl p-6 sm:p-8 lg:p-10 bg-[#FFFDF9] border-[#8F7448]">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
               <div className="lg:col-span-5 space-y-3">
-                <p className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-[#9A6E1C]">
-                  <Sparkles className="w-3.5 h-3.5 text-[#B85A14]" aria-hidden="true" />
+                <p className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-[#7B5613]">
+                  <Sparkles className="w-3.5 h-3.5 text-[#9E4B0F]" aria-hidden="true" />
                   <span>
                     {language === 'hi'
                       ? 'जन्म समय आवश्यक नहीं · अंकज्योतिष'
@@ -242,21 +242,21 @@ export function LoveMatchPage() {
 
               <div className="lg:col-span-7">
                 {pairResult && harmony ? (
-                  <div className="rounded-2xl border border-[#C89535]/35 bg-[#F7EFE1] p-6 space-y-5">
+                  <div className="rounded-2xl border border-[#8F7448] bg-[#F7EFE1] p-6 space-y-5">
                     <div className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-[#C89535]/20">
                       <div className="flex items-center gap-3">
-                        <Heart className="w-6 h-6 text-[#B85A14] fill-[#B85A14]/20 shrink-0" aria-hidden="true" />
+                        <Heart className="w-6 h-6 text-[#9E4B0F] fill-[#9E4B0F]/20 shrink-0" aria-hidden="true" />
                         <div>
-                          <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9A6E1C]">
+                          <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#7B5613]">
                             {language === 'hi' ? 'मूलांक सामंजस्य परिणाम' : 'Moolank Pairing Result'}
                           </p>
-                          <h3 className="font-editorial text-2xl font-semibold text-[#231936] tabular-nums">
+                          <h3 className="font-editorial text-2xl font-semibold text-[#241937] tabular-nums">
                             {pairResult.a} &amp; {pairResult.b}
                           </h3>
                         </div>
                       </div>
                       <div className="text-right">
-                        <p className="font-editorial text-3xl font-semibold text-[#231936] tabular-nums leading-none">
+                        <p className="font-editorial text-3xl font-semibold text-[#241937] tabular-nums leading-none">
                           {harmony.score}%
                         </p>
                         <p className="mt-1 text-xs font-medium text-[#1B6B46]">
@@ -280,10 +280,10 @@ export function LoveMatchPage() {
                             key={item.label}
                             className="rounded-xl border border-[#C89535]/25 bg-[#FFFDF9] p-4 space-y-1.5"
                           >
-                            <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#9A6E1C]">
+                            <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#7B5613]">
                               {item.label} · {item.num}
                             </p>
-                            <p className="text-sm font-semibold text-[#231936]">
+                            <p className="text-sm font-semibold text-[#241937]">
                               {t(trait.planet)}
                             </p>
                             <p className="text-xs text-[#433A4B]">{t(trait.vibe)}</p>
@@ -310,7 +310,7 @@ export function LoveMatchPage() {
                       <button
                         type="button"
                         onClick={() => setPairResult(null)}
-                        className="inline-flex items-center gap-1.5 min-h-[44px] px-3.5 text-xs font-semibold text-[#433A4B] hover:text-[#231936] cursor-pointer"
+                        className="inline-flex items-center gap-1.5 min-h-[44px] px-3.5 text-xs font-semibold text-[#433A4B] hover:text-[#241937] cursor-pointer"
                       >
                         <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
                         <span>{language === 'hi' ? 'बदलकर देखें' : 'Check Another Date'}</span>
@@ -326,7 +326,7 @@ export function LoveMatchPage() {
                     {numError && (
                       <p
                         role="alert"
-                        className="rounded-lg border border-[#B85A14]/40 bg-[#FFFDF9] px-3.5 py-2 text-xs font-medium text-[#231936]"
+                        className="rounded-lg border border-[#9E4B0F]/40 bg-[#FFFDF9] px-3.5 py-2 text-xs font-medium text-[#241937]"
                       >
                         {numError}
                       </p>
@@ -336,7 +336,7 @@ export function LoveMatchPage() {
                       <div>
                         <label
                           htmlFor="moolank-dob-a"
-                          className="block text-[11px] font-semibold uppercase tracking-[0.08em] text-[#9A6E1C] mb-1.5"
+                          className="block text-[11px] font-semibold uppercase tracking-[0.08em] text-[#7B5613] mb-1.5"
                         >
                           {language === 'hi' ? 'आपकी जन्म तिथि' : 'Your Date of Birth'}
                         </label>
@@ -345,13 +345,13 @@ export function LoveMatchPage() {
                           type="date"
                           value={dobA}
                           onChange={(e) => setDobA(e.target.value)}
-                          className="w-full min-h-[46px] rounded-xl border border-[#C89535]/40 bg-[#FFFDF9] px-4 text-base sm:text-sm text-[#231936] focus:border-[#241937] focus:outline-none"
+                          className="w-full min-h-[46px] rounded-xl border border-[#8F7448] bg-[#FFFDF9] px-4 text-base sm:text-sm text-[#241937] focus:border-[#241937] focus:outline-none"
                         />
                       </div>
                       <div>
                         <label
                           htmlFor="moolank-dob-b"
-                          className="block text-[11px] font-semibold uppercase tracking-[0.08em] text-[#9A6E1C] mb-1.5"
+                          className="block text-[11px] font-semibold uppercase tracking-[0.08em] text-[#7B5613] mb-1.5"
                         >
                           {language === 'hi' ? 'साथी की जन्म तिथि' : 'Partner’s Date of Birth'}
                         </label>
@@ -360,7 +360,7 @@ export function LoveMatchPage() {
                           type="date"
                           value={dobB}
                           onChange={(e) => setDobB(e.target.value)}
-                          className="w-full min-h-[46px] rounded-xl border border-[#C89535]/40 bg-[#FFFDF9] px-4 text-base sm:text-sm text-[#231936] focus:border-[#241937] focus:outline-none"
+                          className="w-full min-h-[46px] rounded-xl border border-[#8F7448] bg-[#FFFDF9] px-4 text-base sm:text-sm text-[#241937] focus:border-[#241937] focus:outline-none"
                         />
                       </div>
                     </div>
@@ -430,17 +430,17 @@ export function LoveMatchPage() {
                       className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.04]"
                     />
                   </div>
-                  <p className="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#B85A14]">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#9E4B0F]">
                     {t(item.tag)}
                   </p>
                   <h3
-                    className={`text-xl font-semibold text-[#231936] leading-snug ${
+                    className={`text-xl font-semibold text-[#241937] leading-snug ${
                       language === 'hi' ? 'font-hindi' : 'font-editorial'
                     }`}
                   >
                     {t(item.title)}
                   </h3>
-                  <p className="text-sm italic text-[#9A6E1C] leading-[1.6]">
+                  <p className="text-sm italic text-[#7B5613] leading-[1.6]">
                     {t(item.question)}
                   </p>
                   <p className="text-sm text-[#433A4B] leading-[1.68]">{t(item.insight)}</p>

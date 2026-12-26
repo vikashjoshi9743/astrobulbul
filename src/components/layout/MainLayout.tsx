@@ -36,7 +36,7 @@ export function MainLayout({ children }: MainLayoutProps) {
   }, []);
 
   return (
-    <div className="relative min-h-screen flex flex-col bg-[#FCF7ED] text-[#231936] overflow-x-hidden">
+    <div className="relative min-h-screen flex flex-col bg-[#FCF7ED] text-[#241937] overflow-x-hidden">
       <Navbar />
       <main className="relative z-10 flex-1 pt-16 sm:pt-[72px]">{children}</main>
       <Footer />

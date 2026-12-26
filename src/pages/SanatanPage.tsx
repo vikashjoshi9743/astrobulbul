@@ -124,13 +124,13 @@ export function SanatanPage() {
                         className="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
                       />
                     ) : (
-                      <div className="flex h-full w-full items-center justify-center p-4 text-center text-xs font-medium text-[#231936]">
+                      <div className="flex h-full w-full items-center justify-center p-4 text-center text-xs font-medium text-[#241937]">
                         {t(item.name)}
                       </div>
                     )}
                     <div
                       aria-hidden="true"
-                      className="absolute inset-0 bg-gradient-to-t from-[#231936]/80 via-transparent to-transparent"
+                      className="absolute inset-0 bg-gradient-to-t from-[#241937]/80 via-transparent to-transparent"
                     />
                     <div className="absolute bottom-2.5 left-3 right-3">
                       <p className="text-xs sm:text-sm font-medium text-[#FCF7ED] truncate">
@@ -147,7 +147,7 @@ export function SanatanPage() {
           <div className="mt-8 editorial-card rounded-2xl p-6 sm:p-8">
             <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
               <div className="md:col-span-5">
-                <div className="aspect-[16/10] w-full rounded-2xl overflow-hidden border border-[#C89535]/45 bg-[#F5ECDA] p-1.5">
+                <div className="aspect-[16/10] w-full rounded-2xl overflow-hidden border border-[#8F7448] bg-[#F5ECDA] p-1.5">
                   <div className="w-full h-full rounded-xl overflow-hidden">
                     <img
                       src={selectedSpecialty.imagePath}
@@ -164,7 +164,7 @@ export function SanatanPage() {
               </div>
               <div className="md:col-span-7 space-y-4">
                 <div>
-                  <p className="font-sanskrit text-sm font-medium text-[#B85A14]">
+                  <p className="font-sanskrit text-sm font-medium text-[#9E4B0F]">
                     {selectedSpecialty.sanskritTitle}
                   </p>
                   <h2
@@ -186,9 +186,9 @@ export function SanatanPage() {
 
                 <ul className="space-y-2 rounded-xl border border-[#C89535]/30 bg-[#F7EFE1] p-4">
                   {selectedSpecialty.highlights.map((pt, idx) => (
-                    <li key={idx} className="flex items-start gap-2.5 text-sm text-[#231936]">
+                    <li key={idx} className="flex items-start gap-2.5 text-sm text-[#241937]">
                       <Sparkles
-                        className="w-4 h-4 text-[#B85A14] mt-0.5 shrink-0"
+                        className="w-4 h-4 text-[#9E4B0F] mt-0.5 shrink-0"
                         aria-hidden="true"
                       />
                       <span>{t(pt)}</span>
@@ -198,11 +198,11 @@ export function SanatanPage() {
 
                 <div className="flex flex-wrap items-center justify-between gap-4 pt-2">
                   <div className="flex flex-wrap items-center gap-5 text-xs sm:text-sm text-[#433A4B]">
-                    <span className="inline-flex items-center gap-1.5 font-medium text-[#231936]">
+                    <span className="inline-flex items-center gap-1.5 font-medium text-[#241937]">
                       <Star className="w-4 h-4 text-[#C89535]" aria-hidden="true" />
                       <span>{t(selectedSpecialty.focusArea)}</span>
                     </span>
-                    <span className="inline-flex items-center gap-1.5 font-medium text-[#9A6E1C]">
+                    <span className="inline-flex items-center gap-1.5 font-medium text-[#7B5613]">
                       <Clock className="w-4 h-4" aria-hidden="true" />
                       <span>{t(selectedSpecialty.sessionMeta)}</span>
                     </span>
@@ -239,11 +239,11 @@ export function SanatanPage() {
                 className="editorial-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-4"
               >
                 <div>
-                  <p className="font-sanskrit text-xs font-semibold text-[#B85A14]">
+                  <p className="font-sanskrit text-xs font-semibold text-[#9E4B0F]">
                     {pooja.sanskritHeader}
                   </p>
                   <h3
-                    className={`mt-1.5 text-xl font-semibold text-[#231936] ${
+                    className={`mt-1.5 text-xl font-semibold text-[#241937] ${
                       language === 'hi' ? 'font-hindi' : 'font-editorial'
                     }`}
                   >
@@ -254,7 +254,7 @@ export function SanatanPage() {
                     {pooja.verses.map((line, i) => (
                       <p
                         key={i}
-                        className="font-sanskrit text-base sm:text-[17px] font-medium text-[#231936] leading-relaxed"
+                        className="font-sanskrit text-base sm:text-[17px] font-medium text-[#241937] leading-relaxed"
                       >
                         {line}
                       </p>
@@ -270,7 +270,7 @@ export function SanatanPage() {
                   </p>
                 </div>
 
-                <p className="pt-3 border-t border-[#C89535]/20 text-xs font-semibold text-[#9A6E1C]">
+                <p className="pt-3 border-t border-[#C89535]/20 text-xs font-semibold text-[#7B5613]">
                   {t(pooja.benefit)}
                 </p>
               </article>

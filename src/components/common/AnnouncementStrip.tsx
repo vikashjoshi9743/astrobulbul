@@ -34,14 +34,14 @@ export function AnnouncementStrip() {
         data-festival-offer={activeOffer.id}
         data-festival-placement="strip"
         aria-label={t(activeOffer.badge)}
-        className="relative z-30 w-full bg-[#241937] text-[#FCF7ED] border-b border-[#C89535]/50 min-h-[42px] px-3 py-1.5 flex flex-wrap items-center justify-center gap-x-3.5 gap-y-1.5 text-xs"
+        className="relative z-30 w-full bg-[#241937] text-[#FCF7ED] border-b border-[#C89535]/50 min-h-[44px] px-4 py-2 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs"
       >
         <div className="inline-flex items-center gap-2 text-center">
           <span
             aria-hidden="true"
             className="festival-offer-dot h-2 w-2 rounded-full bg-[#E6C272] shrink-0"
           />
-          <Sparkles className="w-3.5 h-3.5 text-[#E6C272] shrink-0" aria-hidden="true" />
+          <Sparkles className="w-4 h-4 text-[#E6C272] shrink-0" aria-hidden="true" />
           <span className={`font-medium text-[#FCF7ED] ${isHi ? 'font-hindi' : ''}`}>
             {t(activeOffer.stripText)}
           </span>
@@ -51,13 +51,13 @@ export function AnnouncementStrip() {
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className={`inline-flex items-center gap-1 min-h-[28px] px-3.5 py-0.5 rounded-full bg-[#E6C272] text-[#241937] hover:bg-[#F3D895] text-[11px] font-semibold transition-colors whitespace-nowrap ${
+          className={`inline-flex items-center gap-1 min-h-[44px] px-4 py-2 rounded-full bg-[#E6C272] text-[#241937] hover:bg-[#F3D895] text-xs font-semibold transition-colors whitespace-nowrap ${
             isHi ? 'font-hindi' : ''
           }`}
         >
-          <MessageCircle className="w-3 h-3 shrink-0" aria-hidden="true" />
+          <MessageCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
           <span>{t(activeOffer.stripCtaText)}</span>
-          <ArrowRight className="w-3 h-3 shrink-0" aria-hidden="true" />
+          <ArrowRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
         </a>
       </div>
     );
@@ -71,7 +71,7 @@ export function AnnouncementStrip() {
           ? 'आज की फ़्री परिचय विंडो'
           : 'Today’s free first intro window'
       }
-      className="relative z-30 w-full bg-[#241937] text-[#FCF7ED] border-b border-[#C89535]/40 min-h-[42px] px-3 py-1.5 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-xs"
+      className="relative z-30 w-full bg-[#241937] text-[#FCF7ED] border-b border-[#8F7448] min-h-[44px] px-4 py-2 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs"
     >
       <div className="inline-flex items-center gap-2">
         <span className="h-2 w-2 rounded-full bg-[#E6C272] shrink-0" aria-hidden="true" />
@@ -82,8 +82,8 @@ export function AnnouncementStrip() {
         </span>
       </div>
 
-      <span className="inline-flex items-center gap-1.5 rounded-full bg-[#352650] border border-[#E6C272]/40 px-2.5 py-0.5 text-[11px] font-semibold text-[#E6C272] tabular-nums whitespace-nowrap">
-        <Clock className="w-3 h-3 shrink-0" aria-hidden="true" />
+      <span className="inline-flex items-center gap-2 rounded-full bg-[#352650] border border-[#E6C272]/40 px-3 py-1 text-xs font-semibold text-[#E6C272] tabular-nums whitespace-nowrap">
+        <Clock className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
         <span>
           {isHi
             ? `समय शेष ${countdown.hours}:${countdown.minutes}:${countdown.seconds} IST`
@@ -94,15 +94,15 @@ export function AnnouncementStrip() {
       <button
         type="button"
         onClick={triggerFirstIntroModal}
-        className={`inline-flex items-center gap-1 min-h-[28px] px-3.5 py-0.5 rounded-full bg-[#E6C272] text-[#241937] hover:bg-[#F3D895] text-[11px] font-semibold transition-colors cursor-pointer whitespace-nowrap ${
+        className={`inline-flex items-center gap-1 min-h-[44px] px-4 py-2 rounded-full bg-[#E6C272] text-[#241937] hover:bg-[#F3D895] text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap ${
           isHi ? 'font-hindi' : ''
         }`}
       >
         <span>{isHi ? 'अभी बुक करें' : 'Claim Free Intro'}</span>
-        <ArrowRight className="w-3 h-3 shrink-0" aria-hidden="true" />
+        <ArrowRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
       </button>
 
-      <span className="hidden lg:inline text-[11px] text-[#FCF7ED]/75 tracking-[0.02em] whitespace-nowrap">
+      <span className="hidden lg:inline text-xs text-[#FCF7ED]/80 tracking-[0.02em] whitespace-nowrap">
         · 100% Private Woman-to-Woman Guidance · Love, Marriage &amp; Relationship Clarity · Worldwide Online
       </span>
     </div>

@@ -57,18 +57,18 @@ export function CosmicPillarsSection() {
 
                 <div className="p-6 pb-4">
                   <div className="flex items-center justify-between gap-4 text-xs">
-                    <span className="font-editorial font-semibold tracking-[0.12em] text-[#9A6E1C] tabular-nums">
+                    <span className="font-editorial font-semibold tracking-[0.12em] text-[#7B5613] tabular-nums">
                       {pillar.index}
                     </span>
                     {language === 'hi' && (
-                      <span className="font-sanskrit text-sm text-[#B85A14] font-medium">
+                      <span className="font-sanskrit text-sm text-[#9E4B0F] font-medium">
                         {pillar.sanskritName}
                       </span>
                     )}
                   </div>
 
                   <h3
-                    className={`mt-3 text-xl font-semibold text-[#231936] group-hover:text-[#9A6E1C] transition-colors ${
+                    className={`mt-3 text-xl font-semibold text-[#241937] group-hover:text-[#7B5613] transition-colors ${
                       language === 'hi' ? 'font-hindi leading-[1.4]' : 'font-editorial'
                     }`}
                   >
@@ -92,7 +92,7 @@ export function CosmicPillarsSection() {
 
                 <Link
                   to={pillar.path}
-                  className="inline-flex items-center gap-1.5 min-h-[40px] text-xs font-semibold text-[#241937] hover:text-[#9A6E1C] whitespace-nowrap shrink-0 transition-colors"
+                  className="inline-flex items-center gap-1.5 min-h-[40px] text-xs font-semibold text-[#241937] hover:text-[#7B5613] whitespace-nowrap shrink-0 transition-colors"
                 >
                   <span>{t(SITE_COPY.foundations.exploreAction)}</span>
                   <ArrowRight

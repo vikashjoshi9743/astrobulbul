@@ -29,7 +29,7 @@ export function DivineLotusLogoSvg({ className = 'w-9 h-9' }: { className?: stri
         <linearGradient id={ringId} x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
           <stop offset="0%" stopColor="#E6C272" />
           <stop offset="50%" stopColor="#C89535" />
-          <stop offset="100%" stopColor="#9A6E1C" />
+          <stop offset="100%" stopColor="#7B5613" />
         </linearGradient>
         <linearGradient id={petalId} x1="32" y1="26" x2="32" y2="50" gradientUnits="userSpaceOnUse">
           <stop offset="0%" stopColor="#F3DC9F" />
@@ -101,10 +101,11 @@ export function DivineLotusLogoSvg({ className = 'w-9 h-9' }: { className?: stri
 }
 
 export function BrandMark({ compact = false, iconOnly = false }: BrandMarkProps) {
-  const logoImg = (cls: string) => (
+  const logoImg = (cls: string, decorative: boolean) => (
     <img
       src="/images/astro-aaradhya-logo.webp"
-      alt="Astro Aaradhya Logo"
+      alt={decorative ? '' : 'Astro Aaradhya'}
+      role={decorative ? 'presentation' : undefined}
       width={256}
       height={256}
       decoding="async"
@@ -113,26 +114,27 @@ export function BrandMark({ compact = false, iconOnly = false }: BrandMarkProps)
   );
 
   if (iconOnly) {
-    return logoImg('w-10 h-10 shrink-0');
+    return logoImg('w-10 h-10 shrink-0', false);
   }
 
   return (
-    <span className="inline-flex items-center gap-2 max-[339px]:gap-1.5 sm:gap-3 whitespace-nowrap max-[339px]:whitespace-normal max-[339px]:min-w-0 shrink-0 max-[339px]:shrink">
+    <span className="inline-flex items-center gap-2 sm:gap-3 whitespace-nowrap max-[359px]:whitespace-normal max-[359px]:min-w-0 shrink-0 max-[359px]:shrink">
       {logoImg(
         compact
-          ? 'w-8 h-8 max-[339px]:w-7 max-[339px]:h-7 sm:w-9 sm:h-9 shrink-0'
-          : 'w-12 h-12 sm:w-14 sm:h-14 shrink-0'
+          ? 'w-8 h-8 sm:w-9 sm:h-9 shrink-0'
+          : 'w-12 h-12 sm:w-14 sm:h-14 shrink-0',
+        true
       )}
       {compact ? (
-        <span className="font-editorial text-[11px] max-[339px]:text-[10px] max-[339px]:leading-[1.15] sm:text-[13px] font-bold tracking-[0.04em] max-[339px]:tracking-[0.01em] sm:tracking-[0.09em] text-[#231936] whitespace-nowrap max-[339px]:whitespace-normal">
+        <span className="font-editorial text-xs sm:text-sm font-bold tracking-[0.04em] sm:tracking-[0.08em] text-[#241937] whitespace-nowrap max-[359px]:whitespace-normal leading-[1.2]">
           ASTRO AARADHYA
         </span>
       ) : (
         <span className="flex flex-col leading-none">
-          <span className="font-editorial font-bold tracking-[0.09em] text-[#231936] text-[15px] sm:text-[18px] whitespace-nowrap">
+          <span className="font-editorial font-bold tracking-[0.08em] text-[#241937] text-base sm:text-lg whitespace-nowrap leading-[1.2]">
             ASTRO AARADHYA
           </span>
-          <span className="mt-1.5 text-[9.5px] sm:text-[10.5px] font-semibold uppercase tracking-[0.14em] text-[#9A6E1C] whitespace-nowrap">
+          <span className="mt-1 text-xs font-semibold uppercase tracking-[0.12em] text-[#7B5613] whitespace-nowrap leading-[1.2]">
             Vedic Astrology &amp; Relationship Guidance
           </span>
         </span>

@@ -41,13 +41,13 @@ export function FestivalOfferBanner({
 
   const liveBadge = (
     <span
-      className={`inline-flex items-center gap-2 text-[11px] sm:text-xs font-semibold text-[#9A6E1C] ${
+      className={`inline-flex items-center gap-2 text-[11px] sm:text-xs font-semibold text-[#7B5613] ${
         isHi ? 'font-hindi' : 'uppercase tracking-[0.08em]'
       }`}
     >
       <span
         aria-hidden="true"
-        className="festival-offer-dot h-2 w-2 rounded-full bg-[#B85A14] shrink-0"
+        className="festival-offer-dot h-2 w-2 rounded-full bg-[#9E4B0F] shrink-0"
       />
       <Sparkles className="w-3.5 h-3.5 text-[#C89535] shrink-0" aria-hidden="true" />
       <span>{t(offer.badge)}</span>
@@ -172,7 +172,7 @@ export function FestivalOfferBanner({
           <div className="p-5 flex-1 flex flex-col justify-between gap-4">
             <div className="space-y-2">
               <h3
-                className={`text-lg sm:text-[19px] font-semibold text-[#231936] leading-[1.28] ${
+                className={`text-lg sm:text-[19px] font-semibold text-[#241937] leading-[1.28] ${
                   isHi ? 'font-hindi' : 'font-editorial'
                 }`}
               >
@@ -191,7 +191,7 @@ export function FestivalOfferBanner({
                     isHi ? 'font-hindi' : ''
                   }`}
                 >
-                  <Calendar className="w-3 h-3 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                  <Calendar className="w-3 h-3 text-[#7B5613] shrink-0" aria-hidden="true" />
                   <span>{t(offer.dateNote)}</span>
                 </p>
               )}
@@ -285,7 +285,7 @@ export function FestivalOfferBanner({
                         isHi ? 'font-hindi' : ''
                       }`}
                     >
-                      <Calendar className="w-3.5 h-3.5 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                      <Calendar className="w-3.5 h-3.5 text-[#7B5613] shrink-0" aria-hidden="true" />
                       <span>{t(offer.dateNote)}</span>
                     </p>
                   )}
@@ -326,7 +326,7 @@ export function FestivalOfferBanner({
                         isHi ? 'font-hindi' : ''
                       }`}
                     >
-                      <Calendar className="w-3.5 h-3.5 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                      <Calendar className="w-3.5 h-3.5 text-[#7B5613] shrink-0" aria-hidden="true" />
                       <span>{t(offer.dateNote)}</span>
                     </p>
                   )}

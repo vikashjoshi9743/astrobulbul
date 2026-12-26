@@ -71,11 +71,11 @@ const STATUS_BADGES: Record<CampaignStatus, { label: string; className: string }
   },
   scheduled: {
     label: 'Scheduled',
-    className: 'bg-[#FBF2DF] text-[#9A6E1C] border-[#C89535]/45',
+    className: 'bg-[#FBF2DF] text-[#7B5613] border-[#8F7448]',
   },
   expired: {
     label: 'Expired',
-    className: 'bg-[#F5ECEA] text-[#7A3E36] border-[#B85A14]/35',
+    className: 'bg-[#F5ECEA] text-[#7A3E36] border-[#9E4B0F]/35',
   },
   draft: {
     label: 'Draft',
@@ -459,8 +459,8 @@ export function AdminFestivalsPage() {
 
   if (checkingAuth) {
     return (
-      <div className="min-h-screen bg-[#FCF7ED] text-[#231936] flex items-center justify-center p-6">
-        <div className="inline-flex items-center gap-2.5 text-sm font-medium text-[#9A6E1C]">
+      <div className="min-h-screen bg-[#FCF7ED] text-[#241937] flex items-center justify-center p-6">
+        <div className="inline-flex items-center gap-2.5 text-sm font-medium text-[#7B5613]">
           <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
           <span>Checking admin session…</span>
         </div>
@@ -476,10 +476,10 @@ export function AdminFestivalsPage() {
             <div className="mx-auto w-12 h-12 rounded-2xl bg-[#241937] border border-[#C89535]/60 flex items-center justify-center text-[#E6C272]">
               <Lock className="w-5 h-5" aria-hidden="true" />
             </div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9A6E1C]">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#7B5613]">
               ASTRO AARADHYA · PRIVATE ADMIN
             </p>
-            <h1 className="font-editorial text-2xl font-semibold text-[#231936]">
+            <h1 className="font-editorial text-2xl font-semibold text-[#241937]">
               Festival Manager Login
             </h1>
             <p className="text-xs text-[#6E6178]">
@@ -490,7 +490,7 @@ export function AdminFestivalsPage() {
           {(loginError || notice?.type === 'error') && (
             <div
               role="alert"
-              className="rounded-xl border border-[#B85A14]/45 bg-[#FBF2DF] px-3.5 py-2.5 text-xs sm:text-sm font-medium text-[#231936]"
+              className="rounded-xl border border-[#9E4B0F]/45 bg-[#FBF2DF] px-3.5 py-2.5 text-xs sm:text-sm font-medium text-[#241937]"
             >
               {loginError || notice?.text}
             </div>
@@ -500,7 +500,7 @@ export function AdminFestivalsPage() {
             <div>
               <label
                 htmlFor="admin-email"
-                className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-1.5"
+                className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-1.5"
               >
                 Admin Email
               </label>
@@ -512,14 +512,14 @@ export function AdminFestivalsPage() {
                 value={loginEmail}
                 onChange={(e) => setLoginEmail(e.target.value)}
                 placeholder="admin@example.com"
-                className="w-full h-11 rounded-xl border border-[#C89535]/40 bg-[#FCF7ED] px-3.5 text-sm text-[#231936] focus:border-[#241937] focus:outline-none"
+                className="w-full h-11 rounded-xl border border-[#8F7448] bg-[#FCF7ED] px-3.5 text-sm text-[#241937] focus:border-[#241937] focus:outline-none"
               />
             </div>
 
             <div>
               <label
                 htmlFor="admin-password"
-                className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-1.5"
+                className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-1.5"
               >
                 Password
               </label>
@@ -531,7 +531,7 @@ export function AdminFestivalsPage() {
                 value={loginPassword}
                 onChange={(e) => setLoginPassword(e.target.value)}
                 placeholder="Enter password"
-                className="w-full h-11 rounded-xl border border-[#C89535]/40 bg-[#FCF7ED] px-3.5 text-sm text-[#231936] focus:border-[#241937] focus:outline-none"
+                className="w-full h-11 rounded-xl border border-[#8F7448] bg-[#FCF7ED] px-3.5 text-sm text-[#241937] focus:border-[#241937] focus:outline-none"
               />
             </div>
 
@@ -548,7 +548,7 @@ export function AdminFestivalsPage() {
           <div className="pt-2 text-center border-t border-[#C89535]/20">
             <Link
               to={ROUTES.home}
-              className="text-xs font-medium text-[#9A6E1C] hover:text-[#231936] transition-colors"
+              className="text-xs font-medium text-[#7B5613] hover:text-[#241937] transition-colors"
             >
               ← Return to Public Website
             </Link>
@@ -559,9 +559,9 @@ export function AdminFestivalsPage() {
   }
 
   return (
-    <div className="min-h-screen bg-[#FCF7ED] text-[#231936]">
+    <div className="min-h-screen bg-[#FCF7ED] text-[#241937]">
       {/* Header Bar */}
-      <header className="sticky top-0 z-30 border-b border-[#C89535]/40 bg-[#241937] text-[#FCF7ED]">
+      <header className="sticky top-0 z-30 border-b border-[#8F7448] bg-[#241937] text-[#FCF7ED]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2.5 min-w-0">
             <Sparkles className="w-5 h-5 text-[#E6C272] shrink-0" aria-hidden="true" />
@@ -615,7 +615,7 @@ export function AdminFestivalsPage() {
             className={`rounded-xl border px-4 py-3 text-sm font-medium flex items-center justify-between gap-3 ${
               notice.type === 'success'
                 ? 'border-[#1B6B46]/35 bg-[#E6F4EC] text-[#1B6B46]'
-                : 'border-[#B85A14]/45 bg-[#FBF2DF] text-[#7A3E36]'
+                : 'border-[#9E4B0F]/45 bg-[#FBF2DF] text-[#7A3E36]'
             }`}
           >
             <span className="inline-flex items-center gap-2">
@@ -644,7 +644,7 @@ export function AdminFestivalsPage() {
             <div className="flex items-center justify-between gap-3 pb-3 border-b border-[#C89535]/20">
               <h2
                 id="festival-editor-heading"
-                className="font-editorial text-xl sm:text-2xl font-semibold text-[#231936]"
+                className="font-editorial text-xl sm:text-2xl font-semibold text-[#241937]"
               >
                 {editingId === null ? 'Add New Festival Offer' : `Edit Festival #${editingId}`}
               </h2>
@@ -655,7 +655,7 @@ export function AdminFestivalsPage() {
                   setEditingId(null);
                 }}
                 aria-label="Close editor"
-                className="p-2 rounded-full border border-[#C89535]/35 text-[#231936] hover:bg-[#F5EAD5] cursor-pointer"
+                className="p-2 rounded-full border border-[#8F7448] text-[#241937] hover:bg-[#F5EAD5] cursor-pointer"
               >
                 <X className="w-4 h-4" aria-hidden="true" />
               </button>
@@ -665,7 +665,7 @@ export function AdminFestivalsPage() {
               {/* Bilingual Names */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
-                  <label htmlFor="f-name-en" className="block text-xs font-semibold text-[#9A6E1C] mb-1">
+                  <label htmlFor="f-name-en" className="block text-xs font-semibold text-[#7B5613] mb-1">
                     Festival Name (English) *
                   </label>
                   <input
@@ -676,11 +676,11 @@ export function AdminFestivalsPage() {
                     value={form.festival_name_en}
                     onChange={(e) => setForm((p) => ({ ...p, festival_name_en: e.target.value }))}
                     placeholder="e.g., Diwali 2027 Special"
-                    className="w-full h-10 rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-3 text-sm focus:border-[#241937] focus:outline-none"
+                    className="w-full h-10 rounded-lg border border-[#8F7448] bg-[#FCF7ED] px-3 text-sm focus:border-[#241937] focus:outline-none"
                   />
                 </div>
                 <div>
-                  <label htmlFor="f-name-hi" className="block text-xs font-semibold text-[#9A6E1C] mb-1">
+                  <label htmlFor="f-name-hi" className="block text-xs font-semibold text-[#7B5613] mb-1">
                     Festival Name (Hindi)
                   </label>
                   <input
@@ -690,7 +690,7 @@ export function AdminFestivalsPage() {
                     value={form.festival_name_hi ?? ''}
                     onChange={(e) => setForm((p) => ({ ...p, festival_name_hi: e.target.value }))}
                     placeholder="जैसे: दीपावली 2027 विशेष"
-                    className="w-full h-10 rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-3 text-sm font-hindi focus:border-[#241937] focus:outline-none"
+                    className="w-full h-10 rounded-lg border border-[#8F7448] bg-[#FCF7ED] px-3 text-sm font-hindi focus:border-[#241937] focus:outline-none"
                   />
                 </div>
               </div>
@@ -698,7 +698,7 @@ export function AdminFestivalsPage() {
               {/* Bilingual Titles */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
-                  <label htmlFor="f-title-en" className="block text-xs font-semibold text-[#9A6E1C] mb-1">
+                  <label htmlFor="f-title-en" className="block text-xs font-semibold text-[#7B5613] mb-1">
                     Banner Headline (English)
                   </label>
                   <input
@@ -708,11 +708,11 @@ export function AdminFestivalsPage() {
                     value={form.title_en ?? ''}
                     onChange={(e) => setForm((p) => ({ ...p, title_en: e.target.value }))}
                     placeholder="Welcome Light & Clarity"
-                    className="w-full h-10 rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-3 text-sm focus:border-[#241937] focus:outline-none"
+                    className="w-full h-10 rounded-lg border border-[#8F7448] bg-[#FCF7ED] px-3 text-sm focus:border-[#241937] focus:outline-none"
                   />
                 </div>
                 <div>
-                  <label htmlFor="f-title-hi" className="block text-xs font-semibold text-[#9A6E1C] mb-1">
+                  <label htmlFor="f-title-hi" className="block text-xs font-semibold text-[#7B5613] mb-1">
                     Banner Headline (Hindi)
                   </label>
                   <input
@@ -722,7 +722,7 @@ export function AdminFestivalsPage() {
                     value={form.title_hi ?? ''}
                     onChange={(e) => setForm((p) => ({ ...p, title_hi: e.target.value }))}
                     placeholder="स्पष्टता और शुभ शुरुआत"
-                    className="w-full h-10 rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-3 text-sm font-hindi focus:border-[#241937] focus:outline-none"
+                    className="w-full h-10 rounded-lg border border-[#8F7448] bg-[#FCF7ED] px-3 text-sm font-hindi focus:border-[#241937] focus:outline-none"
                   />
                 </div>
               </div>
@@ -730,7 +730,7 @@ export function AdminFestivalsPage() {
               {/* Bilingual Subtitles */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
-                  <label htmlFor="f-sub-en" className="block text-xs font-semibold text-[#9A6E1C] mb-1">
+                  <label htmlFor="f-sub-en" className="block text-xs font-semibold text-[#7B5613] mb-1">
                     Description (English)
                   </label>
                   <textarea
@@ -739,11 +739,11 @@ export function AdminFestivalsPage() {
                     maxLength={2000}
                     value={form.subtitle_en ?? ''}
                     onChange={(e) => setForm((p) => ({ ...p, subtitle_en: e.target.value }))}
-                    className="w-full rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] p-3 text-sm focus:border-[#241937] focus:outline-none"
+                    className="w-full rounded-lg border border-[#8F7448] bg-[#FCF7ED] p-3 text-sm focus:border-[#241937] focus:outline-none"
                   />
                 </div>
                 <div>
-                  <label htmlFor="f-sub-hi" className="block text-xs font-semibold text-[#9A6E1C] mb-1">
+                  <label htmlFor="f-sub-hi" className="block text-xs font-semibold text-[#7B5613] mb-1">
                     Description (Hindi)
                   </label>
                   <textarea
@@ -752,7 +752,7 @@ export function AdminFestivalsPage() {
                     maxLength={2000}
                     value={form.subtitle_hi ?? ''}
                     onChange={(e) => setForm((p) => ({ ...p, subtitle_hi: e.target.value }))}
-                    className="w-full rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] p-3 text-sm font-hindi focus:border-[#241937] focus:outline-none"
+                    className="w-full rounded-lg border border-[#8F7448] bg-[#FCF7ED] p-3 text-sm font-hindi focus:border-[#241937] focus:outline-none"
                   />
                 </div>
               </div>
@@ -760,7 +760,7 @@ export function AdminFestivalsPage() {
               {/* Dates, Priority & Publish Status */}
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-end">
                 <div>
-                  <label htmlFor="f-start" className="block text-xs font-semibold text-[#9A6E1C] mb-1">
+                  <label htmlFor="f-start" className="block text-xs font-semibold text-[#7B5613] mb-1">
                     Start Date (IST) *
                   </label>
                   <input
@@ -769,11 +769,11 @@ export function AdminFestivalsPage() {
                     required
                     value={form.start_date}
                     onChange={(e) => setForm((p) => ({ ...p, start_date: e.target.value }))}
-                    className="w-full h-10 rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-3 text-sm focus:border-[#241937] focus:outline-none"
+                    className="w-full h-10 rounded-lg border border-[#8F7448] bg-[#FCF7ED] px-3 text-sm focus:border-[#241937] focus:outline-none"
                   />
                 </div>
                 <div>
-                  <label htmlFor="f-end" className="block text-xs font-semibold text-[#9A6E1C] mb-1">
+                  <label htmlFor="f-end" className="block text-xs font-semibold text-[#7B5613] mb-1">
                     End Date (IST) *
                   </label>
                   <input
@@ -782,11 +782,11 @@ export function AdminFestivalsPage() {
                     required
                     value={form.end_date}
                     onChange={(e) => setForm((p) => ({ ...p, end_date: e.target.value }))}
-                    className="w-full h-10 rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-3 text-sm focus:border-[#241937] focus:outline-none"
+                    className="w-full h-10 rounded-lg border border-[#8F7448] bg-[#FCF7ED] px-3 text-sm focus:border-[#241937] focus:outline-none"
                   />
                 </div>
                 <div>
-                  <label htmlFor="f-priority" className="block text-xs font-semibold text-[#9A6E1C] mb-1">
+                  <label htmlFor="f-priority" className="block text-xs font-semibold text-[#7B5613] mb-1">
                     Priority (higher shows first)
                   </label>
                   <input
@@ -798,10 +798,10 @@ export function AdminFestivalsPage() {
                     onChange={(e) =>
                       setForm((p) => ({ ...p, priority: Number(e.target.value || 0) }))
                     }
-                    className="w-full h-10 rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-3 text-sm focus:border-[#241937] focus:outline-none"
+                    className="w-full h-10 rounded-lg border border-[#8F7448] bg-[#FCF7ED] px-3 text-sm focus:border-[#241937] focus:outline-none"
                   />
                 </div>
-                <label className="flex items-center gap-2.5 h-10 px-3 rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] cursor-pointer text-sm font-medium">
+                <label className="flex items-center gap-2.5 h-10 px-3 rounded-lg border border-[#8F7448] bg-[#FCF7ED] cursor-pointer text-sm font-medium">
                   <input
                     type="checkbox"
                     checked={form.is_published}
@@ -816,7 +816,7 @@ export function AdminFestivalsPage() {
               <div className="rounded-xl border border-[#C89535]/30 bg-[#FCF7ED] p-4 space-y-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C]">
+                    <p className="text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613]">
                       Banner Image (Optional)
                     </p>
                     <p className="text-[11px] text-[#6E6178]">
@@ -843,7 +843,7 @@ export function AdminFestivalsPage() {
                       <button
                         type="button"
                         onClick={() => setForm((p) => ({ ...p, image_url: '' }))}
-                        className="min-h-[38px] px-3 py-1.5 rounded-full border border-[#C89535]/40 text-xs font-medium hover:bg-[#F5EAD5] cursor-pointer"
+                        className="min-h-[38px] px-3 py-1.5 rounded-full border border-[#8F7448] text-xs font-medium hover:bg-[#F5EAD5] cursor-pointer"
                       >
                         Remove
                       </button>
@@ -857,11 +857,11 @@ export function AdminFestivalsPage() {
                   onChange={(e) => setForm((p) => ({ ...p, image_url: e.target.value }))}
                   placeholder="https://... (auto-filled after upload)"
                   aria-label="Banner image HTTPS URL"
-                  className="w-full h-9 rounded-lg border border-[#C89535]/35 bg-[#FFFDF9] px-3 text-xs text-[#231936] focus:border-[#241937] focus:outline-none"
+                  className="w-full h-9 rounded-lg border border-[#8F7448] bg-[#FFFDF9] px-3 text-xs text-[#241937] focus:border-[#241937] focus:outline-none"
                 />
 
                 {form.image_url && form.image_url.startsWith('https://') && (
-                  <div className="overflow-hidden rounded-xl border border-[#C89535]/35 bg-[#241937] max-w-md aspect-[16/9]">
+                  <div className="overflow-hidden rounded-xl border border-[#8F7448] bg-[#241937] max-w-md aspect-[16/9]">
                     <img
                       src={form.image_url}
                       alt="Banner preview"
@@ -875,7 +875,7 @@ export function AdminFestivalsPage() {
               {/* Placements Checkboxes */}
               <div className="space-y-2.5">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <p className="text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C]">
+                  <p className="text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613]">
                     Page Placements ({form.placements.length} selected)
                   </p>
                   <div className="flex items-center gap-2 text-xs">
@@ -909,7 +909,7 @@ export function AdminFestivalsPage() {
                         key={pl.id}
                         className={`flex items-center gap-2 rounded-lg border px-3 py-2 text-xs font-medium cursor-pointer transition-colors ${
                           checked
-                            ? 'border-[#241937] bg-[#EFEAF5] text-[#231936]'
+                            ? 'border-[#241937] bg-[#EFEAF5] text-[#241937]'
                             : 'border-[#C89535]/30 bg-[#FCF7ED] text-[#433A4B] hover:border-[#C89535]'
                         }`}
                       >
@@ -944,7 +944,7 @@ export function AdminFestivalsPage() {
                     setEditorOpen(false);
                     setEditingId(null);
                   }}
-                  className="min-h-[44px] px-5 py-2.5 rounded-full border border-[#C89535]/40 text-sm font-medium hover:bg-[#F5EAD5] cursor-pointer"
+                  className="min-h-[44px] px-5 py-2.5 rounded-full border border-[#8F7448] text-sm font-medium hover:bg-[#F5EAD5] cursor-pointer"
                 >
                   Cancel
                 </button>
@@ -973,7 +973,7 @@ export function AdminFestivalsPage() {
                   className={`min-h-[36px] px-3.5 py-1.5 rounded-full text-xs font-semibold border cursor-pointer transition-colors ${
                     active
                       ? 'bg-[#241937] text-[#FCF7ED] border-[#241937]'
-                      : 'bg-[#FFFDF9] text-[#231936] border-[#C89535]/40 hover:border-[#241937]'
+                      : 'bg-[#FFFDF9] text-[#241937] border-[#8F7448] hover:border-[#241937]'
                   }`}
                 >
                   {labelMap[status]}
@@ -985,7 +985,7 @@ export function AdminFestivalsPage() {
           <div className="flex flex-wrap items-center gap-2.5">
             <div className="relative flex-1 sm:flex-none sm:w-56">
               <Search
-                className="w-4 h-4 text-[#9A6E1C] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"
+                className="w-4 h-4 text-[#7B5613] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"
                 aria-hidden="true"
               />
               <input
@@ -994,7 +994,7 @@ export function AdminFestivalsPage() {
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search festivals…"
                 aria-label="Search festival offers"
-                className="w-full h-10 pl-9 pr-3 rounded-full border border-[#C89535]/40 bg-[#FFFDF9] text-sm focus:border-[#241937] focus:outline-none"
+                className="w-full h-10 pl-9 pr-3 rounded-full border border-[#8F7448] bg-[#FFFDF9] text-sm focus:border-[#241937] focus:outline-none"
               />
             </div>
 
@@ -1012,12 +1012,12 @@ export function AdminFestivalsPage() {
         {/* Festival List */}
         {listLoading && festivals.length === 0 ? (
           <div className="rounded-2xl border border-[#C89535]/30 bg-[#FFFDF9] p-12 text-center text-sm text-[#6E6178]">
-            <Loader2 className="w-5 h-5 animate-spin mx-auto mb-2 text-[#9A6E1C]" aria-hidden="true" />
+            <Loader2 className="w-5 h-5 animate-spin mx-auto mb-2 text-[#7B5613]" aria-hidden="true" />
             Loading festivals…
           </div>
         ) : filteredFestivals.length === 0 ? (
-          <div className="rounded-2xl border border-dashed border-[#C89535]/45 bg-[#FFFDF9] p-10 text-center space-y-3">
-            <p className="font-editorial text-lg font-semibold text-[#231936]">
+          <div className="rounded-2xl border border-dashed border-[#8F7448] bg-[#FFFDF9] p-10 text-center space-y-3">
+            <p className="font-editorial text-lg font-semibold text-[#241937]">
               No matching festival offers found
             </p>
             <p className="text-xs sm:text-sm text-[#6E6178]">
@@ -1033,7 +1033,7 @@ export function AdminFestivalsPage() {
                 <article
                   key={offer.id}
                   data-admin-festival-id={offer.id}
-                  className="rounded-2xl border border-[#C89535]/40 bg-[#FFFDF9] overflow-hidden flex flex-col justify-between shadow-sm"
+                  className="rounded-2xl border border-[#8F7448] bg-[#FFFDF9] overflow-hidden flex flex-col justify-between shadow-sm"
                 >
                   <div>
                     {offer.image_url ? (
@@ -1063,11 +1063,11 @@ export function AdminFestivalsPage() {
 
                     <div className="p-5 space-y-2.5">
                       <div>
-                        <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#9A6E1C]">
+                        <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#7B5613]">
                           {offer.festival_name_en}
                           {offer.festival_name_hi ? ` · ${offer.festival_name_hi}` : ''}
                         </p>
-                        <h3 className="font-editorial text-lg font-semibold text-[#231936] mt-0.5">
+                        <h3 className="font-editorial text-lg font-semibold text-[#241937] mt-0.5">
                           {offer.title_en || offer.festival_name_en}
                         </h3>
                         {offer.title_hi && (
@@ -1077,7 +1077,7 @@ export function AdminFestivalsPage() {
 
                       <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-[#6E6178]">
                         <span className="inline-flex items-center gap-1 tabular-nums">
-                          <Calendar className="w-3.5 h-3.5 text-[#9A6E1C]" aria-hidden="true" />
+                          <Calendar className="w-3.5 h-3.5 text-[#7B5613]" aria-hidden="true" />
                           {offer.start_date} → {offer.end_date}
                         </span>
                         <span>Priority: {offer.priority}</span>
@@ -1093,7 +1093,7 @@ export function AdminFestivalsPage() {
                       onClick={() => handleTogglePublish(offer)}
                       className={`inline-flex items-center gap-1.5 min-h-[36px] px-3 py-1.5 rounded-full text-xs font-semibold cursor-pointer disabled:opacity-60 ${
                         offer.is_published
-                          ? 'bg-[#FBF2DF] text-[#9A6E1C] border border-[#C89535]/45 hover:bg-[#F5EAD5]'
+                          ? 'bg-[#FBF2DF] text-[#7B5613] border border-[#8F7448] hover:bg-[#F5EAD5]'
                           : 'bg-[#1B6B46] text-[#FCF7ED] hover:bg-[#155739]'
                       }`}
                     >
@@ -1108,7 +1108,7 @@ export function AdminFestivalsPage() {
                     <button
                       type="button"
                       onClick={() => openEditForm(offer)}
-                      className="inline-flex items-center gap-1.5 min-h-[36px] px-3 py-1.5 rounded-full border border-[#C89535]/40 bg-[#FFFDF9] text-[#231936] hover:border-[#241937] text-xs font-semibold cursor-pointer"
+                      className="inline-flex items-center gap-1.5 min-h-[36px] px-3 py-1.5 rounded-full border border-[#8F7448] bg-[#FFFDF9] text-[#241937] hover:border-[#241937] text-xs font-semibold cursor-pointer"
                     >
                       <Edit3 className="w-3.5 h-3.5" aria-hidden="true" />
                       <span>Edit</span>
@@ -1117,7 +1117,7 @@ export function AdminFestivalsPage() {
                     <button
                       type="button"
                       onClick={() => setDeleteTarget(offer)}
-                      className="inline-flex items-center gap-1.5 min-h-[36px] px-3 py-1.5 rounded-full border border-[#B85A14]/35 bg-[#FFFDF9] text-[#7A3E36] hover:bg-[#F5ECEA] text-xs font-semibold cursor-pointer ml-auto"
+                      className="inline-flex items-center gap-1.5 min-h-[36px] px-3 py-1.5 rounded-full border border-[#9E4B0F]/35 bg-[#FFFDF9] text-[#7A3E36] hover:bg-[#F5ECEA] text-xs font-semibold cursor-pointer ml-auto"
                     >
                       <Trash2 className="w-3.5 h-3.5" aria-hidden="true" />
                       <span>Delete</span>
@@ -1134,7 +1134,7 @@ export function AdminFestivalsPage() {
       {deleteTarget && (
         <div
           onClick={handleCloseDelete}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#231936]/55 backdrop-blur-[2px] p-4"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#241937]/55 backdrop-blur-[2px] p-4"
         >
           <div
             ref={deleteDialogRef}
@@ -1147,13 +1147,13 @@ export function AdminFestivalsPage() {
           >
             <h2
               id="delete-festival-title"
-              className="font-editorial text-xl font-semibold text-[#231936]"
+              className="font-editorial text-xl font-semibold text-[#241937]"
             >
               Delete Festival Offer?
             </h2>
             <p className="text-sm text-[#433A4B] leading-relaxed">
               Are you sure you want to permanently delete{' '}
-              <strong className="text-[#231936]">{deleteTarget.festival_name_en}</strong>? This
+              <strong className="text-[#241937]">{deleteTarget.festival_name_en}</strong>? This
               action cannot be undone.
             </p>
             <div className="flex flex-wrap items-center justify-end gap-2.5 pt-2">
@@ -1161,7 +1161,7 @@ export function AdminFestivalsPage() {
                 type="button"
                 disabled={deleting}
                 onClick={handleCloseDelete}
-                className="min-h-[40px] px-4 py-2 rounded-full border border-[#C89535]/40 text-sm font-medium hover:bg-[#F5EAD5] cursor-pointer"
+                className="min-h-[40px] px-4 py-2 rounded-full border border-[#8F7448] text-sm font-medium hover:bg-[#F5EAD5] cursor-pointer"
               >
                 Cancel
               </button>

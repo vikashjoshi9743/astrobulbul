@@ -114,7 +114,7 @@ export function CityLandingPage({ citySlug }: CityLandingPageProps) {
       <section className="py-10 sm:py-14 bg-[#F7EFE1] border-b border-[#C89535]/25">
         <Container className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-7 space-y-4">
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#9A6E1C]">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#7B5613]">
               {t(city.regionLabel)}
             </p>
             <h2 className="w-fit max-w-full font-editorial text-2xl sm:text-3xl font-bold title-royal-gradient leading-tight pb-1">
@@ -125,7 +125,7 @@ export function CityLandingPage({ citySlug }: CityLandingPageProps) {
             </p>
             <div className="flex flex-wrap items-center gap-4 pt-2 text-xs font-medium text-[#5A4F63]">
               <span className="inline-flex items-center gap-1.5">
-                <Clock className="w-4 h-4 text-[#9A6E1C]" aria-hidden="true" />
+                <Clock className="w-4 h-4 text-[#7B5613]" aria-hidden="true" />
                 {city.timezone}
               </span>
               <span className="inline-flex items-center gap-1.5">
@@ -133,16 +133,16 @@ export function CityLandingPage({ citySlug }: CityLandingPageProps) {
                 {isHi ? '100% गोपनीय' : '100% Confidential'}
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <Globe2 className="w-4 h-4 text-[#9A6E1C]" aria-hidden="true" />
+                <Globe2 className="w-4 h-4 text-[#7B5613]" aria-hidden="true" />
                 {isHi ? 'हिंदी व English' : 'Hindi & English'}
               </span>
             </div>
           </div>
 
-          <div className="lg:col-span-5 rounded-3xl border border-[#C89535]/35 bg-[#FFFDF8] p-6 shadow-sm space-y-4">
-            <div className="flex items-center gap-2 text-[#9A6E1C]">
+          <div className="lg:col-span-5 rounded-3xl border border-[#8F7448] bg-[#FFFDF8] p-6 shadow-sm space-y-4">
+            <div className="flex items-center gap-2 text-[#7B5613]">
               <Sparkles className="w-4 h-4 shrink-0" aria-hidden="true" />
-              <h3 className="font-editorial text-lg font-semibold text-[#231936]">
+              <h3 className="font-editorial text-lg font-semibold text-[#241937]">
                 {isHi ? 'प्रमुख परामर्श विषय' : 'Most Requested Readings'}
               </h3>
             </div>
@@ -188,7 +188,7 @@ export function CityLandingPage({ citySlug }: CityLandingPageProps) {
                 key={idx}
                 className="rounded-2xl border border-[#C89535]/30 bg-[#FFFDF8] p-5 sm:p-6 space-y-2"
               >
-                <h3 className="font-editorial text-lg font-semibold text-[#231936]">
+                <h3 className="font-editorial text-lg font-semibold text-[#241937]">
                   {t(faq.q)}
                 </h3>
                 <p className="text-sm text-[#433A4B] leading-relaxed">{t(faq.a)}</p>
@@ -205,7 +205,7 @@ export function CityLandingPage({ citySlug }: CityLandingPageProps) {
         <Container className="space-y-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#9A6E1C]">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#7B5613]">
                 {isHi ? 'अन्य शहर' : 'OTHER CITIES SERVED'}
               </p>
               <h2 className="w-fit max-w-full font-editorial text-2xl font-bold title-royal-gradient mt-1 pb-1">
@@ -214,7 +214,7 @@ export function CityLandingPage({ citySlug }: CityLandingPageProps) {
             </div>
             <Link
               to={ROUTES.locations}
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#9A6E1C] hover:text-[#231936] transition-colors"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#7B5613] hover:text-[#241937] transition-colors"
             >
               <span>{isHi ? 'सभी 28 देश व 113 शहर देखें' : 'View All 28 Countries & 113 Cities'}</span>
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -226,15 +226,15 @@ export function CityLandingPage({ citySlug }: CityLandingPageProps) {
               <Link
                 key={other.slug}
                 to={other.path}
-                className="group flex items-center justify-between gap-2 rounded-2xl border border-[#C89535]/30 bg-[#FFFDF8] px-4 py-3.5 hover:border-[#9A6E1C] transition-colors"
+                className="group flex items-center justify-between gap-2 rounded-2xl border border-[#C89535]/30 bg-[#FFFDF8] px-4 py-3.5 hover:border-[#7B5613] transition-colors"
               >
                 <span className="inline-flex items-center gap-2 min-w-0">
-                  <MapPin className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
-                  <span className="text-sm font-semibold text-[#231936] truncate">
+                  <MapPin className="w-4 h-4 text-[#7B5613] shrink-0" aria-hidden="true" />
+                  <span className="text-sm font-semibold text-[#241937] truncate">
                     {t(other.cityName)}
                   </span>
                 </span>
-                <ArrowRight className="w-3.5 h-3.5 text-[#9A6E1C] group-hover:translate-x-0.5 transition-transform shrink-0" aria-hidden="true" />
+                <ArrowRight className="w-3.5 h-3.5 text-[#7B5613] group-hover:translate-x-0.5 transition-transform shrink-0" aria-hidden="true" />
               </Link>
             ))}
           </div>

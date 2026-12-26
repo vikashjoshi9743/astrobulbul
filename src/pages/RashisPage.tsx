@@ -70,7 +70,7 @@ export function RashisPage() {
                 className={`min-h-[42px] px-5 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
                   filter === tab.id
                     ? 'bg-[#241937] text-[#FCF7ED] border border-[#241937]'
-                    : 'bg-[#FFFDF9] text-[#231936] border border-[#C89535]/45 hover:bg-[#F5EAD5]'
+                    : 'bg-[#FFFDF9] text-[#241937] border border-[#8F7448] hover:bg-[#F5EAD5]'
                 }`}
               >
                 {language === 'hi' ? tab.hi : tab.en}
@@ -87,11 +87,11 @@ export function RashisPage() {
               >
                 <div>
                   <div className="flex items-center justify-between gap-2">
-                    <span className="font-sanskrit text-xs font-semibold text-[#B85A14] tabular-nums">
+                    <span className="font-sanskrit text-xs font-semibold text-[#9E4B0F] tabular-nums">
                       {String(rashi.number).padStart(2, '0')} · {rashi.sanskrit}
                     </span>
                     <span
-                      className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#F7EFE1] border border-[#C89535]/35 text-lg text-[#9A6E1C]"
+                      className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#F7EFE1] border border-[#8F7448] text-lg text-[#7B5613]"
                       aria-hidden="true"
                     >
                       {rashi.symbol}
@@ -99,7 +99,7 @@ export function RashisPage() {
                   </div>
 
                   <h2
-                    className={`mt-3 text-xl font-semibold text-[#231936] ${
+                    className={`mt-3 text-xl font-semibold text-[#241937] ${
                       language === 'hi' ? 'font-hindi' : 'font-editorial'
                     }`}
                   >
@@ -120,25 +120,25 @@ export function RashisPage() {
                     <span className="text-[#6E6178]">
                       {language === 'hi' ? 'स्वामी: ' : 'Ruler: '}
                     </span>
-                    <span className="font-medium text-[#9A6E1C]">{t(rashi.ruler)}</span>
+                    <span className="font-medium text-[#7B5613]">{t(rashi.ruler)}</span>
                   </div>
                   <div>
                     <span className="text-[#6E6178]">
                       {language === 'hi' ? 'तत्व: ' : 'Element: '}
                     </span>
-                    <span className="font-medium text-[#231936]">{t(rashi.elementLabel)}</span>
+                    <span className="font-medium text-[#241937]">{t(rashi.elementLabel)}</span>
                   </div>
                   <div>
                     <span className="text-[#6E6178]">
                       {language === 'hi' ? 'शुभ वार: ' : 'Day: '}
                     </span>
-                    <span className="font-medium text-[#231936]">{t(rashi.luckyDay)}</span>
+                    <span className="font-medium text-[#241937]">{t(rashi.luckyDay)}</span>
                   </div>
                   <div>
                     <span className="text-[#6E6178]">
                       {language === 'hi' ? 'रंग: ' : 'Color: '}
                     </span>
-                    <span className="font-medium text-[#231936]">{t(rashi.luckyColor)}</span>
+                    <span className="font-medium text-[#241937]">{t(rashi.luckyColor)}</span>
                   </div>
                 </div>
               </article>

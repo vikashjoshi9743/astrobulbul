@@ -73,7 +73,7 @@ export function QuickProblemsMarquee() {
         rel="noopener noreferrer"
         tabIndex={ariaHidden ? -1 : undefined}
         aria-hidden={ariaHidden || undefined}
-        className="group flex items-center gap-2.5 w-[212px] sm:w-[238px] shrink-0 rounded-2xl border border-[#C89535]/35 bg-[#FFFDF9] p-2 shadow-[0_8px_22px_-16px_rgba(36,25,55,0.28)] hover:border-[#C89535]/80 hover:-translate-y-0.5 transition-all duration-200 focus-visible:outline-2 focus-visible:outline-[#9A6E1C]"
+        className="group flex items-center gap-3 w-[224px] sm:w-[248px] shrink-0 rounded-2xl border border-[#8F7448] bg-[#FFFDF9] p-2 elevation-e1 hover:border-[#7B5613] hover:-translate-y-0.5 transition-all duration-200"
       >
         <div className="relative shrink-0">
           <img
@@ -81,30 +81,31 @@ export function QuickProblemsMarquee() {
             alt={ariaHidden ? '' : t(item.photoAlt)}
             width={64}
             height={64}
+            loading="lazy"
             decoding="async"
             className="w-14 h-14 sm:w-16 sm:h-16 rounded-xl object-cover bg-[#F5ECDA]"
           />
           <span
             aria-hidden="true"
-            className="absolute -bottom-1 -right-1 inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#FCF7ED] border border-[#4B2E8A]/25 text-[#4B2E8A] shadow-sm"
+            className="absolute -bottom-1 -right-1 inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#FCF7ED] border border-[#4B2E8A]/25 text-[#4B2E8A]"
           >
             <ItemIcon className="w-3.5 h-3.5" />
           </span>
         </div>
         <div className="min-w-0 flex-1">
           <p
-            className={`text-[12.5px] sm:text-[13px] font-semibold text-[#231936] leading-[1.25] line-clamp-2 group-hover:text-[#9A6E1C] transition-colors ${
+            className={`text-sm font-semibold text-[#241937] leading-[1.5] line-clamp-2 group-hover:text-[#7B5613] transition-colors ${
               isHi ? 'font-hindi' : ''
             }`}
           >
             {label}
           </p>
           <span
-            className={`mt-1 inline-flex items-center gap-1 text-[11px] font-semibold text-[#1B6B46] ${
+            className={`mt-1 inline-flex items-center gap-1 text-xs font-semibold text-[#1B6B46] ${
               isHi ? 'font-hindi' : ''
             }`}
           >
-            <MessageCircle className="w-3 h-3 shrink-0" aria-hidden="true" />
+            <MessageCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
             <span>{isHi ? 'WhatsApp करें' : 'Ask on WhatsApp'}</span>
           </span>
         </div>
@@ -116,16 +117,16 @@ export function QuickProblemsMarquee() {
     <section
       id="quick-problems"
       aria-labelledby="quick-problems-heading"
-      className="relative w-full overflow-hidden bg-[#F7EFE1] border-b border-[#C89535]/25 py-4 sm:py-5"
+      className="relative w-full overflow-hidden bg-[#F7EFE1] border-b border-[#C89535]/25 py-4 sm:py-6"
     >
       <Container className="mb-3 flex items-center justify-between gap-3">
         <p
           id="quick-problems-heading"
-          className={`inline-flex items-center gap-1.5 text-[11px] sm:text-xs font-semibold text-[#9A6E1C] ${
-            isHi ? 'font-hindi' : 'uppercase tracking-[0.09em]'
+          className={`inline-flex items-center gap-2 text-xs font-semibold text-[#7B5613] ${
+            isHi ? 'font-hindi' : 'uppercase tracking-[0.08em]'
           }`}
         >
-          <Sparkles className="w-3.5 h-3.5 text-[#B85A14] shrink-0" aria-hidden="true" />
+          <Sparkles className="w-4 h-4 text-[#9E4B0F] shrink-0" aria-hidden="true" />
           <span>
             {isHi
               ? 'अपनी समस्या चुनें · सीधे WhatsApp पर बात करें'
@@ -146,12 +147,12 @@ export function QuickProblemsMarquee() {
                 ? 'स्लाइडर रोकें'
                 : 'Pause scrolling concerns'
           }
-          className="inline-flex items-center justify-center w-8 h-8 rounded-full border border-[#C89535]/40 bg-[#FFFDF9] text-[#241937] hover:border-[#9A6E1C] transition-colors shrink-0 cursor-pointer"
+          className="inline-flex items-center justify-center w-11 h-11 rounded-full border border-[#8F7448] bg-[#FFFDF9] text-[#241937] hover:border-[#7B5613] transition-colors shrink-0 cursor-pointer"
         >
           {userPaused ? (
-            <Play className="w-3.5 h-3.5" aria-hidden="true" />
+            <Play className="w-4 h-4" aria-hidden="true" />
           ) : (
-            <Pause className="w-3.5 h-3.5" aria-hidden="true" />
+            <Pause className="w-4 h-4" aria-hidden="true" />
           )}
         </button>
       </Container>
@@ -177,7 +178,7 @@ export function QuickProblemsMarquee() {
         />
 
         <div
-          className="marquee-track flex items-stretch gap-3 pr-3 sm:gap-3.5 sm:pr-3.5"
+          className="marquee-track flex items-stretch gap-3 pr-3 sm:gap-4 sm:pr-4"
           data-paused={isPaused ? 'true' : 'false'}
         >
           {items.map((item) => renderCard(item, 'primary', false))}

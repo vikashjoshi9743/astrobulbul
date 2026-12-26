@@ -183,7 +183,7 @@ export function ContactPage() {
               {submitted ? (
                 <div className="py-8 text-center space-y-4">
                   <CheckCircle2
-                    className="w-12 h-12 text-[#9A6E1C] mx-auto"
+                    className="w-12 h-12 text-[#7B5613] mx-auto"
                     aria-hidden="true"
                   />
                   <h2
@@ -214,9 +214,9 @@ export function ContactPage() {
                     </a>
                     <a
                       href={mailtoInquiryUrl}
-                      className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-full border border-[#C89535]/60 bg-[#FCF7ED] text-[#231936] hover:bg-[#F5EAD5] text-sm font-semibold transition-colors"
+                      className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-full border border-[#C89535]/60 bg-[#FCF7ED] text-[#241937] hover:bg-[#F5EAD5] text-sm font-semibold transition-colors"
                     >
-                      <Mail className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                      <Mail className="w-4 h-4 text-[#7B5613] shrink-0" aria-hidden="true" />
                       <span>
                         {language === 'hi' ? 'ईमेल ड्राफ़्ट खोलें' : 'Open Email Draft'}
                       </span>
@@ -237,7 +237,7 @@ export function ContactPage() {
                   {error && (
                     <div
                       role="alert"
-                      className="rounded-xl border border-[#B85A14]/45 bg-[#B85A14]/10 px-4 py-3 text-sm font-medium text-[#231936]"
+                      className="rounded-xl border border-[#9E4B0F]/45 bg-[#9E4B0F]/10 px-4 py-3 text-sm font-medium text-[#241937]"
                     >
                       {error}
                     </div>
@@ -247,7 +247,7 @@ export function ContactPage() {
                     <div>
                       <label
                         htmlFor="contact-name"
-                        className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-2"
+                        className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-2"
                       >
                         {language === 'hi' ? 'आपका पूरा नाम *' : 'Full Name *'}
                       </label>
@@ -258,14 +258,14 @@ export function ContactPage() {
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         placeholder={language === 'hi' ? 'जैसे: अंजलि शर्मा' : 'e.g., Anjali Sharma'}
-                        className="w-full min-h-[44px] rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
+                        className="w-full min-h-[44px] rounded-lg border border-[#8F7448] bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
                       />
                     </div>
 
                     <div>
                       <label
                         htmlFor="contact-phone-email"
-                        className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-2"
+                        className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-2"
                       >
                         {language === 'hi' ? 'ईमेल या व्हाट्सएप नंबर *' : 'Email or Phone *'}
                       </label>
@@ -278,7 +278,7 @@ export function ContactPage() {
                         placeholder={
                           language === 'hi' ? 'ईमेल या +91 मोबाइल नंबर' : 'Email or +91 phone number'
                         }
-                        className="w-full min-h-[44px] rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
+                        className="w-full min-h-[44px] rounded-lg border border-[#8F7448] bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
                       />
                     </div>
                   </div>
@@ -287,7 +287,7 @@ export function ContactPage() {
                     <div>
                       <label
                         htmlFor="contact-service"
-                        className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-2"
+                        className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-2"
                       >
                         {language === 'hi' ? 'सेवा चुनें' : 'Select Service'}
                       </label>
@@ -295,7 +295,7 @@ export function ContactPage() {
                         id="contact-service"
                         value={serviceId}
                         onChange={(e) => setServiceId(e.target.value)}
-                        className="w-full min-h-[44px] rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#231936] focus:border-[#241937] focus:outline-none"
+                        className="w-full min-h-[44px] rounded-lg border border-[#8F7448] bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#241937] focus:border-[#241937] focus:outline-none"
                       >
                         {ASTROLOGER_SERVICES.map((s) => (
                           <option key={s.id} value={s.id}>
@@ -308,7 +308,7 @@ export function ContactPage() {
                     <div>
                       <label
                         htmlFor="contact-birth"
-                        className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-2"
+                        className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-2"
                       >
                         {language === 'hi'
                           ? 'जन्म तिथि, समय व स्थान (वैकल्पिक)'
@@ -324,7 +324,7 @@ export function ContactPage() {
                             ? 'उदा. 14 मई 1995, 06:30 AM, हरिद्वार'
                             : 'e.g., 14 May 1995, 06:30 AM, Haridwar'
                         }
-                        className="w-full min-h-[44px] rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
+                        className="w-full min-h-[44px] rounded-lg border border-[#8F7448] bg-[#FCF7ED] px-4 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
                       />
                     </div>
                   </div>
@@ -332,7 +332,7 @@ export function ContactPage() {
                   <div>
                     <label
                       htmlFor="contact-message"
-                      className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-2"
+                      className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-2"
                     >
                       {language === 'hi' ? 'आपका प्रश्न या परामर्श विवरण *' : 'Your Question or Consultation Details *'}
                     </label>
@@ -347,7 +347,7 @@ export function ContactPage() {
                           ? 'प्रेम, विवाह, करियर, परिवार या कुंडली से जुड़ा अपना प्रश्न लिखें...'
                           : 'Share your love, marriage, career, family, or astrology question...'
                       }
-                      className="w-full rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] p-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
+                      className="w-full rounded-lg border border-[#8F7448] bg-[#FCF7ED] p-4 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none"
                     />
                   </div>
 
@@ -386,14 +386,14 @@ export function ContactPage() {
             <aside className="lg:col-span-4 space-y-5">
               <div className="editorial-card rounded-2xl p-6 bg-[#F7EFE1] space-y-4">
                 <p
-                  className={`text-xs font-semibold text-[#B85A14] ${
+                  className={`text-xs font-semibold text-[#9E4B0F] ${
                     language === 'hi' ? 'font-sanskrit' : 'uppercase tracking-[0.08em]'
                   }`}
                 >
                   {language === 'hi' ? 'सीधा संपर्क · WhatsApp डेस्क' : 'DIRECT WHATSAPP DESK'}
                 </p>
                 <h2
-                  className={`text-xl font-semibold text-[#231936] ${
+                  className={`text-xl font-semibold text-[#241937] ${
                     language === 'hi' ? 'font-hindi' : 'font-editorial'
                   }`}
                 >
@@ -405,22 +405,22 @@ export function ContactPage() {
                     : 'Reach out directly on WhatsApp for quick Kundli queries, love marriage guidance, or consultation scheduling.'}
                 </p>
 
-                <div className="space-y-2.5 pt-2 text-sm text-[#231936]">
+                <div className="space-y-2.5 pt-2 text-sm text-[#241937]">
                   <div className="flex items-center gap-2.5">
-                    <PhoneCall className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                    <PhoneCall className="w-4 h-4 text-[#7B5613] shrink-0" aria-hidden="true" />
                     <span className="font-semibold tabular-nums">{WHATSAPP_DISPLAY_PHONE}</span>
                   </div>
                   <div className="flex items-center gap-2.5">
-                    <Mail className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                    <Mail className="w-4 h-4 text-[#7B5613] shrink-0" aria-hidden="true" />
                     <a
                       href={`mailto:${CONTACT_EMAIL}`}
-                      className="text-xs sm:text-sm font-medium hover:text-[#9A6E1C] transition-colors break-all"
+                      className="text-xs sm:text-sm font-medium hover:text-[#7B5613] transition-colors break-all"
                     >
                       {CONTACT_EMAIL}
                     </a>
                   </div>
                   <div className="flex items-center gap-2.5">
-                    <Clock className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                    <Clock className="w-4 h-4 text-[#7B5613] shrink-0" aria-hidden="true" />
                     <span className="text-xs sm:text-sm">
                       {language === 'hi'
                         ? 'प्रातः ०८:०० से रात्रि ०९:३० (सोम–रवि)'

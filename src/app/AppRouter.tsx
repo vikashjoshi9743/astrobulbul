@@ -51,7 +51,7 @@ function RouteFallback() {
     <div
       aria-busy="true"
       aria-live="polite"
-      className="min-h-[60vh] flex items-center justify-center bg-[#FCF7ED] text-sm font-medium text-[#9A6E1C]"
+      className="min-h-[60vh] flex items-center justify-center bg-[#FCF7ED] text-sm font-medium text-[#7B5613]"
     >
       {language === 'hi' ? 'पृष्ठ लोड हो रहा है…' : 'Loading sanctuary…'}
     </div>

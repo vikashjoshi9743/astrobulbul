@@ -135,7 +135,7 @@ export function LifeSolutionsSection() {
                         className={`inline-flex items-center justify-center gap-1 min-h-[42px] px-3 py-2 rounded-full border text-xs font-semibold transition-colors whitespace-nowrap ${
                           isMiddleFeatured
                             ? 'bg-[#241937] border-[#241937] text-[#FCF7ED] hover:bg-[#4B2E8A]'
-                            : 'bg-[#FFFDF9] border-[#C89535]/40 text-[#231936] hover:border-[#4B2E8A] hover:text-[#4B2E8A]'
+                            : 'bg-[#FFFDF9] border-[#8F7448] text-[#241937] hover:border-[#4B2E8A] hover:text-[#4B2E8A]'
                         } ${isHi ? 'font-hindi' : ''}`}
                       >
                         <span>{card.exploreLabel}</span>

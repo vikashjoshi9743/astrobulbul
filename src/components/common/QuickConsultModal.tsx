@@ -84,7 +84,7 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
   return (
     <div
       onClick={onClose}
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#231936]/55"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#241937]/55"
     >
       <div
         ref={dialogRef}
@@ -93,19 +93,19 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
         aria-labelledby="quick-consult-title"
         tabIndex={-1}
         onClick={(e) => e.stopPropagation()}
-        className="relative w-full max-w-lg rounded-2xl border border-[#C89535]/40 bg-[#FCF7ED] p-6 sm:p-7 shadow-2xl max-h-[90vh] overflow-y-auto"
+        className="relative w-full max-w-lg rounded-2xl border border-[#8F7448] bg-[#FCF7ED] p-6 sm:p-7 shadow-2xl max-h-[90vh] overflow-y-auto"
       >
         <button
           type="button"
           onClick={onClose}
           aria-label={language === 'hi' ? 'बंद करें' : 'Close dialog'}
-          className="absolute top-4 right-4 inline-flex items-center justify-center min-w-[40px] min-h-[40px] rounded-full border border-[#C89535]/35 bg-[#FFFDF9] text-[#433A4B] hover:text-[#231936] hover:border-[#9A6E1C] transition-colors cursor-pointer"
+          className="absolute top-4 right-4 inline-flex items-center justify-center min-w-[40px] min-h-[40px] rounded-full border border-[#8F7448] bg-[#FFFDF9] text-[#433A4B] hover:text-[#241937] hover:border-[#7B5613] transition-colors cursor-pointer"
         >
           <X className="w-4 h-4" />
         </button>
 
         <div className="pr-10">
-          <p className="font-sanskrit text-xs text-[#B85A14] font-medium">
+          <p className="font-sanskrit text-xs text-[#9E4B0F] font-medium">
             {language === 'hi' ? 'व्यक्तिगत संवाद · सीधा परामर्श' : 'Direct Consultation With Aaradhya'}
           </p>
           <h2
@@ -120,8 +120,8 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
 
         {submitted ? (
           <div className="mt-6 py-6 text-center space-y-4">
-            <CheckCircle2 className="w-12 h-12 text-[#9A6E1C] mx-auto" aria-hidden="true" />
-            <p className="text-base font-medium text-[#231936]">
+            <CheckCircle2 className="w-12 h-12 text-[#7B5613] mx-auto" aria-hidden="true" />
+            <p className="text-base font-medium text-[#241937]">
               {language === 'hi'
                 ? `${name} जी, आपका विवरण WhatsApp पर भेजने के लिए तैयार है।`
                 : `${name}, your details are ready to send on WhatsApp.`}
@@ -151,7 +151,7 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
             {error && (
               <div
                 role="alert"
-                className="rounded-lg border border-[#B85A14]/40 bg-[#F5ECDA] px-3.5 py-2.5 text-xs sm:text-sm text-[#231936]"
+                className="rounded-lg border border-[#9E4B0F]/40 bg-[#F5ECDA] px-3.5 py-2.5 text-xs sm:text-sm text-[#241937]"
               >
                 {error}
               </div>
@@ -160,7 +160,7 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
             <div>
               <label
                 htmlFor="modal-service-select"
-                className="block text-xs font-semibold text-[#9A6E1C] mb-1.5"
+                className="block text-xs font-semibold text-[#7B5613] mb-1.5"
               >
                 {language === 'hi' ? 'परामर्श विषय' : 'Consultation Topic'}
               </label>
@@ -168,7 +168,7 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
                 id="modal-service-select"
                 value={selectedServiceId}
                 onChange={(e) => setSelectedServiceId(e.target.value)}
-                className="w-full min-h-[44px] rounded-lg border border-[#C89535]/40 bg-[#FFFDF9] px-3.5 text-base sm:text-sm text-[#231936] focus:border-[#9A6E1C] focus:outline-none"
+                className="w-full min-h-[44px] rounded-lg border border-[#8F7448] bg-[#FFFDF9] px-3.5 text-base sm:text-sm text-[#241937] focus:border-[#7B5613] focus:outline-none"
               >
                 {ASTROLOGER_SERVICES.map((item) => (
                   <option key={item.id} value={item.id}>
@@ -182,7 +182,7 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
               <div>
                 <label
                   htmlFor="modal-name"
-                  className="block text-xs font-semibold text-[#9A6E1C] mb-1.5"
+                  className="block text-xs font-semibold text-[#7B5613] mb-1.5"
                 >
                   {language === 'hi' ? 'आपका नाम *' : 'Your Name *'}
                 </label>
@@ -193,13 +193,13 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder={language === 'hi' ? 'पूरा नाम' : 'Full name'}
-                  className="w-full min-h-[44px] rounded-lg border border-[#C89535]/40 bg-[#FFFDF9] px-3.5 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178]/65 focus:border-[#9A6E1C] focus:outline-none"
+                  className="w-full min-h-[44px] rounded-lg border border-[#8F7448] bg-[#FFFDF9] px-3.5 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178]/65 focus:border-[#7B5613] focus:outline-none"
                 />
               </div>
               <div>
                 <label
                   htmlFor="modal-phone"
-                  className="block text-xs font-semibold text-[#9A6E1C] mb-1.5"
+                  className="block text-xs font-semibold text-[#7B5613] mb-1.5"
                 >
                   {language === 'hi' ? 'फ़ोन / व्हाट्सएप *' : 'Phone / WhatsApp *'}
                 </label>
@@ -212,7 +212,7 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="+91 ..."
-                  className="w-full min-h-[44px] rounded-lg border border-[#C89535]/40 bg-[#FFFDF9] px-3.5 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178]/65 focus:border-[#9A6E1C] focus:outline-none"
+                  className="w-full min-h-[44px] rounded-lg border border-[#8F7448] bg-[#FFFDF9] px-3.5 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178]/65 focus:border-[#7B5613] focus:outline-none"
                 />
               </div>
             </div>
@@ -220,7 +220,7 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
             <div>
               <label
                 htmlFor="modal-birth"
-                className="block text-xs font-semibold text-[#9A6E1C] mb-1.5"
+                className="block text-xs font-semibold text-[#7B5613] mb-1.5"
               >
                 {language === 'hi'
                   ? 'जन्म तिथि, समय एवं स्थान (वैकल्पिक)'
@@ -236,14 +236,14 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
                     ? 'जैसे: 12 अगस्त 1997, 07:15 AM, हरिद्वार'
                     : 'e.g., 12 Aug 1997, 07:15 AM, Haridwar'
                 }
-                className="w-full min-h-[44px] rounded-lg border border-[#C89535]/40 bg-[#FFFDF9] px-3.5 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178]/65 focus:border-[#9A6E1C] focus:outline-none"
+                className="w-full min-h-[44px] rounded-lg border border-[#8F7448] bg-[#FFFDF9] px-3.5 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178]/65 focus:border-[#7B5613] focus:outline-none"
               />
             </div>
 
             <div>
               <label
                 htmlFor="modal-question"
-                className="block text-xs font-semibold text-[#9A6E1C] mb-1.5"
+                className="block text-xs font-semibold text-[#7B5613] mb-1.5"
               >
                 {language === 'hi' ? 'अपनी समस्या या प्रश्न लिखें *' : 'Share Your Question *'}
               </label>
@@ -258,7 +258,7 @@ export function QuickConsultModal({ open, service, onClose }: QuickConsultModalP
                     ? 'प्रेम विवाह, रिश्ते, करियर या कुंडली से जुड़ा प्रश्न...'
                     : 'Love marriage guidance, relationship clarity, career, or Kundli question...'
                 }
-                className="w-full rounded-lg border border-[#C89535]/40 bg-[#FFFDF9] p-3.5 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178]/65 focus:border-[#9A6E1C] focus:outline-none"
+                className="w-full rounded-lg border border-[#8F7448] bg-[#FFFDF9] p-3.5 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178]/65 focus:border-[#7B5613] focus:outline-none"
               />
             </div>
 

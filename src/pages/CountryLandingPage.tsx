@@ -120,11 +120,11 @@ export function CountryLandingPage({
       <section className="py-10 bg-[#F7EFE1] border-b border-[#C89535]/25">
         <Container className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
           <div className="md:col-span-5 space-y-1.5">
-            <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#9A6E1C]">
+            <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#7B5613]">
               <Clock className="w-4 h-4 shrink-0" aria-hidden="true" />
               <span>{country.timezone}</span>
             </p>
-            <p className="text-base font-semibold text-[#231936]">{t(country.callWindow)}</p>
+            <p className="text-base font-semibold text-[#241937]">{t(country.callWindow)}</p>
             <p className="inline-flex items-center gap-1.5 text-xs font-medium text-[#1B6B46]">
               <Lock className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
               <span>{t(country.localNote)}</span>
@@ -132,7 +132,7 @@ export function CountryLandingPage({
           </div>
 
           <div className="md:col-span-7 md:pl-6 md:border-l md:border-[#C89535]/30 space-y-2">
-            <p className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#9A6E1C]">
+            <p className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#7B5613]">
               <MapPin className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
               <span>
                 {isHi ? `${t(country.countryName)} में प्रमुख शहर` : `Popular Cities Served Online Across ${country.countryName.en}`}
@@ -142,7 +142,7 @@ export function CountryLandingPage({
               {country.cities.map((city) => (
                 <span
                   key={city}
-                  className="px-3 py-1 rounded-full border border-[#C89535]/35 bg-[#FFFDF9] text-xs font-medium text-[#433A4B]"
+                  className="px-3 py-1 rounded-full border border-[#8F7448] bg-[#FFFDF9] text-xs font-medium text-[#433A4B]"
                 >
                   {city}
                 </span>
@@ -171,11 +171,11 @@ export function CountryLandingPage({
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {country.localFocusPoints.map((pt, idx) => (
               <article key={pt.title.en} className="editorial-card rounded-2xl p-6 bg-[#FFFDF9] space-y-3">
-                <span className="font-editorial text-2xl font-semibold text-[#9A6E1C] tabular-nums">
+                <span className="font-editorial text-2xl font-semibold text-[#7B5613] tabular-nums">
                   0{idx + 1}
                 </span>
                 <h3
-                  className={`text-lg font-semibold text-[#231936] leading-snug ${
+                  className={`text-lg font-semibold text-[#241937] leading-snug ${
                     isHi ? 'font-hindi' : 'font-editorial'
                   }`}
                 >
@@ -188,7 +188,7 @@ export function CountryLandingPage({
 
           <div className="flex flex-wrap items-center gap-3 pt-2">
             <Button to={ROUTES.services} variant="secondary" size="md">
-              <Sparkles className="w-4 h-4 text-[#9A6E1C]" aria-hidden="true" />
+              <Sparkles className="w-4 h-4 text-[#7B5613]" aria-hidden="true" />
               <span>{isHi ? 'सभी 9 सेवाएँ देखें' : 'Explore All 9 Readings'}</span>
             </Button>
             <Button to={ROUTES.loveMatch} variant="secondary" size="md">
@@ -217,7 +217,7 @@ export function CountryLandingPage({
             {country.faqs.map((faq) => (
               <article key={faq.q.en} className="editorial-card rounded-2xl p-6 bg-[#FFFDF9] space-y-2">
                 <h3
-                  className={`text-base sm:text-lg font-semibold text-[#231936] ${
+                  className={`text-base sm:text-lg font-semibold text-[#241937] ${
                     isHi ? 'font-hindi' : 'font-editorial'
                   }`}
                 >
@@ -236,13 +236,13 @@ export function CountryLandingPage({
       <section className="py-10 sm:py-12 bg-[#FCF7ED]">
         <Container className="space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#9A6E1C]">
+            <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#7B5613]">
               <Globe2 className="w-4 h-4 shrink-0" aria-hidden="true" />
               <span>{isHi ? 'अन्य देश जहाँ हमारी सेवाएँ उपलब्ध हैं' : 'Other Regions We Serve Privately'}</span>
             </p>
             <Link
               to={ROUTES.locations}
-              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#231936] hover:text-[#9A6E1C] underline underline-offset-4 decoration-[#C89535]/60 transition-colors whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#241937] hover:text-[#7B5613] underline underline-offset-4 decoration-[#C89535]/60 transition-colors whitespace-nowrap"
             >
               <span>{isHi ? 'सभी २८ देश व ११३ शहर देखें' : 'View All 28 Countries & 113 Cities'}</span>
               <ArrowRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
@@ -253,7 +253,7 @@ export function CountryLandingPage({
               <Link
                 key={m.slug}
                 to={m.path}
-                className="editorial-card rounded-xl px-4 py-3 bg-[#FFFDF9] flex items-center justify-between gap-2 text-xs sm:text-sm font-medium text-[#231936] hover:border-[#C89535] hover:text-[#9A6E1C] transition-colors"
+                className="editorial-card rounded-xl px-4 py-3 bg-[#FFFDF9] flex items-center justify-between gap-2 text-xs sm:text-sm font-medium text-[#241937] hover:border-[#C89535] hover:text-[#7B5613] transition-colors"
               >
                 <span className="truncate">{t(m.countryName)}</span>
                 <ArrowRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />

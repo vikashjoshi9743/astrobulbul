@@ -137,9 +137,9 @@ export function PrivacyPolicyPage() {
 
       <section className="py-8 sm:py-10 lg:py-20 bg-[#FCF7ED] border-b border-[#C89535]/25">
         <Container className="max-w-4xl space-y-6">
-          <div className="rounded-2xl border border-[#C89535]/35 bg-[#F7EFE1] p-5 sm:p-6 flex items-start gap-3.5">
+          <div className="rounded-2xl border border-[#8F7448] bg-[#F7EFE1] p-5 sm:p-6 flex items-start gap-3.5">
             <ShieldCheck className="w-5 h-5 text-[#1B6B46] shrink-0 mt-0.5" aria-hidden="true" />
-            <p className="text-xs sm:text-sm text-[#231936] leading-[1.68]">
+            <p className="text-xs sm:text-sm text-[#241937] leading-[1.68]">
               {language === 'hi'
                 ? 'सरल शब्दों में: आपकी जानकारी केवल एस्ट्रो आराध्या द्वारा आपके परामर्श हेतु पढ़ी जाती है। कोई स्पैम कॉल नहीं, कोई डेटा बिक्री नहीं, और अनुरोध पर आपका सारा रिकॉर्ड तुरंत हटा दिया जाता है।'
                 : 'In plain words: only Astro Aaradhya reads your consultation request. Zero spam, zero data selling, zero sharing with family or advertisers, and complete deletion whenever you ask.'}
@@ -150,7 +150,7 @@ export function PrivacyPolicyPage() {
             {POLICY_SECTIONS.map((sec) => (
               <article key={sec.id} className="editorial-card rounded-2xl p-6 sm:p-7 bg-[#FFFDF9] space-y-2.5">
                 <h2
-                  className={`text-lg sm:text-xl font-semibold text-[#231936] ${
+                  className={`text-lg sm:text-xl font-semibold text-[#241937] ${
                     language === 'hi' ? 'font-hindi' : 'font-editorial'
                   }`}
                 >
@@ -164,7 +164,7 @@ export function PrivacyPolicyPage() {
           {/* Contact & Grievance Officer Card */}
           <div className="editorial-card rounded-2xl p-6 sm:p-7 bg-[#F7EFE1] space-y-4">
             <h2
-              className={`text-lg sm:text-xl font-semibold text-[#231936] ${
+              className={`text-lg sm:text-xl font-semibold text-[#241937] ${
                 language === 'hi' ? 'font-hindi' : 'font-editorial'
               }`}
             >
@@ -177,7 +177,7 @@ export function PrivacyPolicyPage() {
                 ? 'इस नीति या अपने डेटा से जुड़े किसी भी प्रश्न अथवा हटाने के अनुरोध के लिए संपर्क करें:'
                 : 'For any questions about this policy or to request deletion of your shared information, please contact:'}
             </p>
-            <div className="space-y-2 text-sm text-[#231936]">
+            <div className="space-y-2 text-sm text-[#241937]">
               <p className="flex items-center gap-2.5">
                 <MessageCircle className="w-4 h-4 text-[#1B6B46] shrink-0" aria-hidden="true" />
                 <a
@@ -190,24 +190,24 @@ export function PrivacyPolicyPage() {
                 </a>
               </p>
               <p className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                <Mail className="w-4 h-4 text-[#7B5613] shrink-0" aria-hidden="true" />
                 <a
                   href={`mailto:${CONTACT_EMAIL}`}
-                  className="font-medium hover:text-[#9A6E1C] transition-colors break-all"
+                  className="font-medium hover:text-[#7B5613] transition-colors break-all"
                 >
                   {CONTACT_EMAIL}
                 </a>
               </p>
               <p className="flex items-center gap-2.5 text-xs sm:text-sm text-[#433A4B]">
-                <Lock className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                <Lock className="w-4 h-4 text-[#7B5613] shrink-0" aria-hidden="true" />
                 <span>{t(SERVICE_REGION)}</span>
               </p>
             </div>
             <div className="pt-2 flex flex-wrap gap-4 text-xs sm:text-sm font-medium">
-              <Link to={ROUTES.terms} className="text-[#9A6E1C] underline underline-offset-4 hover:text-[#231936]">
+              <Link to={ROUTES.terms} className="text-[#7B5613] underline underline-offset-4 hover:text-[#241937]">
                 {language === 'hi' ? 'नियम व अस्वीकरण देखें' : 'Read Terms & Disclaimer'}
               </Link>
-              <Link to={ROUTES.privacyFaq} className="text-[#9A6E1C] underline underline-offset-4 hover:text-[#231936]">
+              <Link to={ROUTES.privacyFaq} className="text-[#7B5613] underline underline-offset-4 hover:text-[#241937]">
                 {language === 'hi' ? 'महिला सुरक्षा व FAQ देखें' : 'Visit Privacy & FAQ'}
               </Link>
             </div>

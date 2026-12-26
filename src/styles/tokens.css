@@ -1,30 +1,43 @@
 :root {
-  /* Color Palette — DIVINE UNIVERSE (Warm Ivory & Sacred Gold Editorial) */
+  /* Color Palette — ASTRO AARADHYA (Deep Plum, Royal Violet, Ivory & Accessible Antique Gold) */
   --color-cream-canvas: #FCF7ED;
   --color-cream-soft: #F5ECDA;
   --color-paper-white: #FFFDF9;
-  --color-plum-ink: #231936;
+  --color-plum-ink: #241937;
   --color-plum-cta: #241937;
+  --color-plum-deep: #1E1430;
   --color-body-ink: #433A4B;
   --color-muted-ink: #6E6178;
   --color-divine-gold: #C89535;
-  --color-divine-gold-deep: #9A6E1C;
-  --color-saffron-ink: #B85A14;
+  /* WCAG AA >= 4.5:1 against #FCF7ED (6.18:1), #F7EFE1 (5.78:1), #F5ECDA (5.62:1) */
+  --color-divine-gold-deep: #7B5613;
+  /* WCAG AA >= 4.5:1 against #FCF7ED (5.67:1), #F7EFE1 (5.30:1), #FFFDF9 (5.96:1) */
+  --color-saffron-ink: #9E4B0F;
   --color-royal-violet: #4B2E8A;
   --color-royal-mauve: #7C5C78;
   --color-royal-gold: #B58B34;
+  --color-forest-cta: #1B6B46;
+  --color-focus-ring: #92671B;
 
   /* Surfaces & Hairlines */
   --surface-card: #FFFDF9;
   --surface-tint: #F7EFE1;
   --border-gold-subtle: rgba(200, 149, 53, 0.28);
   --border-gold-glow: rgba(200, 149, 53, 0.55);
+  /* WCAG AA >= 3:1 UI component boundary on #FCF7ED (4.13:1) and #F7EFE1 (3.86:1) */
+  --border-control: #8F7448;
 
-  /* Typography */
-  --font-display: 'Playfair Display', 'Cinzel', 'Noto Serif Devanagari', Georgia, serif;
+  /* 4-Level Elevation System */
+  --shadow-e1: 0 4px 16px -8px rgba(36, 25, 55, 0.14);
+  --shadow-e2: 0 10px 24px -10px rgba(36, 25, 55, 0.24);
+  --shadow-e3: 0 18px 40px -16px rgba(36, 25, 55, 0.30);
+  --shadow-e4: 0 28px 60px -20px rgba(36, 25, 55, 0.42);
+
+  /* Typography — Consolidated to Playfair Display, Inter & Noto Sans Devanagari */
+  --font-display: 'Playfair Display', 'Noto Sans Devanagari', Georgia, serif;
   --font-sans: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
-  --font-hindi: 'Noto Sans Devanagari', 'Inter', sans-serif;
-  --font-sanskrit: 'Noto Serif Devanagari', 'Cinzel', serif;
+  --font-hindi: 'Noto Sans Devanagari', 'Inter', system-ui, sans-serif;
+  --font-sanskrit: 'Noto Sans Devanagari', 'Playfair Display', Georgia, serif;
 
   /* Motion */
   --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);

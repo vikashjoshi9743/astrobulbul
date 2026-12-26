@@ -70,22 +70,22 @@ export function PanchangPage() {
           <div className="editorial-card rounded-2xl p-6 sm:p-8">
             <div className="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-[#C89535]/25">
               <div className="flex items-center gap-3">
-                <Calendar className="w-5 h-5 text-[#9A6E1C]" aria-hidden="true" />
-                <span className="text-base sm:text-lg font-semibold text-[#231936]">
+                <Calendar className="w-5 h-5 text-[#7B5613]" aria-hidden="true" />
+                <span className="text-base sm:text-lg font-semibold text-[#241937]">
                   {formattedDate}
                 </span>
               </div>
-              <span className="text-xs sm:text-sm text-[#B85A14] font-semibold">
+              <span className="text-xs sm:text-sm text-[#9E4B0F] font-semibold">
                 {t(todayGuide.vara)} · {t(todayGuide.graha)}
               </span>
             </div>
 
             <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
               <div className="rounded-xl border border-[#C89535]/30 bg-[#F7EFE1] p-4">
-                <p className="text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C]">
+                <p className="text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613]">
                   {language === 'hi' ? 'पक्ष एवं तिथि (चन्द्र कला)' : 'Lunar Paksha & Tithi'}
                 </p>
-                <p className="mt-1.5 text-base font-semibold text-[#231936] tabular-nums">
+                <p className="mt-1.5 text-base font-semibold text-[#241937] tabular-nums">
                   {isShukla
                     ? language === 'hi'
                       ? `शुक्ल पक्ष · तिथि ${pakshaTithiNum}`
@@ -97,37 +97,37 @@ export function PanchangPage() {
               </div>
 
               <div className="rounded-xl border border-[#C89535]/30 bg-[#F7EFE1] p-4">
-                <p className="text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C]">
+                <p className="text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613]">
                   {language === 'hi' ? 'आज की ग्रह ऊर्जा' : 'Planetary Focus'}
                 </p>
-                <p className="mt-1.5 text-base font-semibold text-[#231936]">
+                <p className="mt-1.5 text-base font-semibold text-[#241937]">
                   {t(todayGuide.deity)}
                 </p>
               </div>
 
               <div className="rounded-xl border border-[#C89535]/30 bg-[#F7EFE1] p-4">
-                <p className="text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] flex items-center gap-1.5">
-                  <Sun className="w-3.5 h-3.5 text-[#9A6E1C]" aria-hidden="true" />
+                <p className="text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613] flex items-center gap-1.5">
+                  <Sun className="w-3.5 h-3.5 text-[#7B5613]" aria-hidden="true" />
                   <span>{language === 'hi' ? 'अभिजित मुहूर्त (शुभ)' : 'Abhijit Muhurta'}</span>
                 </p>
-                <p className="mt-1.5 text-base font-semibold text-[#231936] tabular-nums">
+                <p className="mt-1.5 text-base font-semibold text-[#241937] tabular-nums">
                   {todayGuide.abhijitWindow}
                 </p>
               </div>
 
               <div className="rounded-xl border border-[#C89535]/30 bg-[#F7EFE1] p-4">
-                <p className="text-xs font-semibold uppercase tracking-[0.06em] text-[#B85A14] flex items-center gap-1.5">
-                  <Clock className="w-3.5 h-3.5 text-[#B85A14]" aria-hidden="true" />
+                <p className="text-xs font-semibold uppercase tracking-[0.06em] text-[#9E4B0F] flex items-center gap-1.5">
+                  <Clock className="w-3.5 h-3.5 text-[#9E4B0F]" aria-hidden="true" />
                   <span>{language === 'hi' ? 'राहुकाल (वर्जित समय)' : 'Rahukaal Window'}</span>
                 </p>
-                <p className="mt-1.5 text-base font-semibold text-[#231936] tabular-nums">
+                <p className="mt-1.5 text-base font-semibold text-[#241937] tabular-nums">
                   {todayGuide.rahukaal}
                 </p>
               </div>
             </div>
 
             <p className="mt-5 text-sm text-[#433A4B]">
-              <strong className="text-[#9A6E1C] font-semibold">
+              <strong className="text-[#7B5613] font-semibold">
                 {language === 'hi' ? 'आज का शुभ संकल्प: ' : 'Today’s Auspicious Focus: '}
               </strong>
               {t(todayGuide.auspiciousFocus)}
@@ -149,7 +149,7 @@ export function PanchangPage() {
           <div className="mt-10 editorial-card rounded-2xl overflow-hidden">
             <div className="px-6 py-4 border-b border-[#C89535]/25 bg-[#F7EFE1]">
               <h2
-                className={`text-lg font-semibold text-[#231936] ${
+                className={`text-lg font-semibold text-[#241937] ${
                   language === 'hi' ? 'font-hindi' : 'font-editorial'
                 }`}
               >
@@ -162,7 +162,7 @@ export function PanchangPage() {
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse text-sm">
                 <thead>
-                  <tr className="border-b border-[#C89535]/20 text-xs uppercase tracking-[0.06em] text-[#9A6E1C]">
+                  <tr className="border-b border-[#C89535]/20 text-xs uppercase tracking-[0.06em] text-[#7B5613]">
                     <th className="py-3.5 px-5 font-semibold">
                       {language === 'hi' ? 'वार' : 'Vara'}
                     </th>
@@ -188,18 +188,18 @@ export function PanchangPage() {
                         key={row.weekdayIndex}
                         className={
                           isToday
-                            ? 'bg-[#F5ECDA] text-[#231936] font-medium'
+                            ? 'bg-[#F5ECDA] text-[#241937] font-medium'
                             : 'text-[#433A4B] hover:bg-[#FCF7ED]'
                         }
                       >
-                        <td className="py-3.5 px-5 font-semibold text-[#231936] whitespace-nowrap">
+                        <td className="py-3.5 px-5 font-semibold text-[#241937] whitespace-nowrap">
                           {t(row.vara)}
                         </td>
-                        <td className="py-3.5 px-5 font-medium text-[#9A6E1C] whitespace-nowrap">
+                        <td className="py-3.5 px-5 font-medium text-[#7B5613] whitespace-nowrap">
                           {t(row.graha)}
                         </td>
                         <td className="py-3.5 px-5 whitespace-nowrap">{t(row.deity)}</td>
-                        <td className="py-3.5 px-5 tabular-nums whitespace-nowrap font-medium text-[#B85A14]">
+                        <td className="py-3.5 px-5 tabular-nums whitespace-nowrap font-medium text-[#9E4B0F]">
                           {row.rahukaal}
                         </td>
                         <td className="py-3.5 px-5">{t(row.auspiciousFocus)}</td>

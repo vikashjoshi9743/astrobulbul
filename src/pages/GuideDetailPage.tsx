@@ -109,7 +109,7 @@ export function GuideDetailPage() {
           {guide.sections.map((section) => (
             <section key={section.heading.en} className="space-y-3">
               <h2
-                className={`text-xl sm:text-2xl font-semibold text-[#231936] leading-snug ${
+                className={`text-xl sm:text-2xl font-semibold text-[#241937] leading-snug ${
                   isHi ? 'font-hindi' : 'font-editorial'
                 }`}
               >
@@ -125,11 +125,11 @@ export function GuideDetailPage() {
 
           {/* Article FAQ Callout */}
           <section className="editorial-card rounded-2xl p-6 sm:p-7 bg-[#F7EFE1] space-y-2.5">
-            <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9A6E1C]">
+            <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#7B5613]">
               {isHi ? 'प्रमुख प्रश्न' : 'QUICK FAQ'}
             </p>
             <h3
-              className={`text-lg font-semibold text-[#231936] ${
+              className={`text-lg font-semibold text-[#241937] ${
                 isHi ? 'font-hindi' : 'font-editorial'
               }`}
             >
@@ -139,12 +139,12 @@ export function GuideDetailPage() {
           </section>
 
           {/* Calm Next Step CTA */}
-          <div className="rounded-2xl border border-[#C89535]/40 bg-[#FFFDF9] p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="rounded-2xl border border-[#8F7448] bg-[#FFFDF9] p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="space-y-1">
               <p className="text-xs font-semibold text-[#1B6B46]">
                 {isHi ? 'गोपनीय महिला परामर्श · विवरण कॉल पर तय' : 'Private Woman-to-Woman Reading · Details on call'}
               </p>
-              <p className="text-sm font-semibold text-[#231936]">{t(guide.relatedServiceLabel)}</p>
+              <p className="text-sm font-semibold text-[#241937]">{t(guide.relatedServiceLabel)}</p>
             </div>
             <div className="flex flex-wrap items-center gap-2.5 shrink-0">
               <Button to={guide.relatedServicePath} variant="primary" size="md">
@@ -171,7 +171,7 @@ export function GuideDetailPage() {
 
           <Link
             to={ROUTES.guides}
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-[#9A6E1C] hover:text-[#231936] transition-colors"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-[#7B5613] hover:text-[#241937] transition-colors"
           >
             <ArrowLeft className="w-4 h-4 shrink-0" aria-hidden="true" />
             <span>{isHi ? 'सभी गाइड्स पर वापस जाएँ' : 'Back to All Guides'}</span>
@@ -182,7 +182,7 @@ export function GuideDetailPage() {
       {/* Related Guides */}
       <section className="py-12 bg-[#F7EFE1]">
         <Container className="max-w-5xl space-y-5">
-          <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9A6E1C]">
+          <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#7B5613]">
             {isHi ? 'संबंधित अध्ययन' : 'CONTINUE READING'}
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -193,9 +193,9 @@ export function GuideDetailPage() {
                 className="editorial-card rounded-2xl p-5 bg-[#FFFDF9] flex flex-col justify-between gap-3 hover:border-[#C89535] transition-colors"
               >
                 <div>
-                  <p className="text-[11px] font-medium text-[#9A6E1C]">{t(rg.clusterLabel)}</p>
+                  <p className="text-[11px] font-medium text-[#7B5613]">{t(rg.clusterLabel)}</p>
                   <h3
-                    className={`mt-1 text-base font-semibold text-[#231936] leading-snug ${
+                    className={`mt-1 text-base font-semibold text-[#241937] leading-snug ${
                       isHi ? 'font-hindi' : 'font-editorial'
                     }`}
                   >

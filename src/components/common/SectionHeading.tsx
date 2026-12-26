@@ -24,17 +24,17 @@ export function SectionHeading({
   return (
     <div className={`flex flex-col max-w-3xl ${alignClasses} ${className}`}>
       {(showSanskrit || kicker) && (
-        <div className="mb-3 flex flex-wrap items-center gap-2.5 text-xs sm:text-[13px] tracking-[0.08em] text-[#9A6E1C]">
+        <div className="mb-3 flex flex-wrap items-center gap-2.5 text-xs sm:text-[13px] tracking-[0.08em] text-[#7B5613]">
           <span aria-hidden="true" className="h-px w-6 bg-[#C89535]/70" />
           {showSanskrit && (
-            <span className="font-sanskrit text-sm text-[#B85A14] font-medium">{sanskritLabel}</span>
+            <span className="font-sanskrit text-sm text-[#9E4B0F] font-medium">{sanskritLabel}</span>
           )}
           {showSanskrit && kicker && (
-            <span aria-hidden="true" className="text-[#9A6E1C]/60">
+            <span aria-hidden="true" className="text-[#7B5613]/60">
               ·
             </span>
           )}
-          {kicker && <span className="font-semibold uppercase tracking-[0.12em] text-[#9A6E1C]">{kicker}</span>}
+          {kicker && <span className="font-semibold uppercase tracking-[0.12em] text-[#7B5613]">{kicker}</span>}
         </div>
       )}
 

@@ -53,14 +53,14 @@ export function FaqAccordionSection({ background = 'cream' }: FaqAccordionSectio
                   className="w-full px-6 py-5 flex items-center justify-between gap-4 text-left cursor-pointer hover:bg-[#F7EFE1]/60 transition-colors"
                 >
                   <span
-                    className={`text-base sm:text-[17px] font-semibold text-[#231936] leading-snug ${
+                    className={`text-base sm:text-[17px] font-semibold text-[#241937] leading-snug ${
                       language === 'hi' ? 'font-hindi' : 'font-editorial'
                     }`}
                   >
                     {t(faq.question)}
                   </span>
                   <ChevronDown
-                    className={`w-5 h-5 text-[#9A6E1C] shrink-0 transition-transform duration-200 ${
+                    className={`w-5 h-5 text-[#7B5613] shrink-0 transition-transform duration-200 ${
                       isOpen ? 'rotate-180' : ''
                     }`}
                     aria-hidden="true"

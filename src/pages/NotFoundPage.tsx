@@ -24,10 +24,10 @@ export function NotFoundPage() {
     <section className="py-20 sm:py-28 flex items-center min-h-[calc(100vh-12rem)] supports-[height:100dvh]:min-h-[calc(100dvh-12rem)] bg-[#FCF7ED]">
       <Container>
         <div className="max-w-2xl mx-auto editorial-card rounded-2xl p-8 sm:p-12 text-center flex flex-col items-center">
-          <p className="font-sanskrit text-base font-medium text-[#B85A14]">
+          <p className="font-sanskrit text-base font-medium text-[#9E4B0F]">
             {SITE_COPY.notFound.sanskrit}
           </p>
-          <p className="mt-2 font-editorial text-6xl sm:text-7xl font-semibold tracking-[0.06em] text-[#9A6E1C] tabular-nums">
+          <p className="mt-2 font-editorial text-6xl sm:text-7xl font-semibold tracking-[0.06em] text-[#7B5613] tabular-nums">
             {SITE_COPY.notFound.code}
           </p>
           <h1

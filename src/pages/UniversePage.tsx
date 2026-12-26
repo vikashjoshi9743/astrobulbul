@@ -147,7 +147,7 @@ export function UniversePage() {
               <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
             </Button>
             <Button to={ROUTES.sanatan} variant="secondary" size="lg">
-              <Sparkles className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+              <Sparkles className="w-4 h-4 text-[#7B5613] shrink-0" aria-hidden="true" />
               <span>{language === 'hi' ? 'ज्योतिष उपाय व मंत्र' : 'Readings & Mantras'}</span>
             </Button>
           </>
@@ -195,18 +195,18 @@ export function UniversePage() {
                         className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                       />
                     ) : (
-                      <div className="flex h-full w-full items-center justify-center bg-[#F5ECDA] text-sm font-medium text-[#231936]">
+                      <div className="flex h-full w-full items-center justify-center bg-[#F5ECDA] text-sm font-medium text-[#241937]">
                         {t(chapter.title)}
                       </div>
                     )}
                   </div>
 
                   <div className="p-6 pb-4">
-                    <p className="font-sanskrit text-sm font-medium text-[#B85A14]">
+                    <p className="font-sanskrit text-sm font-medium text-[#9E4B0F]">
                       {chapter.sanskrit}
                     </p>
                     <h3
-                      className={`mt-2 text-xl font-semibold text-[#231936] group-hover:text-[#9A6E1C] transition-colors ${
+                      className={`mt-2 text-xl font-semibold text-[#241937] group-hover:text-[#7B5613] transition-colors ${
                         language === 'hi' ? 'font-hindi leading-[1.35]' : 'font-editorial'
                       }`}
                     >
@@ -225,7 +225,7 @@ export function UniversePage() {
                 <div className="mx-6 mb-5 pt-4 border-t border-[#C89535]/20 flex items-center justify-end">
                   <Link
                     to={chapter.route}
-                    className="inline-flex items-center gap-1.5 min-h-[40px] text-xs font-semibold text-[#241937] hover:text-[#9A6E1C] whitespace-nowrap shrink-0 transition-colors"
+                    className="inline-flex items-center gap-1.5 min-h-[40px] text-xs font-semibold text-[#241937] hover:text-[#7B5613] whitespace-nowrap shrink-0 transition-colors"
                   >
                     <span>{t(chapter.cta)}</span>
                     <ArrowRight
@@ -241,7 +241,7 @@ export function UniversePage() {
           {/* Sacred Cosmology Summary Panel */}
           <div className="editorial-card rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
             <div className="space-y-2 max-w-2xl">
-              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#9A6E1C]">
+              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#7B5613]">
                 <Compass className="w-4 h-4 shrink-0" aria-hidden="true" />
                 <span>
                   {language === 'hi'
@@ -250,7 +250,7 @@ export function UniversePage() {
                 </span>
               </div>
               <h3
-                className={`text-xl sm:text-2xl font-semibold text-[#231936] ${
+                className={`text-xl sm:text-2xl font-semibold text-[#241937] ${
                   language === 'hi' ? 'font-hindi' : 'font-editorial'
                 }`}
               >

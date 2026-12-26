@@ -245,7 +245,7 @@ export function KeepsakeRoadmapPreview() {
                   className={`min-h-[40px] px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap cursor-pointer transition-colors ${
                     selected
                       ? 'bg-[#241937] text-[#FCF7ED]'
-                      : 'bg-[#FFFDF9] text-[#433A4B] border border-[#C89535]/35 hover:text-[#231936]'
+                      : 'bg-[#FFFDF9] text-[#433A4B] border border-[#8F7448] hover:text-[#241937]'
                   } ${isHi ? 'font-hindi' : ''}`}
                 >
                   {t(tab.label)}
@@ -256,7 +256,7 @@ export function KeepsakeRoadmapPreview() {
         </div>
 
         {/* Editorial Frosted Keepsake Letter Preview */}
-        <div className="relative rounded-3xl border border-[#C89535]/45 bg-[#FFFDF9] shadow-[0_24px_54px_-32px_rgba(35,25,54,0.28)] overflow-hidden">
+        <div className="relative rounded-3xl border border-[#8F7448] bg-[#FFFDF9] shadow-[0_24px_54px_-32px_rgba(35,25,54,0.28)] overflow-hidden">
           {/* Top Royal Plum Letterhead Strip */}
           <div className="bg-[#241937] text-[#FCF7ED] px-6 sm:px-9 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div className="space-y-1">
@@ -291,7 +291,7 @@ export function KeepsakeRoadmapPreview() {
                   className="rounded-2xl border border-[#C89535]/25 bg-[#FCF7ED] p-5 space-y-3"
                 >
                   <h4
-                    className={`text-base sm:text-lg font-semibold text-[#231936] ${
+                    className={`text-base sm:text-lg font-semibold text-[#241937] ${
                       isHi ? 'font-hindi' : 'font-editorial'
                     }`}
                   >
@@ -330,11 +330,11 @@ export function KeepsakeRoadmapPreview() {
             {/* Bottom Habits + CTA Bar */}
             <div className="rounded-2xl border border-[#C89535]/30 bg-[#F7EFE1] p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
               <div className="space-y-3">
-                <p className={`inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.08em] text-[#9A6E1C] ${isHi ? 'font-hindi' : ''}`}>
+                <p className={`inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.08em] text-[#7B5613] ${isHi ? 'font-hindi' : ''}`}>
                   <Sparkles className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                   <span>{t(activeTab.habitsHeading)}</span>
                 </p>
-                <ul className={`grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs sm:text-sm text-[#231936] ${isHi ? 'font-hindi' : ''}`}>
+                <ul className={`grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs sm:text-sm text-[#241937] ${isHi ? 'font-hindi' : ''}`}>
                   {activeTab.habits.map((habit) => (
                     <li
                       key={habit.en}

@@ -47,26 +47,26 @@ export function Breadcrumbs({ items, className = '' }: BreadcrumbsProps) {
       <StructuredData id={schemaId} data={breadcrumbSchema} />
       <nav
         aria-label="Breadcrumb"
-        className={`flex flex-wrap items-center gap-1.5 text-xs text-[#6E6178] ${className}`}
+        className={`flex flex-wrap items-center gap-1 -my-2 text-xs text-[#6E6178] ${className}`}
       >
         {items.map((item, idx) => {
           const isLast = idx === items.length - 1;
           return (
-            <span key={`${item.label}-${idx}`} className="inline-flex items-center gap-1.5">
+            <span key={`${item.label}-${idx}`} className="inline-flex items-center gap-1">
               {idx > 0 && (
                 <ChevronRight className="w-3 h-3 text-[#C89535] shrink-0" aria-hidden="true" />
               )}
               {item.to && !isLast ? (
                 <Link
                   to={item.to}
-                  className="hover:text-[#9A6E1C] transition-colors whitespace-nowrap"
+                  className="inline-flex items-center justify-center min-h-[44px] min-w-[44px] px-1.5 -mx-1.5 py-2 hover:text-[#7B5613] transition-colors whitespace-nowrap"
                 >
                   {item.label}
                 </Link>
               ) : (
                 <span
                   aria-current={isLast ? 'page' : undefined}
-                  className="text-[#231936] font-medium truncate max-w-[220px] sm:max-w-[340px]"
+                  className="inline-flex items-center min-h-[44px] text-[#241937] font-medium truncate max-w-[220px] sm:max-w-[340px]"
                 >
                   {item.label}
                 </span>

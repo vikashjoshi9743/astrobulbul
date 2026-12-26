@@ -179,7 +179,7 @@ export function LocationsPage() {
                 className={`min-h-[40px] px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap cursor-pointer transition-colors ${
                   activeRegion === 'all'
                     ? 'bg-[#241937] text-[#FCF7ED]'
-                    : 'bg-[#FFFDF9] text-[#433A4B] border border-[#C89535]/35 hover:text-[#231936]'
+                    : 'bg-[#FFFDF9] text-[#433A4B] border border-[#8F7448] hover:text-[#241937]'
                 }`}
               >
                 {isHi ? `सभी क्षेत्र (${TOTAL_GLOBAL_COUNTRIES})` : `All Regions (${TOTAL_GLOBAL_COUNTRIES})`}
@@ -197,7 +197,7 @@ export function LocationsPage() {
                     className={`min-h-[40px] px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap cursor-pointer transition-colors ${
                       selected
                         ? 'bg-[#241937] text-[#FCF7ED]'
-                        : 'bg-[#FFFDF9] text-[#433A4B] border border-[#C89535]/35 hover:text-[#231936]'
+                        : 'bg-[#FFFDF9] text-[#433A4B] border border-[#8F7448] hover:text-[#241937]'
                     }`}
                   >
                     {t(region.tabLabel)}
@@ -208,7 +208,7 @@ export function LocationsPage() {
 
             <div className="relative w-full lg:w-72 shrink-0">
               <Search
-                className="w-4 h-4 text-[#9A6E1C] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+                className="w-4 h-4 text-[#7B5613] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
                 aria-hidden="true"
               />
               <input
@@ -217,7 +217,7 @@ export function LocationsPage() {
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder={isHi ? 'शहर या देश खोजें…' : 'Search city or country…'}
                 aria-label={isHi ? 'शहर या देश खोजें' : 'Search city or country'}
-                className="w-full min-h-[42px] pl-10 pr-4 rounded-full border border-[#C89535]/45 bg-[#FFFDF9] text-base sm:text-sm text-[#231936] placeholder:text-[#7B6E86] focus:outline-none focus:ring-2 focus:ring-[#C89535]"
+                className="w-full min-h-[42px] pl-10 pr-4 rounded-full border border-[#8F7448] bg-[#FFFDF9] text-base sm:text-sm text-[#241937] placeholder:text-[#7B6E86] focus:outline-none focus:ring-2 focus:ring-[#C89535]"
               />
             </div>
           </div>
@@ -280,22 +280,22 @@ export function LocationsPage() {
                         <div className="flex flex-wrap items-start justify-between gap-3 pb-3 border-b border-[#C89535]/20">
                           <div>
                             <h3
-                              className={`text-xl font-semibold text-[#231936] flex items-center gap-2 ${
+                              className={`text-xl font-semibold text-[#241937] flex items-center gap-2 ${
                                 isHi ? 'font-hindi' : 'font-editorial'
                               }`}
                             >
-                              <Globe2 className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                              <Globe2 className="w-4 h-4 text-[#7B5613] shrink-0" aria-hidden="true" />
                               <span>{t(country.countryName)}</span>
                             </h3>
                             <p className="mt-1 inline-flex items-center gap-1.5 text-xs font-medium text-[#6E6178]">
-                              <Clock className="w-3.5 h-3.5 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                              <Clock className="w-3.5 h-3.5 text-[#7B5613] shrink-0" aria-hidden="true" />
                               <span>
                                 {country.timezone} · {t(country.callWindow)}
                               </span>
                             </p>
                           </div>
 
-                          <span className="text-[11px] font-semibold tracking-[0.08em] text-[#9A6E1C] uppercase">
+                          <span className="text-[11px] font-semibold tracking-[0.08em] text-[#7B5613] uppercase">
                             {country.cities.length} {country.cities.length === 1 ? (isHi ? 'प्रमुख क्षेत्र' : 'Hub') : (isHi ? 'प्रमुख शहर' : 'Cities')}
                           </span>
                         </div>
@@ -305,7 +305,7 @@ export function LocationsPage() {
                         </p>
 
                         <div className="space-y-2">
-                          <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.08em] text-[#9A6E1C]">
+                          <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.08em] text-[#7B5613]">
                             <MapPin className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                             <span>{isHi ? 'मुख्य सेवा शहर' : 'Featured Cities & Areas'}</span>
                           </p>

@@ -131,9 +131,9 @@ export function TermsDisclaimerPage() {
 
       <section className="py-8 sm:py-10 lg:py-20 bg-[#FCF7ED] border-b border-[#C89535]/25">
         <Container className="max-w-4xl space-y-6">
-          <div className="rounded-2xl border border-[#C89535]/35 bg-[#F7EFE1] p-5 sm:p-6 flex items-start gap-3.5">
-            <AlertCircle className="w-5 h-5 text-[#B85A14] shrink-0 mt-0.5" aria-hidden="true" />
-            <p className="text-xs sm:text-sm text-[#231936] leading-[1.68]">
+          <div className="rounded-2xl border border-[#8F7448] bg-[#F7EFE1] p-5 sm:p-6 flex items-start gap-3.5">
+            <AlertCircle className="w-5 h-5 text-[#9E4B0F] shrink-0 mt-0.5" aria-hidden="true" />
+            <p className="text-xs sm:text-sm text-[#241937] leading-[1.68]">
               {language === 'hi'
                 ? 'महत्वपूर्ण सूचना: ज्योतिष केवल आध्यात्मिक व भावनात्मक स्पष्टता के लिए मार्गदर्शन है। यह मेडिकल, कानूनी या वित्तीय सलाह नहीं है और न ही यहाँ किसी डरावने उपाय या चमत्कारिक गारंटी का दावा किया जाता है।'
                 : 'Important Notice: Astrology consultations provide spiritual perspective and personal reflection—not medical, legal, psychological, or financial advice, and never guaranteed outcomes or fear-based claims.'}
@@ -144,7 +144,7 @@ export function TermsDisclaimerPage() {
             {TERMS_SECTIONS.map((sec) => (
               <article key={sec.id} className="editorial-card rounded-2xl p-6 sm:p-7 bg-[#FFFDF9] space-y-2.5">
                 <h2
-                  className={`text-lg sm:text-xl font-semibold text-[#231936] ${
+                  className={`text-lg sm:text-xl font-semibold text-[#241937] ${
                     language === 'hi' ? 'font-hindi' : 'font-editorial'
                   }`}
                 >
@@ -156,11 +156,11 @@ export function TermsDisclaimerPage() {
           </div>
 
           <div className="editorial-card rounded-2xl p-6 sm:p-7 bg-[#F7EFE1] space-y-4">
-            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#9A6E1C]">
+            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#7B5613]">
               <Scale className="w-4 h-4 shrink-0" aria-hidden="true" />
               <span>{language === 'hi' ? 'संपर्क जानकारी' : 'Contact Information'}</span>
             </div>
-            <div className="space-y-2 text-sm text-[#231936]">
+            <div className="space-y-2 text-sm text-[#241937]">
               <p className="flex items-center gap-2.5">
                 <MessageCircle className="w-4 h-4 text-[#1B6B46] shrink-0" aria-hidden="true" />
                 <a
@@ -173,10 +173,10 @@ export function TermsDisclaimerPage() {
                 </a>
               </p>
               <p className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                <Mail className="w-4 h-4 text-[#7B5613] shrink-0" aria-hidden="true" />
                 <a
                   href={`mailto:${CONTACT_EMAIL}`}
-                  className="font-medium hover:text-[#9A6E1C] transition-colors break-all"
+                  className="font-medium hover:text-[#7B5613] transition-colors break-all"
                 >
                   {CONTACT_EMAIL}
                 </a>
@@ -184,10 +184,10 @@ export function TermsDisclaimerPage() {
               <p className="text-xs sm:text-sm text-[#433A4B]">{t(SERVICE_REGION)}</p>
             </div>
             <div className="pt-2 flex flex-wrap gap-4 text-xs sm:text-sm font-medium">
-              <Link to={ROUTES.privacyPolicy} className="text-[#9A6E1C] underline underline-offset-4 hover:text-[#231936]">
+              <Link to={ROUTES.privacyPolicy} className="text-[#7B5613] underline underline-offset-4 hover:text-[#241937]">
                 {language === 'hi' ? 'गोपनीयता नीति पढ़ें' : 'Read Privacy Policy'}
               </Link>
-              <Link to={ROUTES.contact} className="text-[#9A6E1C] underline underline-offset-4 hover:text-[#231936]">
+              <Link to={ROUTES.contact} className="text-[#7B5613] underline underline-offset-4 hover:text-[#241937]">
                 {language === 'hi' ? 'संपर्क पृष्ठ पर जाएँ' : 'Go to Contact Page'}
               </Link>
             </div>

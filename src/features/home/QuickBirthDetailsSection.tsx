@@ -102,12 +102,12 @@ export function QuickBirthDetailsSection() {
 
             <div className="lg:col-span-7">
               {submittedRef ? (
-                <div className="rounded-2xl border border-[#C89535]/35 bg-[#FCF7ED] p-6 sm:p-8 text-center space-y-4">
+                <div className="rounded-2xl border border-[#8F7448] bg-[#FCF7ED] p-6 sm:p-8 text-center space-y-4">
                   <CheckCircle2 className="w-12 h-12 text-[#1B6B46] mx-auto" aria-hidden="true" />
-                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#9A6E1C] tabular-nums">
+                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#7B5613] tabular-nums">
                     {submittedRef}
                   </p>
-                  <h3 className="font-editorial text-2xl font-semibold text-[#231936]">
+                  <h3 className="font-editorial text-2xl font-semibold text-[#241937]">
                     {language === 'hi'
                       ? 'आपका जन्म विवरण तैयार है'
                       : 'Your Birth Details Are Ready to Send'}
@@ -148,7 +148,7 @@ export function QuickBirthDetailsSection() {
                   {error && (
                     <p
                       role="alert"
-                      className="rounded-lg border border-[#B85A14]/40 bg-[#FFFDF9] px-3.5 py-2 text-xs font-medium text-[#231936]"
+                      className="rounded-lg border border-[#9E4B0F]/40 bg-[#FFFDF9] px-3.5 py-2 text-xs font-medium text-[#241937]"
                     >
                       {error}
                     </p>
@@ -158,7 +158,7 @@ export function QuickBirthDetailsSection() {
                     <div>
                       <label
                         htmlFor="quick-name"
-                        className="block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-1.5"
+                        className="block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-1.5"
                       >
                         {language === 'hi' ? 'पूरा नाम *' : 'Full Name *'}
                       </label>
@@ -169,13 +169,13 @@ export function QuickBirthDetailsSection() {
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         placeholder={language === 'hi' ? 'उदा. नेहा शर्मा' : 'e.g., Neha Sharma'}
-                        className="w-full min-h-[44px] rounded-xl border border-[#C89535]/40 bg-[#FFFDF9] px-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178]/70 focus:border-[#241937] focus:outline-none"
+                        className="w-full min-h-[44px] rounded-xl border border-[#8F7448] bg-[#FFFDF9] px-4 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178]/70 focus:border-[#241937] focus:outline-none"
                       />
                     </div>
                     <div>
                       <label
                         htmlFor="quick-dob"
-                        className="block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-1.5"
+                        className="block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-1.5"
                       >
                         {language === 'hi' ? 'जन्म तिथि *' : 'Date of Birth *'}
                       </label>
@@ -185,7 +185,7 @@ export function QuickBirthDetailsSection() {
                         required
                         value={dob}
                         onChange={(e) => setDob(e.target.value)}
-                        className="w-full min-h-[44px] rounded-xl border border-[#C89535]/40 bg-[#FFFDF9] px-4 text-base sm:text-sm text-[#231936] focus:border-[#241937] focus:outline-none"
+                        className="w-full min-h-[44px] rounded-xl border border-[#8F7448] bg-[#FFFDF9] px-4 text-base sm:text-sm text-[#241937] focus:border-[#241937] focus:outline-none"
                       />
                     </div>
                   </div>
@@ -194,7 +194,7 @@ export function QuickBirthDetailsSection() {
                     <div>
                       <label
                         htmlFor="quick-tob"
-                        className="block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-1.5"
+                        className="block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-1.5"
                       >
                         {language === 'hi' ? 'जन्म समय (वैकल्पिक)' : 'Time of Birth (Optional)'}
                       </label>
@@ -203,13 +203,13 @@ export function QuickBirthDetailsSection() {
                         type="time"
                         value={tob}
                         onChange={(e) => setTob(e.target.value)}
-                        className="w-full min-h-[44px] rounded-xl border border-[#C89535]/40 bg-[#FFFDF9] px-4 text-base sm:text-sm text-[#231936] focus:border-[#241937] focus:outline-none"
+                        className="w-full min-h-[44px] rounded-xl border border-[#8F7448] bg-[#FFFDF9] px-4 text-base sm:text-sm text-[#241937] focus:border-[#241937] focus:outline-none"
                       />
                     </div>
                     <div>
                       <label
                         htmlFor="quick-place"
-                        className="block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-1.5"
+                        className="block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-1.5"
                       >
                         {language === 'hi' ? 'जन्म शहर / देश' : 'Birth City / Country'}
                       </label>
@@ -219,7 +219,7 @@ export function QuickBirthDetailsSection() {
                         value={place}
                         onChange={(e) => setPlace(e.target.value)}
                         placeholder={language === 'hi' ? 'उदा. जयपुर, लंदन, दुबई' : 'e.g., Delhi, London, Dubai'}
-                        className="w-full min-h-[44px] rounded-xl border border-[#C89535]/40 bg-[#FFFDF9] px-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178]/70 focus:border-[#241937] focus:outline-none"
+                        className="w-full min-h-[44px] rounded-xl border border-[#8F7448] bg-[#FFFDF9] px-4 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178]/70 focus:border-[#241937] focus:outline-none"
                       />
                     </div>
                   </div>
@@ -227,7 +227,7 @@ export function QuickBirthDetailsSection() {
                   <div>
                     <label
                       htmlFor="quick-question"
-                      className="block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#9A6E1C] mb-1.5"
+                      className="block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#7B5613] mb-1.5"
                     >
                       {language === 'hi' ? 'आपका मुख्य प्रश्न *' : 'Your Main Question *'}
                     </label>
@@ -242,7 +242,7 @@ export function QuickBirthDetailsSection() {
                           ? 'प्रेम विवाह, करियर, विदेश योग, व्यापार या परिवार से संबंधित अपना प्रश्न संक्षेप में लिखें...'
                           : 'Briefly share your question (love marriage, career, abroad move, family peace, Vastu)...'
                       }
-                      className="w-full rounded-xl border border-[#C89535]/40 bg-[#FFFDF9] p-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178]/70 focus:border-[#241937] focus:outline-none"
+                      className="w-full rounded-xl border border-[#8F7448] bg-[#FFFDF9] p-4 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178]/70 focus:border-[#241937] focus:outline-none"
                     />
                   </div>
 

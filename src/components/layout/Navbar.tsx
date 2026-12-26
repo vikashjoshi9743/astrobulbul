@@ -109,18 +109,16 @@ export function Navbar() {
   return (
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-shadow duration-200 bg-[#FCF7ED] border-b border-[#C89535]/28 pt-[env(safe-area-inset-top)] pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)] ${
-        scrolled || mobileOpen || servicesMenuOpen
-          ? 'shadow-[0_10px_28px_-18px_rgba(35,25,54,0.22)]'
-          : ''
+        scrolled || mobileOpen || servicesMenuOpen ? 'elevation-e2' : ''
       }`}
     >
-      <Container className="max-[339px]:px-2.5">
-        <div className="flex h-16 sm:h-[72px] items-center justify-between gap-2 max-[339px]:gap-1.5 sm:gap-4 xl:gap-6">
+      <Container className="max-[359px]:px-2">
+        <div className="flex h-16 sm:h-[72px] items-center justify-between gap-2 sm:gap-4 xl:gap-6">
           {/* Brand Identity */}
           <Link
             to={ROUTES.home}
             aria-label="ASTRO AARADHYA Home"
-            className="inline-flex items-center shrink-0 max-[339px]:shrink max-[339px]:min-w-0 rounded-sm focus-visible:outline-2 focus-visible:outline-[#9A6E1C]"
+            className="inline-flex items-center min-h-[44px] shrink-0 max-[359px]:shrink max-[359px]:min-w-0 rounded-sm"
           >
             <span className="hidden sm:inline-flex">
               <BrandMark />
@@ -157,10 +155,10 @@ export function Navbar() {
                       aria-haspopup="menu"
                       aria-expanded={servicesMenuOpen}
                       className={({ isActive }) =>
-                        `relative inline-flex items-center gap-1 py-2 text-sm font-medium tracking-[0.01em] whitespace-nowrap shrink-0 transition-colors duration-150 ${
+                        `relative inline-flex items-center gap-1 min-h-[44px] px-2 py-2 text-sm font-medium tracking-[0.01em] whitespace-nowrap shrink-0 transition-colors duration-150 ${
                           isActive || servicesMenuOpen
-                            ? 'text-[#9A6E1C]'
-                            : 'text-[#433A4B] hover:text-[#231936]'
+                            ? 'text-[#7B5613]'
+                            : 'text-[#433A4B] hover:text-[#241937]'
                         }`
                       }
                     >
@@ -169,13 +167,13 @@ export function Navbar() {
                           <span>{t(item.label)}</span>
                           <ChevronDown
                             className={`w-3.5 h-3.5 transition-transform duration-150 ${
-                              servicesMenuOpen ? 'rotate-180 text-[#9A6E1C]' : 'opacity-75'
+                              servicesMenuOpen ? 'rotate-180 text-[#7B5613]' : 'opacity-75'
                             }`}
                             aria-hidden="true"
                           />
                           <span
                             aria-hidden="true"
-                            className={`absolute left-0 right-0 -bottom-0.5 h-[2px] rounded-full bg-[#C89535] transition-opacity duration-150 ${
+                            className={`absolute left-0 right-0 bottom-1 h-[2px] rounded-full bg-[#C89535] transition-opacity duration-150 ${
                               isActive || servicesMenuOpen ? 'opacity-100' : 'opacity-0'
                             }`}
                           />
@@ -196,10 +194,10 @@ export function Navbar() {
                     setServicesMenuOpen(false);
                   }}
                   className={({ isActive }) =>
-                    `relative py-2 text-sm font-medium tracking-[0.01em] whitespace-nowrap shrink-0 transition-colors duration-150 ${
+                    `relative inline-flex items-center min-h-[44px] px-2 py-2 text-sm font-medium tracking-[0.01em] whitespace-nowrap shrink-0 transition-colors duration-150 ${
                       isActive
-                        ? 'text-[#9A6E1C]'
-                        : 'text-[#433A4B] hover:text-[#231936]'
+                        ? 'text-[#7B5613]'
+                        : 'text-[#433A4B] hover:text-[#241937]'
                     }`
                   }
                 >
@@ -220,30 +218,30 @@ export function Navbar() {
           </nav>
 
           {/* Right Controls: WhatsApp CTA, Language Toggle & Mobile Drawer Trigger */}
-          <div className="flex items-center gap-1.5 max-[339px]:gap-1 sm:gap-3 shrink-0">
+          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
             <a
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden md:inline-flex items-center gap-1.5 min-h-[38px] px-3.5 py-1.5 rounded-full bg-[#1B6B46] text-[#FCF7ED] hover:bg-[#155739] text-xs font-semibold whitespace-nowrap shrink-0 transition-colors"
+              className="hidden md:inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-full bg-[#1B6B46] text-[#FCF7ED] hover:bg-[#155739] text-xs font-semibold whitespace-nowrap shrink-0 transition-colors"
             >
-              <MessageCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+              <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
               <span>WhatsApp</span>
             </a>
 
             <div
               role="group"
               aria-label={t(SITE_COPY.languageToggle.ariaLabel)}
-              className="inline-flex items-center rounded-full border border-[#C89535]/40 bg-[#F5ECDA] p-0.5"
+              className="inline-flex items-center gap-1 rounded-full border border-[#8F7448] bg-[#F5ECDA] p-1"
             >
               <button
                 type="button"
                 onClick={() => setLanguage('en')}
                 aria-pressed={language === 'en'}
-                className={`min-h-[34px] max-[339px]:min-h-[32px] sm:min-h-[38px] px-2 max-[339px]:px-1.5 sm:px-3 rounded-full text-[11px] max-[339px]:text-[10px] sm:text-xs font-medium tracking-[0.03em] whitespace-nowrap transition-colors duration-150 cursor-pointer ${
+                className={`inline-flex items-center justify-center min-h-[44px] min-w-[44px] px-2 sm:px-3 rounded-full text-xs font-medium tracking-[0.02em] whitespace-nowrap transition-colors duration-150 cursor-pointer ${
                   language === 'en'
                     ? 'bg-[#241937] text-[#FCF7ED]'
-                    : 'text-[#433A4B] hover:text-[#231936]'
+                    : 'text-[#433A4B] hover:text-[#241937]'
                 }`}
               >
                 {SITE_COPY.languageToggle.englishLabel}
@@ -252,10 +250,10 @@ export function Navbar() {
                 type="button"
                 onClick={() => setLanguage('hi')}
                 aria-pressed={language === 'hi'}
-                className={`min-h-[34px] max-[339px]:min-h-[32px] sm:min-h-[38px] px-2 max-[339px]:px-1.5 sm:px-3 rounded-full text-[11px] max-[339px]:text-[10px] sm:text-xs font-medium font-hindi whitespace-nowrap transition-colors duration-150 cursor-pointer ${
+                className={`inline-flex items-center justify-center min-h-[44px] min-w-[44px] px-2 sm:px-3 rounded-full text-xs font-medium font-hindi whitespace-nowrap transition-colors duration-150 cursor-pointer ${
                   language === 'hi'
                     ? 'bg-[#241937] text-[#FCF7ED]'
-                    : 'text-[#433A4B] hover:text-[#231936]'
+                    : 'text-[#433A4B] hover:text-[#241937]'
                 }`}
               >
                 {SITE_COPY.languageToggle.hindiLabel}
@@ -270,7 +268,7 @@ export function Navbar() {
               aria-label={
                 mobileOpen ? t(SITE_COPY.nav.closeMenu) : t(SITE_COPY.nav.openMenu)
               }
-              className="xl:hidden inline-flex items-center justify-center min-w-[40px] min-h-[40px] max-[339px]:min-w-[36px] max-[339px]:min-h-[36px] sm:min-w-[44px] sm:min-h-[44px] rounded-full border border-[#C89535]/40 bg-[#FFFDF9] text-[#231936] hover:border-[#9A6E1C] transition-colors cursor-pointer"
+              className="xl:hidden inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-full border border-[#8F7448] bg-[#FFFDF9] text-[#241937] hover:border-[#7B5613] transition-colors cursor-pointer"
             >
               {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -286,14 +284,14 @@ export function Navbar() {
           aria-label={isHi ? 'ज्योतिष सेवा श्रेणियाँ' : 'Astrology Service Categories'}
           onMouseEnter={openServicesMenu}
           onMouseLeave={scheduleCloseServicesMenu}
-          className="hidden xl:block absolute inset-x-0 top-full border-t border-[#C89535]/25 border-b border-b-[#C89535]/35 bg-[#FCF7ED] shadow-[0_24px_48px_-20px_rgba(35,25,54,0.28)]"
+          className="hidden xl:block absolute inset-x-0 top-full border-t border-[#C89535]/25 border-b border-b-[#8F7448] bg-[#FCF7ED] elevation-e3"
         >
           <Container className="py-6">
             <div className="grid grid-cols-12 gap-6 items-start">
               {/* Left Rail: 7 Main Categories */}
               <div className="col-span-4 border-r border-[#C89535]/25 pr-5 space-y-1">
                 <p
-                  className={`px-3 pb-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9A6E1C] ${
+                  className={`px-3 pb-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#7B5613] ${
                     isHi ? 'font-hindi' : ''
                   }`}
                 >
@@ -316,7 +314,7 @@ export function Navbar() {
                       className={`flex items-center justify-between gap-2.5 px-3 py-2.5 rounded-xl text-sm transition-colors ${
                         isActive
                           ? 'bg-[#241937] text-[#FCF7ED] font-semibold'
-                          : 'text-[#231936] hover:bg-[#F5ECDA] font-medium'
+                          : 'text-[#241937] hover:bg-[#F5ECDA] font-medium'
                       } ${isHi ? 'font-hindi' : ''}`}
                     >
                       <span className="inline-flex items-center gap-2 min-w-0">
@@ -330,7 +328,7 @@ export function Navbar() {
                       </span>
                       <span
                         className={`text-xs tabular-nums shrink-0 ${
-                          isActive ? 'text-[#E6C272]' : 'text-[#9A6E1C]'
+                          isActive ? 'text-[#E6C272]' : 'text-[#7B5613]'
                         }`}
                       >
                         {category.services.length}
@@ -357,7 +355,7 @@ export function Navbar() {
                     </div>
                     <div className="min-w-0">
                       <h3
-                        className={`text-xl font-semibold text-[#231936] truncate ${
+                        className={`text-xl font-semibold text-[#241937] truncate ${
                           isHi ? 'font-hindi' : 'font-editorial'
                         }`}
                       >
@@ -376,7 +374,7 @@ export function Navbar() {
                   <Link
                     to={`${ROUTES.services}?category=${activeCategory.id}`}
                     onClick={closeAllMenus}
-                    className={`inline-flex items-center gap-1.5 min-h-[38px] px-4 py-1.5 rounded-full border border-[#C89535]/45 bg-[#FFFDF9] hover:border-[#241937] text-xs font-semibold text-[#231936] whitespace-nowrap shrink-0 transition-colors ${
+                    className={`inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-full border border-[#8F7448] bg-[#FFFDF9] hover:border-[#241937] text-xs font-semibold text-[#241937] whitespace-nowrap shrink-0 transition-colors ${
                       isHi ? 'font-hindi' : ''
                     }`}
                   >
@@ -397,7 +395,7 @@ export function Navbar() {
                         to={`${ROUTES.booking}?service=${sub.bookingServiceId}&topic=${sub.id}`}
                         role="menuitem"
                         onClick={closeAllMenus}
-                        className="group flex items-start gap-2.5 rounded-xl border border-transparent hover:border-[#C89535]/35 hover:bg-[#FFFDF9] px-3 py-2.5 transition-colors"
+                        className="group flex items-start gap-2.5 rounded-xl border border-transparent hover:border-[#8F7448] hover:bg-[#FFFDF9] px-3 py-2.5 transition-colors"
                       >
                         <span
                           aria-hidden="true"
@@ -407,7 +405,7 @@ export function Navbar() {
                         </span>
                         <div className="min-w-0">
                           <p
-                            className={`text-[13px] font-semibold text-[#231936] group-hover:text-[#4B2E8A] leading-snug ${
+                            className={`text-[13px] font-semibold text-[#241937] group-hover:text-[#4B2E8A] leading-snug ${
                               isHi ? 'font-hindi' : ''
                             }`}
                           >
@@ -431,7 +429,7 @@ export function Navbar() {
                   <Link
                     to={ROUTES.services}
                     onClick={closeAllMenus}
-                    className={`inline-flex items-center gap-1.5 text-xs font-semibold text-[#9A6E1C] hover:text-[#231936] transition-colors ${
+                    className={`inline-flex items-center gap-1.5 text-xs font-semibold text-[#7B5613] hover:text-[#241937] transition-colors ${
                       isHi ? 'font-hindi' : ''
                     }`}
                   >
@@ -446,7 +444,7 @@ export function Navbar() {
                   <Link
                     to={ROUTES.booking}
                     onClick={closeAllMenus}
-                    className={`inline-flex items-center gap-1.5 min-h-[36px] px-4 py-1.5 rounded-full bg-[#241937] text-[#FCF7ED] hover:bg-[#35254F] text-xs font-semibold transition-colors whitespace-nowrap ${
+                    className={`inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-full bg-[#241937] text-[#FCF7ED] hover:bg-[#35254F] text-xs font-semibold transition-colors whitespace-nowrap ${
                       isHi ? 'font-hindi' : ''
                     }`}
                   >
@@ -464,7 +462,7 @@ export function Navbar() {
       {mobileOpen && (
         <div
           id="mobile-cosmic-navigation"
-          className="xl:hidden border-t border-[#C89535]/25 bg-[#FCF7ED] max-h-[calc(100vh-4rem)] supports-[height:100dvh]:max-h-[calc(100dvh-4rem-env(safe-area-inset-top))] pb-[env(safe-area-inset-bottom)] overflow-y-auto shadow-xl"
+          className="xl:hidden border-t border-[#C89535]/25 bg-[#FCF7ED] max-h-[calc(100vh-4rem)] supports-[height:100dvh]:max-h-[calc(100dvh-4rem-env(safe-area-inset-top))] pb-[env(safe-area-inset-bottom)] overflow-y-auto elevation-e3"
         >
           <Container className="py-4 space-y-4">
             <nav
@@ -481,7 +479,7 @@ export function Navbar() {
                     `flex items-center justify-between min-h-[46px] px-4 py-2.5 rounded-lg text-sm font-medium transition-colors ${
                       isActive
                         ? 'bg-[#241937] text-[#FCF7ED]'
-                        : 'text-[#231936] hover:bg-[#F5ECDA]'
+                        : 'text-[#241937] hover:bg-[#F5ECDA]'
                     }`
                   }
                 >
@@ -499,8 +497,10 @@ export function Navbar() {
                 type="button"
                 aria-expanded={mobileServicesOpen}
                 onClick={() => setMobileServicesOpen((prev) => !prev)}
-                className={`flex items-center justify-between w-full min-h-[42px] px-3 py-2 rounded-lg text-xs font-semibold uppercase tracking-[0.1em] text-[#9A6E1C] hover:bg-[#F5ECDA] transition-colors cursor-pointer ${
-                  isHi ? 'font-hindi normal-case tracking-normal text-sm' : ''
+                className={`flex items-center justify-between w-full min-h-[44px] px-3 py-2 rounded-lg font-semibold text-[#7B5613] hover:bg-[#F5ECDA] transition-colors cursor-pointer ${
+                  isHi
+                    ? 'font-hindi tracking-normal text-sm'
+                    : 'text-xs uppercase tracking-[0.1em]'
                 }`}
               >
                 <span>
@@ -517,7 +517,7 @@ export function Navbar() {
               </button>
 
               {mobileServicesOpen && (
-                <div className="mt-2 grid grid-cols-1 sm:grid-cols-2 gap-1.5 px-1">
+                <div className="mt-2 grid grid-cols-1 sm:grid-cols-2 gap-2 px-1">
                   {MAIN_SERVICE_CATEGORIES.map((category) => {
                     const MobIcon = getServiceCategoryIcon(category.id);
                     return (
@@ -525,7 +525,7 @@ export function Navbar() {
                         key={category.id}
                         to={`${ROUTES.services}?category=${category.id}`}
                         onClick={closeAllMenus}
-                        className={`flex items-center justify-between gap-2 min-h-[40px] px-3 py-2 rounded-lg bg-[#FFFDF9] border border-[#C89535]/25 text-xs font-medium text-[#231936] hover:border-[#9A6E1C] transition-colors ${
+                        className={`flex items-center justify-between gap-2 min-h-[44px] px-3 py-2 rounded-lg bg-[#FFFDF9] border border-[#8F7448] text-xs font-medium text-[#241937] hover:border-[#7B5613] transition-colors ${
                           isHi ? 'font-hindi' : ''
                         }`}
                       >
@@ -533,7 +533,7 @@ export function Navbar() {
                           <MobIcon className="w-3.5 h-3.5 shrink-0 text-[#4B2E8A]" aria-hidden="true" />
                           <span className="truncate">{t(category.title)}</span>
                         </span>
-                        <span className="text-[11px] font-semibold text-[#9A6E1C] tabular-nums shrink-0">
+                        <span className="text-xs font-semibold text-[#7B5613] tabular-nums shrink-0">
                           {category.services.length}
                         </span>
                       </Link>
@@ -544,17 +544,23 @@ export function Navbar() {
             </div>
 
             <div className="pt-3 border-t border-[#C89535]/20">
-              <p className="px-2 pb-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9A6E1C]">
+              <p
+                className={`px-2 pb-2 font-semibold text-[#7B5613] ${
+                  isHi
+                    ? 'font-hindi tracking-normal text-sm'
+                    : 'text-xs uppercase tracking-[0.12em]'
+                }`}
+              >
                 {isHi ? 'वैदिक ज्ञान एवं लेख' : 'Vedic Wisdom & Guides'}
               </p>
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
                 {[...TRUST_LINKS, ...VEDIC_PATHWAYS].map((item) => (
                   <NavLink
                     key={item.key}
                     to={item.path}
                     onClick={closeAllMenus}
                     className={({ isActive }) =>
-                      `flex items-center min-h-[40px] px-3 py-2 rounded-lg text-xs font-medium transition-colors ${
+                      `flex items-center min-h-[44px] px-3 py-2 rounded-lg text-xs font-medium transition-colors ${
                         isActive
                           ? 'bg-[#241937] text-[#FCF7ED]'
                           : 'text-[#433A4B] hover:bg-[#F5ECDA]'

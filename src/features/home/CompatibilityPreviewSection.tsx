@@ -101,12 +101,12 @@ export function CompatibilityPreviewSection({
       className="py-8 sm:py-10 bg-[#FCF7ED] border-b border-[#C89535]/25"
     >
       <Container>
-        <div className="editorial-card rounded-2xl p-6 sm:p-8 lg:p-10 bg-[#FFFDF9] border-[#C89535]/40">
+        <div className="editorial-card rounded-2xl p-6 sm:p-8 lg:p-10 bg-[#FFFDF9] border-[#8F7448]">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Left Heading */}
             <div className="lg:col-span-5 space-y-3">
-              <p className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-[#9A6E1C]">
-                <Heart className="w-3.5 h-3.5 text-[#B85A14] fill-[#B85A14]/20" aria-hidden="true" />
+              <p className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-[#7B5613]">
+                <Heart className="w-3.5 h-3.5 text-[#9E4B0F] fill-[#9E4B0F]/20" aria-hidden="true" />
                 <span>
                   {language === 'hi'
                     ? 'मनोरंजक नाम झलक · वास्तविक कुंडली मिलान नहीं'
@@ -131,7 +131,7 @@ export function CompatibilityPreviewSection({
               {!hideFullPageLink && (
                 <Link
                   to={ROUTES.loveMatch}
-                  className="inline-flex items-center gap-1.5 min-h-[36px] py-1.5 text-xs sm:text-sm font-semibold text-[#9A6E1C] hover:text-[#231936] underline-offset-4 hover:underline"
+                  className="inline-flex items-center gap-1.5 min-h-[36px] py-1.5 text-xs sm:text-sm font-semibold text-[#7B5613] hover:text-[#241937] underline-offset-4 hover:underline"
                 >
                   <span>
                     {language === 'hi'
@@ -146,25 +146,25 @@ export function CompatibilityPreviewSection({
             {/* Right Interactive Card */}
             <div className="lg:col-span-7">
               {result ? (
-                <div className="rounded-2xl border border-[#C89535]/40 bg-[#F7EFE1] p-6 space-y-5">
+                <div className="rounded-2xl border border-[#8F7448] bg-[#F7EFE1] p-6 space-y-5">
                   <div className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-[#C89535]/25">
                     <div>
-                      <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#B85A14]">
+                      <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9E4B0F]">
                         {language === 'hi'
                           ? 'मनोरंजक नाम झलक (असली कुंडली मिलान नहीं)'
                           : 'Fun Preview Only · Not Real Ashtakoota'}
                       </p>
-                      <h3 className="mt-1 font-editorial text-xl sm:text-2xl font-semibold text-[#231936]">
+                      <h3 className="mt-1 font-editorial text-xl sm:text-2xl font-semibold text-[#241937]">
                         {result.nameA}{' '}
-                        <span className="text-[#B85A14]">&amp;</span>{' '}
+                        <span className="text-[#9E4B0F]">&amp;</span>{' '}
                         {result.nameB}
                       </h3>
                     </div>
 
                     <div className="text-right">
-                      <p className="font-editorial text-3xl sm:text-4xl font-semibold text-[#231936] leading-none tabular-nums">
+                      <p className="font-editorial text-3xl sm:text-4xl font-semibold text-[#241937] leading-none tabular-nums">
                         {result.gunaScore}
-                        <span className="text-lg text-[#9A6E1C]"> / 36</span>
+                        <span className="text-lg text-[#7B5613]"> / 36</span>
                       </p>
                       <p className="mt-1 text-xs font-semibold text-[#1B6B46] tabular-nums">
                         {result.percent}% {language === 'hi' ? 'नाम झलक' : 'Fun Preview'}
@@ -193,9 +193,9 @@ export function CompatibilityPreviewSection({
                       },
                     ].map((metric) => (
                       <div key={metric.label} className="space-y-1.5">
-                        <div className="flex items-center justify-between text-xs font-medium text-[#231936]">
+                        <div className="flex items-center justify-between text-xs font-medium text-[#241937]">
                           <span>{metric.label}</span>
-                          <span className="tabular-nums text-[#9A6E1C]">{metric.val}%</span>
+                          <span className="tabular-nums text-[#7B5613]">{metric.val}%</span>
                         </div>
                         <div className="h-2 rounded-full bg-[#E8DCC5] overflow-hidden">
                           <div
@@ -232,7 +232,7 @@ export function CompatibilityPreviewSection({
                         setNameA('');
                         setNameB('');
                       }}
-                      className="inline-flex items-center gap-1.5 min-h-[44px] px-3.5 text-xs font-semibold text-[#433A4B] hover:text-[#231936] cursor-pointer"
+                      className="inline-flex items-center gap-1.5 min-h-[44px] px-3.5 text-xs font-semibold text-[#433A4B] hover:text-[#241937] cursor-pointer"
                     >
                       <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
                       <span>{language === 'hi' ? 'फिर से जाँचें' : 'Check Again'}</span>
@@ -248,7 +248,7 @@ export function CompatibilityPreviewSection({
                   {error && (
                     <p
                       role="alert"
-                      className="rounded-lg border border-[#B85A14]/40 bg-[#FFFDF9] px-3.5 py-2 text-xs font-medium text-[#231936]"
+                      className="rounded-lg border border-[#9E4B0F]/40 bg-[#FFFDF9] px-3.5 py-2 text-xs font-medium text-[#241937]"
                     >
                       {error}
                     </p>
@@ -258,7 +258,7 @@ export function CompatibilityPreviewSection({
                     <div>
                       <label
                         htmlFor="compat-name-a"
-                        className="block text-[11px] font-semibold uppercase tracking-[0.08em] text-[#9A6E1C] mb-1.5"
+                        className="block text-[11px] font-semibold uppercase tracking-[0.08em] text-[#7B5613] mb-1.5"
                       >
                         {language === 'hi' ? 'आपका नाम' : 'Your Name'}
                       </label>
@@ -268,13 +268,13 @@ export function CompatibilityPreviewSection({
                         value={nameA}
                         onChange={(e) => setNameA(e.target.value)}
                         placeholder={language === 'hi' ? 'उदा. प्रिया' : 'e.g., Priya'}
-                        className="w-full min-h-[46px] rounded-xl border border-[#C89535]/40 bg-[#FFFDF9] px-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178]/70 focus:border-[#241937] focus:outline-none"
+                        className="w-full min-h-[46px] rounded-xl border border-[#8F7448] bg-[#FFFDF9] px-4 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178]/70 focus:border-[#241937] focus:outline-none"
                       />
                     </div>
                     <div>
                       <label
                         htmlFor="compat-name-b"
-                        className="block text-[11px] font-semibold uppercase tracking-[0.08em] text-[#9A6E1C] mb-1.5"
+                        className="block text-[11px] font-semibold uppercase tracking-[0.08em] text-[#7B5613] mb-1.5"
                       >
                         {language === 'hi' ? 'साथी का नाम' : 'Partner’s Name'}
                       </label>
@@ -284,7 +284,7 @@ export function CompatibilityPreviewSection({
                         value={nameB}
                         onChange={(e) => setNameB(e.target.value)}
                         placeholder={language === 'hi' ? 'उदा. आरव' : 'e.g., Aarav'}
-                        className="w-full min-h-[46px] rounded-xl border border-[#C89535]/40 bg-[#FFFDF9] px-4 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178]/70 focus:border-[#241937] focus:outline-none"
+                        className="w-full min-h-[46px] rounded-xl border border-[#8F7448] bg-[#FFFDF9] px-4 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178]/70 focus:border-[#241937] focus:outline-none"
                       />
                     </div>
                   </div>

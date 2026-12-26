@@ -304,17 +304,17 @@ export function ClientReviewsSection({
 
           <div className="editorial-card rounded-2xl px-5 py-4 flex items-center gap-4 shrink-0 self-start lg:self-auto">
             <div>
-              <p className="font-editorial text-2xl sm:text-3xl font-semibold text-[#231936] leading-none tabular-nums">
+              <p className="font-editorial text-2xl sm:text-3xl font-semibold text-[#241937] leading-none tabular-nums">
                 {TOTAL_GLOBAL_COUNTRIES}
               </p>
-              <p className="mt-1 text-[11px] sm:text-xs font-medium text-[#9A6E1C]">
+              <p className="mt-1 text-[11px] sm:text-xs font-medium text-[#7B5613]">
                 {isHi ? 'देश ऑनलाइन' : 'Countries Online'}
               </p>
             </div>
             <div className="h-9 w-px bg-[#C89535]/30" aria-hidden="true" />
             <div className="space-y-0.5">
-              <p className="text-xs sm:text-sm font-semibold text-[#231936] inline-flex items-center gap-1.5">
-                <Globe2 className="w-3.5 h-3.5 text-[#9A6E1C]" aria-hidden="true" />
+              <p className="text-xs sm:text-sm font-semibold text-[#241937] inline-flex items-center gap-1.5">
+                <Globe2 className="w-3.5 h-3.5 text-[#7B5613]" aria-hidden="true" />
                 <span className="tabular-nums">{TOTAL_GLOBAL_CITIES}</span>
               </p>
               <p className="text-[11px] sm:text-xs text-[#6E6178]">
@@ -335,11 +335,11 @@ export function ClientReviewsSection({
               >
                 <div className="space-y-3">
                   <div className="flex items-center justify-between gap-3">
-                    <span className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-[#F5ECDA] border border-[#C89535]/30 text-[#9A6E1C] shrink-0">
+                    <span className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-[#F5ECDA] border border-[#C89535]/30 text-[#7B5613] shrink-0">
                       <Icon className="w-5 h-5" aria-hidden="true" />
                     </span>
                     <span
-                      className={`inline-flex items-center rounded-full border border-[#C89535]/35 bg-[#FFFDF9] px-2.5 py-0.5 text-[11px] font-semibold text-[#9A6E1C] ${
+                      className={`inline-flex items-center rounded-full border border-[#8F7448] bg-[#FFFDF9] px-2.5 py-0.5 text-[11px] font-semibold text-[#7B5613] ${
                         isHi ? 'font-hindi' : ''
                       }`}
                     >
@@ -348,7 +348,7 @@ export function ClientReviewsSection({
                   </div>
 
                   <h3
-                    className={`text-lg font-semibold text-[#231936] leading-snug ${
+                    className={`text-lg font-semibold text-[#241937] leading-snug ${
                       isHi ? 'font-hindi' : 'font-editorial'
                     }`}
                   >
@@ -376,8 +376,8 @@ export function ClientReviewsSection({
         >
           {/* Show Preview Mode Notice only if any sample entries remain */}
           {hasSampleReviews && (
-            <div className="rounded-xl border border-[#C89535]/40 bg-[#FFFDF9] px-4 py-3 flex items-start gap-2.5 text-xs sm:text-[13px] text-[#433A4B]">
-              <Info className="w-4 h-4 text-[#9A6E1C] shrink-0 mt-0.5" aria-hidden="true" />
+            <div className="rounded-xl border border-[#8F7448] bg-[#FFFDF9] px-4 py-3 flex items-start gap-2.5 text-xs sm:text-[13px] text-[#433A4B]">
+              <Info className="w-4 h-4 text-[#7B5613] shrink-0 mt-0.5" aria-hidden="true" />
               <p className={isHi ? 'font-hindi leading-[1.6]' : 'leading-[1.55]'}>
                 {isHi
                   ? 'पूर्वावलोकन मोड: लेआउट परीक्षण के लिए नीचे नमूना (Sample Preview) समीक्षाएँ दिखाई गई हैं।'
@@ -392,7 +392,7 @@ export function ClientReviewsSection({
               <div className="editorial-card rounded-2xl px-4 py-3 flex items-center gap-3 bg-[#FFFDF9]">
                 {ratedCount > 0 ? (
                   <>
-                    <span className="font-editorial text-2xl sm:text-3xl font-bold text-[#231936] tabular-nums leading-none">
+                    <span className="font-editorial text-2xl sm:text-3xl font-bold text-[#241937] tabular-nums leading-none">
                       {avgRating}
                     </span>
                     <div className="space-y-0.5">
@@ -406,7 +406,7 @@ export function ClientReviewsSection({
                   </>
                 ) : (
                   <>
-                    <span className="font-editorial text-2xl sm:text-3xl font-bold text-[#231936] tabular-nums leading-none">
+                    <span className="font-editorial text-2xl sm:text-3xl font-bold text-[#241937] tabular-nums leading-none">
                       {reviews.length}
                     </span>
                     <div className="space-y-0.5">
@@ -445,7 +445,7 @@ export function ClientReviewsSection({
                       className={`min-h-[38px] px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold border transition-colors cursor-pointer ${
                         active
                           ? 'bg-[#241937] text-[#FCF7ED] border-[#241937]'
-                          : 'bg-[#FFFDF9] text-[#231936] border-[#C89535]/40 hover:border-[#241937]'
+                          : 'bg-[#FFFDF9] text-[#241937] border-[#8F7448] hover:border-[#241937]'
                       }`}
                     >
                       {label}
@@ -497,7 +497,7 @@ export function ClientReviewsSection({
             >
               <div className="space-y-1">
                 <h3
-                  className={`text-lg sm:text-xl font-semibold text-[#231936] ${
+                  className={`text-lg sm:text-xl font-semibold text-[#241937] ${
                     isHi ? 'font-hindi' : 'font-editorial'
                   }`}
                 >
@@ -515,7 +515,7 @@ export function ClientReviewsSection({
               {formError && (
                 <div
                   role="alert"
-                  className="rounded-lg border border-[#B85A14]/45 bg-[#F5ECDA] px-3.5 py-2 text-xs sm:text-sm font-medium text-[#231936]"
+                  className="rounded-lg border border-[#9E4B0F]/45 bg-[#F5ECDA] px-3.5 py-2 text-xs sm:text-sm font-medium text-[#241937]"
                 >
                   {formError}
                 </div>
@@ -523,7 +523,7 @@ export function ClientReviewsSection({
 
               {/* 1–5 Star Selector */}
               <div className="space-y-1.5">
-                <span className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#9A6E1C]">
+                <span className="block text-xs font-semibold uppercase tracking-[0.06em] text-[#7B5613]">
                   {isHi ? 'रेटिंग चुनें *' : 'Your Rating *'}
                 </span>
                 <div className="flex flex-wrap items-center gap-1.5">
@@ -551,7 +551,7 @@ export function ClientReviewsSection({
                       </button>
                     );
                   })}
-                  <span className="ml-2 text-sm font-semibold text-[#231936] tabular-nums">
+                  <span className="ml-2 text-sm font-semibold text-[#241937] tabular-nums">
                     {displayedStarValue} / 5
                   </span>
                 </div>
@@ -561,7 +561,7 @@ export function ClientReviewsSection({
                 <div>
                   <label
                     htmlFor={`${id}-name`}
-                    className="block text-xs font-semibold text-[#9A6E1C] mb-1"
+                    className="block text-xs font-semibold text-[#7B5613] mb-1"
                   >
                     {isHi ? 'नाम / इनिशियल *' : 'Name / Initials *'}
                   </label>
@@ -572,13 +572,13 @@ export function ClientReviewsSection({
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder={isHi ? 'जैसे: रिया S.' : 'e.g., Riya S.'}
-                    className="w-full h-10 rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-3 text-base sm:text-sm text-[#231936] focus:border-[#241937] focus:outline-none"
+                    className="w-full h-10 rounded-lg border border-[#8F7448] bg-[#FCF7ED] px-3 text-base sm:text-sm text-[#241937] focus:border-[#241937] focus:outline-none"
                   />
                 </div>
                 <div>
                   <label
                     htmlFor={`${id}-city`}
-                    className="block text-xs font-semibold text-[#9A6E1C] mb-1"
+                    className="block text-xs font-semibold text-[#7B5613] mb-1"
                   >
                     {isHi ? 'शहर *' : 'City *'}
                   </label>
@@ -589,13 +589,13 @@ export function ClientReviewsSection({
                     value={city}
                     onChange={(e) => setCity(e.target.value)}
                     placeholder={isHi ? 'जैसे: मुंबई / London' : 'e.g., Toronto'}
-                    className="w-full h-10 rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-3 text-base sm:text-sm text-[#231936] focus:border-[#241937] focus:outline-none"
+                    className="w-full h-10 rounded-lg border border-[#8F7448] bg-[#FCF7ED] px-3 text-base sm:text-sm text-[#241937] focus:border-[#241937] focus:outline-none"
                   />
                 </div>
                 <div>
                   <label
                     htmlFor={`${id}-country`}
-                    className="block text-xs font-semibold text-[#9A6E1C] mb-1"
+                    className="block text-xs font-semibold text-[#7B5613] mb-1"
                   >
                     {isHi ? 'देश *' : 'Country *'}
                   </label>
@@ -606,13 +606,13 @@ export function ClientReviewsSection({
                     value={country}
                     onChange={(e) => setCountry(e.target.value)}
                     placeholder={isHi ? 'जैसे: भारत / UK / Canada' : 'e.g., Canada'}
-                    className="w-full h-10 rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-3 text-base sm:text-sm text-[#231936] focus:border-[#241937] focus:outline-none"
+                    className="w-full h-10 rounded-lg border border-[#8F7448] bg-[#FCF7ED] px-3 text-base sm:text-sm text-[#241937] focus:border-[#241937] focus:outline-none"
                   />
                 </div>
                 <div>
                   <label
                     htmlFor={`${id}-lang`}
-                    className="block text-xs font-semibold text-[#9A6E1C] mb-1"
+                    className="block text-xs font-semibold text-[#7B5613] mb-1"
                   >
                     {isHi ? 'भाषा' : 'Language'}
                   </label>
@@ -620,7 +620,7 @@ export function ClientReviewsSection({
                     id={`${id}-lang`}
                     value={reviewLang}
                     onChange={(e) => setReviewLang(e.target.value as ReviewLanguage)}
-                    className="w-full h-10 rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-3 text-base sm:text-sm text-[#231936] focus:border-[#241937] focus:outline-none"
+                    className="w-full h-10 rounded-lg border border-[#8F7448] bg-[#FCF7ED] px-3 text-base sm:text-sm text-[#241937] focus:border-[#241937] focus:outline-none"
                   >
                     <option value="en">English</option>
                     <option value="hi">हिन्दी (Hindi)</option>
@@ -632,7 +632,7 @@ export function ClientReviewsSection({
               <div>
                 <label
                   htmlFor={`${id}-topic`}
-                  className="block text-xs font-semibold text-[#9A6E1C] mb-1"
+                  className="block text-xs font-semibold text-[#7B5613] mb-1"
                 >
                   {isHi ? 'परामर्श विषय (वैकल्पिक)' : 'Topic (Optional)'}
                 </label>
@@ -647,7 +647,7 @@ export function ClientReviewsSection({
                       ? 'जैसे: प्रेम विवाह, करियर, कुंडली मिलान'
                       : 'e.g., Love Marriage, Career, Kundli Matching'
                   }
-                  className="w-full h-10 rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] px-3 text-base sm:text-sm text-[#231936] focus:border-[#241937] focus:outline-none"
+                  className="w-full h-10 rounded-lg border border-[#8F7448] bg-[#FCF7ED] px-3 text-base sm:text-sm text-[#241937] focus:border-[#241937] focus:outline-none"
                 />
               </div>
 
@@ -655,7 +655,7 @@ export function ClientReviewsSection({
                 <div className="flex items-center justify-between mb-1">
                   <label
                     htmlFor={`${id}-comment`}
-                    className="block text-xs font-semibold text-[#9A6E1C]"
+                    className="block text-xs font-semibold text-[#7B5613]"
                   >
                     {isHi ? 'आपकी टिप्पणी / अनुभव *' : 'Your Comment *'}
                   </label>
@@ -674,7 +674,7 @@ export function ClientReviewsSection({
                       ? 'यहाँ अपना ईमानदार अनुभव लिखें (English, हिन्दी या ਪੰਜਾਬੀ में)...'
                       : 'Write your honest comment in English, Hindi, or Punjabi...'
                   }
-                  className="w-full rounded-lg border border-[#C89535]/40 bg-[#FCF7ED] p-3 text-base sm:text-sm text-[#231936] focus:border-[#241937] focus:outline-none resize-y"
+                  className="w-full rounded-lg border border-[#8F7448] bg-[#FCF7ED] p-3 text-base sm:text-sm text-[#241937] focus:border-[#241937] focus:outline-none resize-y"
                 />
               </div>
 
@@ -690,7 +690,7 @@ export function ClientReviewsSection({
                 <button
                   type="button"
                   onClick={() => setShowForm(false)}
-                  className="inline-flex items-center justify-center min-h-[44px] px-4 py-2 rounded-full border border-[#C89535]/40 text-[#231936] hover:bg-[#F5EAD5] text-sm font-medium transition-colors cursor-pointer"
+                  className="inline-flex items-center justify-center min-h-[44px] px-4 py-2 rounded-full border border-[#8F7448] text-[#241937] hover:bg-[#F5EAD5] text-sm font-medium transition-colors cursor-pointer"
                 >
                   {isHi ? 'रद्द करें' : 'Cancel'}
                 </button>
@@ -718,7 +718,7 @@ export function ClientReviewsSection({
                       </span>
                     )}
                     <div className="flex items-center gap-1.5 shrink-0">
-                      <span className="rounded-full bg-[#F5ECDA] border border-[#C89535]/30 px-2 py-0.5 text-[10px] font-semibold text-[#9A6E1C]">
+                      <span className="rounded-full bg-[#F5ECDA] border border-[#C89535]/30 px-2 py-0.5 text-[10px] font-semibold text-[#7B5613]">
                         {LANGUAGE_LABELS[item.language]}
                       </span>
                       {item.isSample ? (
@@ -734,14 +734,14 @@ export function ClientReviewsSection({
                   </div>
 
                   {item.topic && (
-                    <p className="text-xs font-semibold text-[#B85A14]">{item.topic}</p>
+                    <p className="text-xs font-semibold text-[#9E4B0F]">{item.topic}</p>
                   )}
                   <p className="text-sm text-[#352C40] leading-[1.68]">“{item.comment}”</p>
                 </div>
 
                 <div className="pt-3 border-t border-[#C89535]/20 flex items-center justify-between gap-2">
                   <div className="min-w-0">
-                    <p className="text-sm font-semibold text-[#231936] truncate">
+                    <p className="text-sm font-semibold text-[#241937] truncate">
                       {item.name}
                     </p>
                     <p className="text-[11px] text-[#6E6178] truncate">
@@ -756,7 +756,7 @@ export function ClientReviewsSection({
                       onClick={() => handleDeleteLocal(item.id)}
                       aria-label={isHi ? 'स्थानीय समीक्षा हटाएँ' : 'Remove local review'}
                       title={isHi ? 'हटाएँ' : 'Remove'}
-                      className="p-2 rounded-lg text-[#6E6178] hover:text-[#B85A14] hover:bg-[#F5ECDA] transition-colors cursor-pointer shrink-0"
+                      className="p-2 rounded-lg text-[#6E6178] hover:text-[#9E4B0F] hover:bg-[#F5ECDA] transition-colors cursor-pointer shrink-0"
                     >
                       <Trash2 className="w-4 h-4" aria-hidden="true" />
                     </button>
@@ -802,7 +802,7 @@ export function ClientReviewsSection({
             to={ROUTES.locations}
             className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-5 py-2.5 rounded-full border border-[#C89535]/50 bg-transparent text-[#241937] hover:bg-[#F5EAD5] text-sm font-medium transition-colors whitespace-nowrap"
           >
-            <Globe2 className="w-4 h-4 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+            <Globe2 className="w-4 h-4 text-[#7B5613] shrink-0" aria-hidden="true" />
             <span>
               {isHi
                 ? `सभी ${TOTAL_GLOBAL_COUNTRIES} देश व ${TOTAL_GLOBAL_CITIES} शहर`

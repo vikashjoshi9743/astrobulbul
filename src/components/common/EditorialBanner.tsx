@@ -56,14 +56,14 @@ export function EditorialBanner({
           <div className="lg:col-span-7 flex flex-col items-start">
             <div className="flex items-center gap-3 w-full">
               <span aria-hidden="true" className="h-px w-8 bg-[#C89535]/75 shrink-0" />
-              <p className="text-[11px] sm:text-xs font-semibold tracking-[0.08em] text-[#9A6E1C] leading-snug">
+              <p className="text-[11px] sm:text-xs font-semibold tracking-[0.08em] text-[#7B5613] leading-snug">
                 {kicker}
               </p>
               <span aria-hidden="true" className="h-px flex-1 max-w-[36px] bg-[#C89535]/75 shrink-0" />
             </div>
 
             {sanskrit && isHindi && (
-              <p className="mt-2 font-sanskrit text-sm text-[#B85A14] font-medium">
+              <p className="mt-2 font-sanskrit text-sm text-[#9E4B0F] font-medium">
                 {sanskrit}
               </p>
             )}
@@ -95,7 +95,7 @@ export function EditorialBanner({
 
           {/* Right Column: Compact Framed Photo Card */}
           <div className="lg:col-span-5">
-            <div className="relative rounded-2xl border border-[#C89535]/40 bg-[#FFFDF9] p-2 shadow-[0_16px_40px_-22px_rgba(36,25,55,0.24)]">
+            <div className="relative rounded-2xl border border-[#8F7448] bg-[#FFFDF9] p-2 shadow-[0_16px_40px_-22px_rgba(36,25,55,0.24)]">
               <div
                 className={`relative w-full overflow-hidden rounded-xl bg-[#F5ECDA] max-h-[290px] sm:max-h-[320px] ${
                   imageAspect === 'fourThree' ? 'aspect-[4/3]' : 'aspect-video'
@@ -113,7 +113,7 @@ export function EditorialBanner({
                     className="h-full w-full object-cover object-top"
                   />
                 ) : (
-                  <div className="flex h-full w-full items-center justify-center bg-[#F5ECDA] p-6 text-center text-sm font-medium text-[#231936]">
+                  <div className="flex h-full w-full items-center justify-center bg-[#F5ECDA] p-6 text-center text-sm font-medium text-[#241937]">
                     {imageAlt}
                   </div>
                 )}
@@ -122,7 +122,7 @@ export function EditorialBanner({
                   <>
                     <div
                       aria-hidden="true"
-                      className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#231936]/78 via-[#231936]/28 to-transparent"
+                      className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#241937]/78 via-[#241937]/28 to-transparent"
                     />
                     <p className="absolute bottom-2.5 left-3.5 right-3.5 text-xs font-medium text-[#FCF7ED]">
                       {imageCaption}

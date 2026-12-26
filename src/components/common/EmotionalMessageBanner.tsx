@@ -146,7 +146,7 @@ export function EmotionalMessageBanner({ variant }: EmotionalMessageBannerProps)
           className="festival-offer-glow festival-offer-shimmer relative w-full max-w-full overflow-hidden rounded-[22px] border border-[#C89535]/60 bg-gradient-to-br from-[#FBF0E6] via-[#FFFDF8] to-[#F4E4CE] p-1.5 shadow-[0_16px_38px_-20px_rgba(35,25,54,0.3)]"
         >
           {/* Inner Antique Gold Hairline Frame */}
-          <div className="relative z-10 overflow-hidden rounded-[17px] border border-[#C89535]/35 bg-gradient-to-r from-[#FCF2EA]/80 via-[#FFFDF9]/90 to-[#F8EBD9]/80 px-6 py-6 sm:px-10 sm:py-7 md:min-h-[132px] flex flex-col items-center justify-center text-center">
+          <div className="relative z-10 overflow-hidden rounded-[17px] border border-[#8F7448] bg-gradient-to-r from-[#FCF2EA]/80 via-[#FFFDF9]/90 to-[#F8EBD9]/80 px-6 py-6 sm:px-10 sm:py-7 md:min-h-[132px] flex flex-col items-center justify-center text-center">
             {/* Left & Right Symmetrical Rotating Rangoli / Mandala Accents */}
             <m.div
               aria-hidden="true"
@@ -172,7 +172,7 @@ export function EmotionalMessageBanner({ variant }: EmotionalMessageBannerProps)
               className="relative z-10 mb-2.5 flex items-center justify-center gap-2.5"
             >
               <span className="h-px w-10 sm:w-14 bg-gradient-to-r from-transparent to-[#C89535]/75" />
-              <span className="festival-offer-dot h-2 w-2 rounded-full bg-[#B85A14]" />
+              <span className="festival-offer-dot h-2 w-2 rounded-full bg-[#9E4B0F]" />
               <span className="h-px w-10 sm:w-14 bg-gradient-to-l from-transparent to-[#C89535]/75" />
             </div>
 

@@ -84,7 +84,7 @@ export function GuidesPage() {
       {/* Editorial Draft Notice (Respecting "Do not publish automatically without approval") */}
       <section className="py-6 bg-[#F7EFE1] border-b border-[#C89535]/25">
         <Container className="flex items-start gap-3 text-xs sm:text-sm text-[#433A4B]">
-          <FileCheck2 className="w-4 h-4 text-[#9A6E1C] shrink-0 mt-0.5" aria-hidden="true" />
+          <FileCheck2 className="w-4 h-4 text-[#7B5613] shrink-0 mt-0.5" aria-hidden="true" />
           <p>
             {isHi
               ? 'संपादकीय सूचना: ये गाइड्स आपके अनुमोदन हेतु मूल ड्राफ्ट के रूप में तैयार किए गए हैं। प्रचार से पहले अपनी व्यक्तिगत शैली के अनुसार इन्हें जांचकर अपडेट कर सकती हैं।'
@@ -121,7 +121,7 @@ export function GuidesPage() {
                   />
                   <div
                     aria-hidden="true"
-                    className="absolute inset-0 bg-gradient-to-t from-[#231936]/55 via-transparent to-transparent"
+                    className="absolute inset-0 bg-gradient-to-t from-[#241937]/55 via-transparent to-transparent"
                   />
                   <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between text-[11px] font-medium text-[#FCF7ED]">
                     <span>{t(guide.clusterLabel)}</span>
@@ -135,11 +135,11 @@ export function GuidesPage() {
                 <div className="p-6 flex-1 flex flex-col justify-between gap-4">
                   <div className="space-y-2">
                     <h2
-                      className={`text-xl font-semibold text-[#231936] leading-snug ${
+                      className={`text-xl font-semibold text-[#241937] leading-snug ${
                         isHi ? 'font-hindi' : 'font-editorial'
                       }`}
                     >
-                      <Link to={guide.path} className="hover:text-[#9A6E1C] transition-colors">
+                      <Link to={guide.path} className="hover:text-[#7B5613] transition-colors">
                         {t(guide.title)}
                       </Link>
                     </h2>
@@ -152,7 +152,7 @@ export function GuidesPage() {
                     </span>
                     <Link
                       to={guide.path}
-                      className="inline-flex items-center gap-1.5 min-h-[36px] text-xs font-semibold text-[#241937] hover:text-[#9A6E1C] transition-colors whitespace-nowrap"
+                      className="inline-flex items-center gap-1.5 min-h-[36px] text-xs font-semibold text-[#241937] hover:text-[#7B5613] transition-colors whitespace-nowrap"
                     >
                       <BookOpen className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                       <span>{isHi ? 'गाइड पढ़ें' : 'Read Guide'}</span>
@@ -176,7 +176,7 @@ export function GuidesPage() {
       {/* Regional Guidance Cross-Links */}
       <section className="py-12 sm:py-14 bg-[#F7EFE1]">
         <Container className="space-y-5">
-          <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9A6E1C]">
+          <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#7B5613]">
             {isHi ? 'देश अनुसार ज्योतिष मार्गदर्शन' : 'Regional Astrology Pages'}
           </p>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
@@ -184,7 +184,7 @@ export function GuidesPage() {
               <Link
                 key={m.slug}
                 to={m.path}
-                className="editorial-card rounded-xl px-4 py-3 bg-[#FFFDF9] text-center text-xs sm:text-sm font-medium text-[#231936] hover:border-[#C89535] hover:text-[#9A6E1C] transition-colors"
+                className="editorial-card rounded-xl px-4 py-3 bg-[#FFFDF9] text-center text-xs sm:text-sm font-medium text-[#241937] hover:border-[#C89535] hover:text-[#7B5613] transition-colors"
               >
                 {t(m.countryName)}
               </Link>

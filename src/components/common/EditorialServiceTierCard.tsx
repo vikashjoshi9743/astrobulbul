@@ -101,7 +101,7 @@ export function EditorialServiceTierCard({
           className={`absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-semibold shadow-sm ${
             featured
               ? 'bg-[#241937] text-[#FCF7ED]'
-              : 'bg-[#FFFDF9]/95 text-[#231936] border border-[#C89535]/35'
+              : 'bg-[#FFFDF9]/95 text-[#241937] border border-[#8F7448]'
           } ${isHindi ? 'font-hindi' : ''}`}
         >
           <BadgeIcon
@@ -129,7 +129,7 @@ export function EditorialServiceTierCard({
       {listLabel && (
         <p
           className={`mb-2.5 text-[10.5px] font-semibold ${
-            featured ? 'text-[#4B2E8A]' : 'text-[#9A6E1C]'
+            featured ? 'text-[#4B2E8A]' : 'text-[#7B5613]'
           } ${isHindi ? 'font-hindi' : 'uppercase tracking-[0.1em]'}`}
         >
           {listLabel}
@@ -164,7 +164,7 @@ export function EditorialServiceTierCard({
       {footerNote && (
         <p
           className={`mt-3 pt-2.5 border-t border-[#C89535]/25 text-xs font-semibold ${
-            featured ? 'text-[#4B2E8A]' : 'text-[#9A6E1C]'
+            featured ? 'text-[#4B2E8A]' : 'text-[#7B5613]'
           } ${wide ? 'text-left' : 'text-center'} ${isHindi ? 'font-hindi' : ''}`}
         >
           {footerNote}
@@ -218,7 +218,7 @@ export function EditorialServiceTierCard({
             <div className="space-y-3.5">
               <div>
                 <p
-                  className={`text-[#231936] leading-snug ${
+                  className={`text-[#241937] leading-snug ${
                     isHindi
                       ? 'font-hindi text-[18px] sm:text-[20px] font-semibold'
                       : 'font-editorial text-[20px] sm:text-[22px] font-semibold tracking-[-0.01em]'
@@ -247,7 +247,7 @@ export function EditorialServiceTierCard({
                 >
                   <UserCheck
                     className={`w-3.5 h-3.5 mt-0.5 shrink-0 ${
-                      featured ? 'text-[#4B2E8A]' : 'text-[#9A6E1C]'
+                      featured ? 'text-[#4B2E8A]' : 'text-[#7B5613]'
                     }`}
                     aria-hidden="true"
                   />
@@ -323,7 +323,7 @@ export function EditorialServiceTierCard({
         >
           <div className={hasRichContent ? 'text-left' : 'text-center'}>
             <p
-              className={`text-[#231936] leading-snug ${
+              className={`text-[#241937] leading-snug ${
                 isHindi
                   ? hasRichContent
                     ? 'font-hindi text-[16px] sm:text-[17px] font-semibold'
@@ -357,7 +357,7 @@ export function EditorialServiceTierCard({
             >
               <UserCheck
                 className={`w-3.5 h-3.5 mt-0.5 shrink-0 ${
-                  featured ? 'text-[#4B2E8A]' : 'text-[#9A6E1C]'
+                  featured ? 'text-[#4B2E8A]' : 'text-[#7B5613]'
                 }`}
                 aria-hidden="true"
               />

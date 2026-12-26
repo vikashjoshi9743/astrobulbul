@@ -76,13 +76,13 @@ export function HonestPromiseStrip() {
       className="py-8 sm:py-10 bg-[#FFFDF9] border-b border-[#C89535]/20"
     >
       <Container>
-        <div className="rounded-2xl border border-[#C89535]/30 bg-gradient-to-br from-[#FCF7ED] via-[#FFFDF9] to-[#F6F0FA] px-5 py-6 sm:px-8 sm:py-7">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-5 border-b border-[#C89535]/20">
+        <div className="rounded-2xl border border-[#8F7448] bg-gradient-to-br from-[#FCF7ED] via-[#FFFDF9] to-[#F6F0FA] p-6 sm:p-8">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-[#C89535]/20">
             <div className="inline-flex items-center gap-2">
               <HeartHandshake className="w-5 h-5 text-[#4B2E8A] shrink-0" aria-hidden="true" />
               <h2
                 id="honest-promise-heading"
-                className={`text-lg sm:text-xl font-semibold title-royal-gradient w-fit ${
+                className={`text-lg sm:text-xl font-semibold title-royal-gradient w-fit leading-[1.2] ${
                   isHi ? 'font-hindi' : 'font-editorial'
                 }`}
               >
@@ -100,7 +100,7 @@ export function HonestPromiseStrip() {
             </span>
           </div>
 
-          <ul className="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 lg:gap-5">
+          <ul className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 lg:gap-5">
             {PROMISES.map((item) => {
               const Icon = item.icon;
               return (
@@ -108,16 +108,16 @@ export function HonestPromiseStrip() {
                   <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#F4EEF9] border border-[#4B2E8A]/20 text-[#4B2E8A]">
                     <Icon className="w-4 h-4" aria-hidden="true" />
                   </span>
-                  <div className="min-w-0 space-y-0.5">
+                  <div className="min-w-0 space-y-1">
                     <p
-                      className={`text-xs sm:text-[13px] font-semibold text-[#231936] leading-snug ${
+                      className={`text-sm font-semibold text-[#241937] leading-[1.2] ${
                         isHi ? 'font-hindi' : ''
                       }`}
                     >
                       {t(item.title)}
                     </p>
                     <p
-                      className={`text-[11px] sm:text-xs text-[#433A4B] leading-[1.5] ${
+                      className={`text-sm text-[#433A4B] leading-[1.5] ${
                         isHi ? 'font-hindi' : ''
                       }`}
                     >

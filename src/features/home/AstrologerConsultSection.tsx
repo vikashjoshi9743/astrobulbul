@@ -23,8 +23,8 @@ export function AstrologerConsultSection() {
   };
 
   const getServiceIcon = (id: string) => {
-    if (id === 'love-marriage') return <Heart className="w-4 h-4 text-[#B85A14]" aria-hidden="true" />;
-    if (id === 'nazar-shop-raksha') return <Store className="w-4 h-4 text-[#9A6E1C]" aria-hidden="true" />;
+    if (id === 'love-marriage') return <Heart className="w-4 h-4 text-[#9E4B0F]" aria-hidden="true" />;
+    if (id === 'nazar-shop-raksha') return <Store className="w-4 h-4 text-[#7B5613]" aria-hidden="true" />;
     return <Sparkles className="w-4 h-4 text-[#241937]" aria-hidden="true" />;
   };
 
@@ -90,13 +90,13 @@ export function AstrologerConsultSection() {
               </div>
             </div>
             <div className="lg:col-span-7 space-y-3 px-1">
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#9A6E1C]">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#7B5613]">
                 {language === 'hi'
                   ? 'संवेदनशील परामर्श एवं सरल ज्योतिष उपाय'
                   : 'PERSONALIZED JYOTISH, TAROT & VASTU'}
               </p>
               <h3
-                className={`text-xl sm:text-2xl font-semibold text-[#231936] ${
+                className={`text-xl sm:text-2xl font-semibold text-[#241937] ${
                   language === 'hi' ? 'font-hindi' : 'font-editorial'
                 }`}
               >
@@ -121,20 +121,20 @@ export function AstrologerConsultSection() {
                 <div>
                   <div className="flex items-center justify-between gap-3 text-xs">
                     <span
-                      className={`inline-flex items-center gap-1.5 text-[#B85A14] font-medium ${
+                      className={`inline-flex items-center gap-1.5 text-[#9E4B0F] font-medium ${
                         language === 'hi' ? 'font-sanskrit' : 'uppercase tracking-[0.06em]'
                       }`}
                     >
                       {getServiceIcon(service.id)}
                       <span>{language === 'hi' ? service.sanskrit : service.duration.en}</span>
                     </span>
-                    <span className="font-editorial text-[#9A6E1C] font-semibold tabular-nums">
+                    <span className="font-editorial text-[#7B5613] font-semibold tabular-nums">
                       {service.index}
                     </span>
                   </div>
 
                   <h3
-                    className={`mt-3 text-lg sm:text-xl font-semibold text-[#231936] ${
+                    className={`mt-3 text-lg sm:text-xl font-semibold text-[#241937] ${
                       language === 'hi' ? 'font-hindi' : 'font-editorial'
                     }`}
                   >

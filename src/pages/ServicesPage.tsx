@@ -253,7 +253,7 @@ export function ServicesPage() {
               {/* Search Box */}
               <div className="relative w-full lg:max-w-md">
                 <Search
-                  className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#9A6E1C]"
+                  className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#7B5613]"
                   aria-hidden="true"
                 />
                 <input
@@ -267,7 +267,7 @@ export function ServicesPage() {
                       : 'Search love, marriage, career...'
                   }
                   aria-label={isHi ? 'सेवा खोजें' : 'Search astrology readings'}
-                  className={`w-full min-h-[46px] rounded-full border border-[#C89535]/40 bg-[#FFFDF9] pl-10 pr-10 text-base sm:text-sm text-[#231936] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none ${
+                  className={`w-full min-h-[46px] rounded-full border border-[#8F7448] bg-[#FFFDF9] pl-10 pr-10 text-base sm:text-sm text-[#241937] placeholder:text-[#6E6178] focus:border-[#241937] focus:outline-none ${
                     isHi ? 'font-hindi' : ''
                   }`}
                 />
@@ -276,7 +276,7 @@ export function ServicesPage() {
                     type="button"
                     onClick={() => setSearchQuery('')}
                     aria-label={isHi ? 'खोज साफ़ करें' : 'Clear search'}
-                    className="absolute right-3 top-1/2 -translate-y-1/2 p-1 rounded-full text-[#6E6178] hover:text-[#231936] cursor-pointer"
+                    className="absolute right-3 top-1/2 -translate-y-1/2 p-1 rounded-full text-[#6E6178] hover:text-[#241937] cursor-pointer"
                   >
                     <X className="w-4 h-4" aria-hidden="true" />
                   </button>
@@ -316,7 +316,7 @@ export function ServicesPage() {
                 className={`min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors cursor-pointer ${
                   activeCategory === 'all'
                     ? 'bg-[#241937] text-[#FCF7ED]'
-                    : 'bg-[#FFFDF9] text-[#433A4B] border border-[#C89535]/35 hover:border-[#9A6E1C] hover:text-[#231936]'
+                    : 'bg-[#FFFDF9] text-[#433A4B] border border-[#8F7448] hover:border-[#7B5613] hover:text-[#241937]'
                 } ${isHi ? 'font-hindi' : ''}`}
               >
                 {isHi ? `सभी श्रेणियाँ (${MAIN_SERVICE_CATEGORIES.length})` : `All (${MAIN_SERVICE_CATEGORIES.length})`}
@@ -335,7 +335,7 @@ export function ServicesPage() {
                     className={`min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-colors cursor-pointer inline-flex items-center gap-1.5 ${
                       isActive
                         ? 'bg-[#241937] text-[#FCF7ED]'
-                        : 'bg-[#FFFDF9] text-[#433A4B] border border-[#C89535]/35 hover:border-[#9A6E1C] hover:text-[#231936]'
+                        : 'bg-[#FFFDF9] text-[#433A4B] border border-[#8F7448] hover:border-[#7B5613] hover:text-[#241937]'
                     } ${isHi ? 'font-hindi' : ''}`}
                   >
                     <CatIcon
@@ -347,7 +347,7 @@ export function ServicesPage() {
                     <span>{t(cat.shortTab)}</span>
                     <span
                       className={`text-[11px] tabular-nums ${
-                        isActive ? 'text-[#E6C272]' : 'text-[#9A6E1C]'
+                        isActive ? 'text-[#E6C272]' : 'text-[#7B5613]'
                       }`}
                     >
                       {cat.services.length}
@@ -361,9 +361,9 @@ export function ServicesPage() {
           {/* Empty Search State */}
           {filteredCategories.length === 0 ? (
             <div className="editorial-card rounded-2xl p-10 text-center space-y-4">
-              <Sparkles className="w-8 h-8 text-[#9A6E1C] mx-auto" aria-hidden="true" />
+              <Sparkles className="w-8 h-8 text-[#7B5613] mx-auto" aria-hidden="true" />
               <h2
-                className={`text-xl font-semibold text-[#231936] ${
+                className={`text-xl font-semibold text-[#241937] ${
                   isHi ? 'font-hindi' : 'font-editorial'
                 }`}
               >
@@ -403,7 +403,7 @@ export function ServicesPage() {
                     className="space-y-6 scroll-mt-24"
                   >
                     {/* Main Category Banner Card */}
-                    <div className="editorial-card rounded-2xl overflow-hidden border-[#C89535]/35 bg-[#FFFDF9]">
+                    <div className="editorial-card rounded-2xl overflow-hidden border-[#8F7448] bg-[#FFFDF9]">
                       <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
                         {/* Category Photo */}
                         <div className="lg:col-span-4 relative aspect-[4/3] lg:aspect-auto lg:min-h-[240px] bg-[#F5ECDA] overflow-hidden">
@@ -424,13 +424,13 @@ export function ServicesPage() {
                               className="h-full w-full object-cover object-top"
                             />
                           ) : (
-                            <div className="flex h-full w-full items-center justify-center p-6 text-center text-sm font-medium text-[#231936]">
+                            <div className="flex h-full w-full items-center justify-center p-6 text-center text-sm font-medium text-[#241937]">
                               {t(category.title)}
                             </div>
                           )}
                           <div
                             aria-hidden="true"
-                            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#231936]/45 via-transparent to-transparent"
+                            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241937]/45 via-transparent to-transparent"
                           />
                           <span className="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-[#241937]/92 px-3 py-1 text-[11px] font-medium text-[#FCF7ED] tabular-nums">
                             <Sparkles
@@ -449,7 +449,7 @@ export function ServicesPage() {
                         <div className="lg:col-span-8 p-6 sm:p-8 flex flex-col justify-between gap-5">
                           <div className="space-y-3">
                             <p
-                              className={`text-xs font-semibold uppercase tracking-[0.12em] text-[#9A6E1C] tabular-nums ${
+                              className={`text-xs font-semibold uppercase tracking-[0.12em] text-[#7B5613] tabular-nums ${
                                 isHi ? 'font-hindi' : ''
                               }`}
                             >
@@ -483,7 +483,7 @@ export function ServicesPage() {
                             </h2>
 
                             <p
-                              className={`text-sm sm:text-base font-medium text-[#B85A14] ${
+                              className={`text-sm sm:text-base font-medium text-[#9E4B0F] ${
                                 isHi ? 'font-hindi' : ''
                               }`}
                             >
@@ -503,7 +503,7 @@ export function ServicesPage() {
                             <p
                               className={`text-xs text-[#433A4B] ${isHi ? 'font-hindi' : ''}`}
                             >
-                              <strong className="font-semibold text-[#9A6E1C]">
+                              <strong className="font-semibold text-[#7B5613]">
                                 {isHi ? 'किसके लिए: ' : 'Best for: '}
                               </strong>
                               {t(category.idealFor)}
@@ -561,7 +561,7 @@ export function ServicesPage() {
                                   className={`w-full px-3 text-xs sm:text-[13px] ${
                                     isMiddleFeatured
                                       ? '!bg-[#241937] !border-[#241937] !text-[#FCF7ED] hover:!bg-[#4B2E8A]'
-                                      : '!bg-[#FFFDF9] !border-[#C89535]/40 !text-[#231936] hover:!border-[#4B2E8A] hover:!text-[#4B2E8A]'
+                                      : '!bg-[#FFFDF9] !border-[#8F7448] !text-[#241937] hover:!border-[#4B2E8A] hover:!text-[#4B2E8A]'
                                   }`}
                                 >
                                   <span>{isHi ? 'स्लॉट बुक' : 'Book Slot'}</span>

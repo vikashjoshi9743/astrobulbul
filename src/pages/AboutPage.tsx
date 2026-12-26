@@ -228,10 +228,10 @@ export function AboutPage() {
                 key={stat.id}
                 className="editorial-card rounded-2xl px-5 py-6 text-center space-y-1"
               >
-                <p className="font-editorial text-3xl sm:text-4xl font-semibold text-[#231936] tabular-nums">
+                <p className="font-editorial text-3xl sm:text-4xl font-semibold text-[#241937] tabular-nums">
                   {stat.value}
                 </p>
-                <p className="text-sm font-semibold text-[#9A6E1C]">{t(stat.label)}</p>
+                <p className="text-sm font-semibold text-[#7B5613]">{t(stat.label)}</p>
                 <p className="text-xs text-[#6E6178]">{t(stat.sublabel)}</p>
               </div>
             ))}
@@ -267,7 +267,7 @@ export function AboutPage() {
             <div className="lg:col-span-7 space-y-6">
               <div>
                 <p
-                  className={`text-sm font-medium text-[#B85A14] ${
+                  className={`text-sm font-medium text-[#9E4B0F] ${
                     language === 'hi' ? 'font-sanskrit' : 'uppercase tracking-[0.08em] text-xs'
                   }`}
                 >
@@ -309,9 +309,9 @@ export function AboutPage() {
                       key={item.id}
                       className="rounded-xl border border-[#C89535]/25 bg-[#F7EFE1]/80 p-4 flex items-start gap-3"
                     >
-                      <Icon className="w-5 h-5 text-[#9A6E1C] shrink-0 mt-0.5" aria-hidden="true" />
+                      <Icon className="w-5 h-5 text-[#7B5613] shrink-0 mt-0.5" aria-hidden="true" />
                       <div>
-                        <h3 className="text-sm font-semibold text-[#231936]">{t(item.title)}</h3>
+                        <h3 className="text-sm font-semibold text-[#241937]">{t(item.title)}</h3>
                         <p className="mt-1 text-xs text-[#433A4B] leading-[1.6]">{t(item.desc)}</p>
                       </div>
                     </div>
@@ -350,16 +350,16 @@ export function AboutPage() {
                   className="editorial-card rounded-2xl p-6 flex flex-col sm:flex-row gap-4 sm:gap-6 items-start"
                 >
                   <div className="shrink-0">
-                    <span className="inline-block font-editorial text-2xl sm:text-3xl font-semibold text-[#9A6E1C] tabular-nums leading-none">
+                    <span className="inline-block font-editorial text-2xl sm:text-3xl font-semibold text-[#7B5613] tabular-nums leading-none">
                       {milestone.year}
                     </span>
                   </div>
                   <div className="space-y-1.5 border-l-0 sm:border-l border-[#C89535]/30 sm:pl-6">
-                    <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#B85A14]">
+                    <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#9E4B0F]">
                       {t(milestone.subtitle)}
                     </p>
                     <h3
-                      className={`text-lg font-semibold text-[#231936] ${
+                      className={`text-lg font-semibold text-[#241937] ${
                         language === 'hi' ? 'font-hindi' : 'font-editorial'
                       }`}
                     >
@@ -376,12 +376,12 @@ export function AboutPage() {
             {/* Practice Focus Panel (neutral, factual — no unverified credentials/awards) */}
             <aside className="lg:col-span-5 editorial-card rounded-2xl p-6 sm:p-8 space-y-5">
               <div className="flex items-center gap-2.5 pb-4 border-b border-[#C89535]/25">
-                <Award className="w-6 h-6 text-[#9A6E1C] shrink-0" aria-hidden="true" />
+                <Award className="w-6 h-6 text-[#7B5613] shrink-0" aria-hidden="true" />
                 <div>
-                  <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#B85A14]">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-[#9E4B0F]">
                     {language === 'hi' ? 'परामर्श के मुख्य क्षेत्र' : 'AREAS OF PRACTICE'}
                   </p>
-                  <h3 className="font-editorial text-xl font-semibold text-[#231936]">
+                  <h3 className="font-editorial text-xl font-semibold text-[#241937]">
                     {language === 'hi' ? 'पद्धति एवं मार्गदर्शन' : 'Vedic Guidance Focus'}
                   </h3>
                 </div>
@@ -416,7 +416,7 @@ export function AboutPage() {
                       aria-hidden="true"
                     />
                     <div className="min-w-0">
-                      <p className="text-sm font-semibold text-[#231936]">
+                      <p className="text-sm font-semibold text-[#241937]">
                         {t(item.title)}
                       </p>
                       <p className="text-xs text-[#6E6178] mt-0.5">{t(item.detail)}</p>
@@ -475,7 +475,7 @@ export function AboutPage() {
                         className="h-full w-full object-cover object-top"
                       />
                     ) : (
-                      <div className="flex h-full w-full items-center justify-center p-4 text-sm font-medium text-[#231936]">
+                      <div className="flex h-full w-full items-center justify-center p-4 text-sm font-medium text-[#241937]">
                         {t(item.title)}
                       </div>
                     )}
@@ -483,12 +483,12 @@ export function AboutPage() {
 
                   <div className="p-6">
                     {language === 'hi' && (
-                      <p className="font-sanskrit text-xs font-semibold text-[#B85A14]">
+                      <p className="font-sanskrit text-xs font-semibold text-[#9E4B0F]">
                         {item.sanskrit}
                       </p>
                     )}
                     <h3
-                      className={`mt-2 text-xl font-semibold text-[#231936] ${
+                      className={`mt-2 text-xl font-semibold text-[#241937] ${
                         language === 'hi' ? 'font-hindi' : 'font-editorial'
                       }`}
                     >
