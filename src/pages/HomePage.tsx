@@ -6,7 +6,6 @@ import { FestivalOfferBanner } from '@/src/components/common/FestivalOfferBanner
 import { WomenSafeSpaceSection } from '@/src/components/common/WomenSafeSpaceSection';
 import { AstrologerConsultSection } from '@/src/features/home/AstrologerConsultSection';
 import { CompatibilityPreviewSection } from '@/src/features/home/CompatibilityPreviewSection';
-import { CosmicPillarsSection } from '@/src/features/home/CosmicPillarsSection';
 import { KeepsakeRoadmapPreview } from '@/src/features/home/KeepsakeRoadmapPreview';
 import { LifeSolutionsSection } from '@/src/features/home/LifeSolutionsSection';
 import { QuickBirthDetailsSection } from '@/src/features/home/QuickBirthDetailsSection';
@@ -53,7 +52,6 @@ export function HomePage() {
       <WomenSafeSpaceSection />
       <KeepsakeRoadmapPreview />
       <EmotionalMessageBanner variant="home" />
-      <CosmicPillarsSection />
     </>
   );
 }
