@@ -30,7 +30,7 @@ interface ProblemBannerSlide {
   waMessage: { en: string; hi: string };
 }
 
-const SLIDE_INTERVAL_MS = 5500;
+const SLIDE_INTERVAL_MS = 3000;
 
 const PROBLEM_BANNERS: readonly ProblemBannerSlide[] = [
   {
